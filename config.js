@@ -4,12 +4,16 @@
 // Substitua os valores abaixo pelo bloco que você copiou no
 // Firebase Console (Configurações do projeto > Seus aplicativos).
 
+
+
 window.KARAOKE_FIREBASE_CONFIG = {
-  apiKey: "COLE_SUA_API_KEY_AQUI",
-  authDomain: "SEU_PROJETO.firebaseapp.com",
-  databaseURL: "https://SEU_PROJETO-default-rtdb.firebaseio.com",
-  projectId: "SEU_PROJETO",
-  storageBucket: "SEU_PROJETO.appspot.com",
-  messagingSenderId: "000000000000",
-  appId: "1:000000000000:web:0000000000000000"
+  apiKey: "AIzaSyCGXuJeL1PrUsVh5f5qirYlh6Ck3aNfRRk",
+  authDomain: "karaokebox-f910b.firebaseapp.com",
+  databaseURL: "https://karaokebox-f910b-default-rtdb.firebaseio.com",
+  projectId: "karaokebox-f910b",
+  storageBucket: "karaokebox-f910b.firebasestorage.app",
+  messagingSenderId: "513140271208",
+  appId: "1:513140271208:web:684ab63ee7d69b758c73dd"
 };
+
+
