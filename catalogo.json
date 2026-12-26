@@ -1,27 +1,696 @@
 {
-  "instrucoes": "Cole quantos links de playlists públicas de karaokê do YouTube quiser na lista abaixo e rode o robô na aba Actions.",
-  "generos": [
+  "updatedAt": "2026-12-26T19:58:14.012621+00:00",
+  "totalSongs": 94,
+  "genres": [
     {
-      "id": "todas",
-      "nome": "Todas as Músicas",
-      "emoji": "🎤",
-      "playlists": [
-        "https://music.youtube.com/playlist?list=PLVzFqsVZwbAFMgau6D8fMi11fqcj9-Ram",
-        "https://www.youtube.com/playlist?list=PL_Q15fKxrBb6xsieff84zLNY012DKL6vP",
-        "https://music.youtube.com/playlist?list=PLVguYl4XPqSFW7CCFz3ysKGJG8f1CMawa",
-        "https://music.youtube.com/playlist?list=PL8wDMj3zy_f8ad5ry9gPrm1Zv8FEJIvBw",
-        "https://music.youtube.com/playlist?list=PLviVdOhMl_f0OfSwGSWPEju7YscTX1vWm",
-        "https://music.youtube.com/playlist?list=PLyv3LaUT6IO_OMDbri9qVKwvkhUutgS5Z",
-        "https://music.youtube.com/playlist?list=PLjn2aVN9MA_kHyvm0NGbowmZabvqGgCHD",
-        "https://www.youtube.com/playlist?list=PLqcAUo1pKlrhT8dNcvVmZ42u1uEGNhv4R",
-        "https://music.youtube.com/playlist?list=PLHkOv10J65FdJ67xEx01M4h-YkMrTrCWj",
-        "https://music.youtube.com/playlist?list=PLa9JuEsBib-IqbrzZeCFYpqXwJGkDsKXP",
-        "https://music.youtube.com/playlist?list=PLGM1G1GMh2hZJ2ulZoKeE6SVPmAPmktOw",
-        "https://music.youtube.com/playlist?list=PLzs4FvzqjDQrdWTl-7fIx6rztfXGMDyX6",
-        "https://music.youtube.com/playlist?list=PLUpXhnYdy9UZe-kwqU7oOS1tsZiEzsCNh",
-        "https://music.youtube.com/playlist?list=PLPMcyZuLkHmkIILiEbp1r4nmV6xbC6u1Z",
-        "https://music.youtube.com/playlist?list=PLDKwLZav3oSMFcXprdnDXXHiYMTuUACzB"
-      ]
+      "id": "sertanejo",
+      "nome": "Sertanejo",
+      "emoji": "🤠"
+    },
+    {
+      "id": "pagode",
+      "nome": "Pagode",
+      "emoji": "🥁"
+    },
+    {
+      "id": "rock",
+      "nome": "Rock Nacional",
+      "emoji": "🎸"
+    },
+    {
+      "id": "mpb",
+      "nome": "MPB",
+      "emoji": "🎶"
+    },
+    {
+      "id": "pop",
+      "nome": "Pop",
+      "emoji": "🎤"
+    },
+    {
+      "id": "festa",
+      "nome": "Axé & Festa",
+      "emoji": "🔥"
+    }
+  ],
+  "songs": [
+    {
+      "id": "s45lbJ6TRrc",
+      "title": "Raça Negra SozinhoEstou MalVolta (DVD Raça Negra & Amigos 2) Karaokê",
+      "channel": "Clubinho do Karaokê",
+      "duration": "4:53",
+      "genre": "pagode"
+    },
+    {
+      "id": "bcKiU6n_jyw",
+      "title": "🎤 É Tarde Demais - Raça Negra - Karaokê #karaokê #karaokêSamba #raçanegra",
+      "channel": "Viguiba Karaokê",
+      "duration": "3:34",
+      "genre": "pagode"
+    },
+    {
+      "id": "INhhtLeAMvA",
+      "title": "RAÇA NEGRA - REINCIDENTE ( KARAOKE )",
+      "channel": "Karaokê Club",
+      "duration": "4:48",
+      "genre": "pagode"
+    },
+    {
+      "id": "Ti21VM7ICa4",
+      "title": "Raça Negra - E Não Vou Mais Deixar Você Tão Só(Karaokê)",
+      "channel": "Karaokê Pede Mais Um",
+      "duration": "4:00",
+      "genre": "pagode"
+    },
+    {
+      "id": "WdEKYqq-Wdg",
+      "title": "Karaokê Você virou saudade (COM VOCAIS) - Alexandre Pires",
+      "channel": "Deni Toledo Karaokê 2",
+      "duration": "3:46",
+      "genre": "pagode"
+    },
+    {
+      "id": "dTJov9RQpqA",
+      "title": "Swing e Simpatia karaokê - Porque?",
+      "channel": "Bom demais KARAOKÊ",
+      "duration": "4:03",
+      "genre": "pagode"
+    },
+    {
+      "id": "JG7tdL8l6Bw",
+      "title": "Zezo Samba Canção - Karaokê/ Deixa eu te Amar",
+      "channel": "G G karaokê Show",
+      "duration": "3:31",
+      "genre": "pagode"
+    },
+    {
+      "id": "_8xTiIfXJz0",
+      "title": "Zezo Samba Canção - Karaokê/ Mulheres",
+      "channel": "G G karaokê Show",
+      "duration": "2:42",
+      "genre": "pagode"
+    },
+    {
+      "id": "NRpjVjKvK-g",
+      "title": "Zezo Samba Canção - Karaokê/ Fio de Cabelo",
+      "channel": "G G karaokê Show",
+      "duration": "3:54",
+      "genre": "pagode"
+    },
+    {
+      "id": "ic7Mi_O-HRc",
+      "title": "Zezo Samba Canção - Karaokê/ Pra não Morrer de Tristeza",
+      "channel": "G G karaokê Show",
+      "duration": "2:57",
+      "genre": "pagode"
+    },
+    {
+      "id": "KeNwz_S1CxQ",
+      "title": "Zezo Samba Canção - Karaokê/ Iracema",
+      "channel": "G G karaokê Show",
+      "duration": "3:29",
+      "genre": "pagode"
+    },
+    {
+      "id": "cKWXuzfRVAQ",
+      "title": "pagodao sa garoto de aluguel karaoke",
+      "channel": "canal do magal",
+      "duration": "2:19",
+      "genre": "pagode"
+    },
+    {
+      "id": "W1RFvhSeg0w",
+      "title": "só você não ver pagodao sa",
+      "channel": "canal do magal",
+      "duration": "4:20",
+      "genre": "pagode"
+    },
+    {
+      "id": "jLGTJGtLCGs",
+      "title": "pagodao sa senta aqui comigo no sofa",
+      "channel": "canal do magal",
+      "duration": "4:12",
+      "genre": "pagode"
+    },
+    {
+      "id": "0D4uSruodZQ",
+      "title": "pagodao sa eu te amo eu te amo karaoke",
+      "channel": "canal do magal",
+      "duration": "5:44",
+      "genre": "pagode"
+    },
+    {
+      "id": "4L1BFPCUyrg",
+      "title": "Raça Negra - Solidão - karaokê (versão original)",
+      "channel": "LADO B KARAOKÊ",
+      "duration": "3:22",
+      "genre": "pagode"
+    },
+    {
+      "id": "DZRG4uvKBbA",
+      "title": "INSTINTO GAMADINHO KARAOKE",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "3:26",
+      "genre": "pagode"
+    },
+    {
+      "id": "yb8xW_unP6I",
+      "title": "Karaokê - Dona da Minha Cabeça - Péricles e Geraldo Azevedo (PAGODE)",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "3:18",
+      "genre": "pagode"
+    },
+    {
+      "id": "DRwtDaY9FJA",
+      "title": "PRETEXTO - @ImaginasambaOficial Karaokê (Letra Completa) (Playback)",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "3:33",
+      "genre": "pagode"
+    },
+    {
+      "id": "rrHKBC4_NPc",
+      "title": "Karaokê A CARTA - Exalta Samba",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "4:42",
+      "genre": "pagode"
+    },
+    {
+      "id": "pyoUndbe5ic",
+      "title": "Karaokê Com Você Tô Completo - Imagina Samba",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "3:27",
+      "genre": "pagode"
+    },
+    {
+      "id": "lrfc4f3_0d4",
+      "title": "Karaokê Essa Tal Liberdade - SPC",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "4:05",
+      "genre": "pagode"
+    },
+    {
+      "id": "h-vuhSIeXH4",
+      "title": "ME BLOQUEIA - FERRUGEM (Karaoke Version)",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "3:17",
+      "genre": "pagode"
+    },
+    {
+      "id": "g1PqXzyfg78",
+      "title": "Karaokê SINAIS - SORRISO MAROTO",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "4:04",
+      "genre": "pagode"
+    },
+    {
+      "id": "pElu6c9qf-Y",
+      "title": "REFÉM - DILSINHO (Karaoke Version)",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "3:42",
+      "genre": "pagode"
+    },
+    {
+      "id": "ioCjG0RP9Lo",
+      "title": "NEM UM TOQUE - SUEL (Karaoke Version)",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "3:50",
+      "genre": "pagode"
+    },
+    {
+      "id": "ijKEErof_Lc",
+      "title": "INSTINTO GICA - KARAOKÊ",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "3:15",
+      "genre": "pagode"
+    },
+    {
+      "id": "jAFNzz7VNKU",
+      "title": "karaokê Modo Absurdo - Ferrugem",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "3:14",
+      "genre": "pagode"
+    },
+    {
+      "id": "mH4r_A2xXSU",
+      "title": "AQUELE LUGAR - Grupo Menos É Mais (Karaoke Version)",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "2:45",
+      "genre": "pagode"
+    },
+    {
+      "id": "Wcr-mNb01ro",
+      "title": "Karaokê FAROL DAS ESTRELAS - Soweto",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "3:52",
+      "genre": "pagode"
+    },
+    {
+      "id": "mQoEhe4T1aQ",
+      "title": "POR FAVOR - Gamadinho (Karaoke Version)",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "3:05",
+      "genre": "pagode"
+    },
+    {
+      "id": "9UzjIRfBi5c",
+      "title": "AMOR PERFEITO - Thiaguinho Versão Pagode (Karaoke Version)",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "3:12",
+      "genre": "pagode"
+    },
+    {
+      "id": "5L1WU-7CexA",
+      "title": "KARAOKÊ – NOSSO PRIMEIRO BEIJO- GLÓRIA GROOVE - Playback Exclusivo",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "2:42",
+      "genre": "pagode"
+    },
+    {
+      "id": "sYGNwaBYhnA",
+      "title": "EM BUSCAR DA MINHA SORTE Thiaguinho KARAOKÊ",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "3:05",
+      "genre": "pagode"
+    },
+    {
+      "id": "OExB7_LPJKM",
+      "title": "VELOCIDADE DA LUZ GRUPO REVELAÇÃO KARAOKE",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "3:43",
+      "genre": "pagode"
+    },
+    {
+      "id": "OyUYxaBRdz0",
+      "title": "MAIS DO MESMO - MENOS É MAIS KARAOKE",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "2:55",
+      "genre": "pagode"
+    },
+    {
+      "id": "3SiKg__ls74",
+      "title": "MALICIOSA LUDMILA KARAOKE",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "2:46",
+      "genre": "pagode"
+    },
+    {
+      "id": "9gk462RH9Bo",
+      "title": "Karaokê CORAÇÃO PARTIDO – Menos é Mais | A Melhor Versão pra Você Cantar! 🎧",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "3:08",
+      "genre": "pagode"
+    },
+    {
+      "id": "9a7m__CswEY",
+      "title": "Karaoke Tubarões – Pagode (Versão Exclusiva)",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "2:09",
+      "genre": "pagode"
+    },
+    {
+      "id": "mRTm76Ch7CY",
+      "title": "Karaokê BOTECORAPIA - Alexandre Pires e Léo Santana",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "3:04",
+      "genre": "pagode"
+    },
+    {
+      "id": "52PFmAK0zl8",
+      "title": "Karaokê - O Que é Que Eu Faço Amanhã - Ferrugem",
+      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "duration": "4:53",
+      "genre": "pagode"
+    },
+    {
+      "id": "EYZrTfVS3Io",
+      "title": "Cazuza - O Tempo Não Para (Versão Karaokê)",
+      "channel": "PARTY TYME KARAOKE em português",
+      "duration": "4:48",
+      "genre": "rock"
+    },
+    {
+      "id": "bvO9hWfgEew",
+      "title": "Karaokê - Na sua estante - Pitty 🎤",
+      "channel": "Karaokê Line",
+      "duration": "3:53",
+      "genre": "rock"
+    },
+    {
+      "id": "smQkgTpbhtE",
+      "title": "Karaokê - Olhos certos - Detonautas 🎤",
+      "channel": "Karaokê Line",
+      "duration": "4:26",
+      "genre": "rock"
+    },
+    {
+      "id": "TDsQiQuxo_o",
+      "title": "Primeiros Erros - Capital Inicial / VERSÃO KARAOKÊ",
+      "channel": "Viguiba Karaokê",
+      "duration": "4:03",
+      "genre": "rock"
+    },
+    {
+      "id": "-JPD6100h4w",
+      "title": "Nenhum de Nós - O Astronauta de mármore - Karaokê",
+      "channel": "Clubinho do Karaokê",
+      "duration": "3:35",
+      "genre": "rock"
+    },
+    {
+      "id": "BmMKbefmrIE",
+      "title": "Aonde Quer Que Eu Vá - Paralamas do Sucesso (Playback) Com Letra",
+      "channel": "Mykéias Bemol",
+      "duration": "4:20",
+      "genre": "rock"
+    },
+    {
+      "id": "rVY_xtS8mFw",
+      "title": "Karaokê - Aonde Quer Que Eu Vá - Os Paralamas do Sucesso 🎤",
+      "channel": "Karaokê Line",
+      "duration": "4:37",
+      "genre": "rock"
+    },
+    {
+      "id": "nRBGHmi2rOU",
+      "title": "Charlie Brown Jr O Preço Karaokê",
+      "channel": "Projeto Ac4",
+      "duration": "3:31",
+      "genre": "rock"
+    },
+    {
+      "id": "NPvMO_11q0I",
+      "title": "Nx Zero - Cedo ou Tarde - Karaoke Real",
+      "channel": "Karaoke Real ",
+      "duration": "3:15",
+      "genre": "rock"
+    },
+    {
+      "id": "rE0-KRhSmzY",
+      "title": "NX Zero - Razões E Emoções (Versão Karaokê)",
+      "channel": "PARTY TYME KARAOKE em português",
+      "duration": "3:43",
+      "genre": "rock"
+    },
+    {
+      "id": "oPEsF8Rj0w8",
+      "title": "Tempo Perdido - Legião Urbana (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:54",
+      "genre": "rock"
+    },
+    {
+      "id": "p_YV3w0M2Rk",
+      "title": "Marisa Monte- Ainda Bem - Karaokê",
+      "channel": "Karaokê Show Oficial",
+      "duration": "3:33",
+      "genre": "mpb"
+    },
+    {
+      "id": "phebOheeiqA",
+      "title": "Jorge Ben Jor Chove Chuva Karaokê",
+      "channel": "Joka Campos",
+      "duration": "3:00",
+      "genre": "mpb"
+    },
+    {
+      "id": "AqHOwBsQEuo",
+      "title": "Olhos Coloridos - Sandra de Sá - Karaokê",
+      "channel": "Karaokê Show Oficial",
+      "duration": "4:23",
+      "genre": "mpb"
+    },
+    {
+      "id": "w5Neh72ngfc",
+      "title": "Tim Maia - Gostava tanto de você - Karaoke",
+      "channel": "Karaokes do M@rcio",
+      "duration": "3:14",
+      "genre": "mpb"
+    },
+    {
+      "id": "lLebQLRbhxg",
+      "title": "Karaokê Tim Maia Vale Tudo",
+      "channel": "karaokê🎤🎧SansaoVerissimo@",
+      "duration": "3:03",
+      "genre": "mpb"
+    },
+    {
+      "id": "FdyAd-6QZsc",
+      "title": "Karaokê Tim Maia Não Quero Dinheiro",
+      "channel": "karaokê🎤🎧SansaoVerissimo@",
+      "duration": "3:04",
+      "genre": "mpb"
+    },
+    {
+      "id": "EN-pxdi78fY",
+      "title": "Karaokê Tim Maia Descobridor dos Sete Mares ( Playback completo )",
+      "channel": "karaokê🎤🎧SansaoVerissimo@",
+      "duration": "2:47",
+      "genre": "mpb"
+    },
+    {
+      "id": "MUUMF2I8JhA",
+      "title": "Promessas Demais Ney Matogrosso Karaoke",
+      "channel": "VALDATA KARAOKE MUSICAL",
+      "duration": "4:25",
+      "genre": "mpb"
+    },
+    {
+      "id": "ThH8var4zX8",
+      "title": "Karaokê Alceu Valença Girassol",
+      "channel": "karaokê🎤🎧SansaoVerissimo@",
+      "duration": "2:55",
+      "genre": "mpb"
+    },
+    {
+      "id": "j_es_cw8ehE",
+      "title": "CASSIA ELLER ECT KARAOKE",
+      "channel": "LAURO LOPES KARAOKÊ",
+      "duration": "3:47",
+      "genre": "mpb"
+    },
+    {
+      "id": "M1Xd2bkFZAw",
+      "title": "Karaokê Zé Ramalho - Chão De Giz",
+      "channel": "DeDeCult",
+      "duration": "4:01",
+      "genre": "mpb"
+    },
+    {
+      "id": "CxrtM0U1lsY",
+      "title": "Karaokê Zé Ramalho - Avôhai",
+      "channel": "DeDeCult",
+      "duration": "5:12",
+      "genre": "mpb"
+    },
+    {
+      "id": "_oX23r5VxAM",
+      "title": "Karaoke Raul Seixas - Medo da chuva Karaoke",
+      "channel": "edmilsom28",
+      "duration": "2:50",
+      "genre": "mpb"
+    },
+    {
+      "id": "-1iqy6KDb6E",
+      "title": "Raul Seixas - Maluco Beleza - Karaoke",
+      "channel": "Karaokes do M@rcio",
+      "duration": "3:47",
+      "genre": "mpb"
+    },
+    {
+      "id": "ERdIK2RAVS0",
+      "title": "Raul Seixas - Tente Outra Vez - Karaokê",
+      "channel": "BornOnTheBayouSD",
+      "duration": "2:14",
+      "genre": "mpb"
+    },
+    {
+      "id": "PDNDSe--DZQ",
+      "title": "Zé Ramalho Mulher Nova, Bonita e Carinhosa Karaokê",
+      "channel": "Clubinho do Karaokê",
+      "duration": "3:58",
+      "genre": "mpb"
+    },
+    {
+      "id": "SaTpnqRX_mo",
+      "title": "Karaokê Cássia Eller - O segundo sol",
+      "channel": "DeDeCult",
+      "duration": "4:27",
+      "genre": "mpb"
+    },
+    {
+      "id": "449RK516Ptg",
+      "title": "When A Man Loves A Woman (KARAOKE) | Michael Bolton",
+      "channel": "Pinoy Karaoke Battle",
+      "duration": "4:08",
+      "genre": "pop"
+    },
+    {
+      "id": "2-G6OcQ48CU",
+      "title": "I Will Always Love You (KARAOKE) | Whitney Houston",
+      "channel": "Pinoy Karaoke Battle",
+      "duration": "4:34",
+      "genre": "pop"
+    },
+    {
+      "id": "BN_PRww8RtA",
+      "title": "Hard To Say I'm Sorry (KARAOKE) | Chicago",
+      "channel": "Pinoy Karaoke Battle",
+      "duration": "4:02",
+      "genre": "pop"
+    },
+    {
+      "id": "MIssH_Rn4ZY",
+      "title": "Photograph - Ed Sheeran (KARAOKE VERSION) with BACKING VOCAL 🎤",
+      "channel": "GOOD HOPE BRAZIL",
+      "duration": "4:48",
+      "genre": "pop"
+    },
+    {
+      "id": "4cp5cONMgao",
+      "title": "Can You Feel the Love Tonight - Elton John [ KARAOKE VERSION ] Original Male Key",
+      "channel": "Relaxing Musical",
+      "duration": "4:11",
+      "genre": "pop"
+    },
+    {
+      "id": "x2J4QGcUXVE",
+      "title": "Stars (KARAOKE) | Simply Red",
+      "channel": "Pinoy Karaoke Battle",
+      "duration": "4:36",
+      "genre": "pop"
+    },
+    {
+      "id": "o95LKdklh2Y",
+      "title": "Always Remember Us this Way Lady Gaga Karaoke Minus1 Version",
+      "channel": "Karaoke Bomb 💣",
+      "duration": "3:37",
+      "genre": "pop"
+    },
+    {
+      "id": "eIZPQouGQAU",
+      "title": "Maná - Vivir Sin Aire - karaokê (versão acústica ao vivo)",
+      "channel": "LADO B KARAOKÊ",
+      "duration": "5:45",
+      "genre": "pop"
+    },
+    {
+      "id": "3rhi7Km_aAo",
+      "title": "Back For Good Karaoke Version by Gary Barlow/Take That #pop",
+      "channel": "Karaoke Bomb 💣",
+      "duration": "4:10",
+      "genre": "pop"
+    },
+    {
+      "id": "DBC9d4wp-sY",
+      "title": "Aquecimento vocal FEMININO RÁPIDO 2 MIN contralto mezzo soprano Como aquecer a voz antes de cantar",
+      "channel": "Claudio Olliver Vocal Coach",
+      "duration": "8:45",
+      "genre": "pop"
+    },
+    {
+      "id": "hetd0gGHAE4",
+      "title": "Enchanted - Taylor Swift (Karaoke)",
+      "channel": "Mi Balmz Karaoke Tracks",
+      "duration": "6:07",
+      "genre": "pop"
+    },
+    {
+      "id": "-ZchzSxMwPY",
+      "title": "Kiss From a Rose - Seal (KARAOKE VERSION) with BACKING VOCAL🎤",
+      "channel": "GOOD HOPE BRAZIL",
+      "duration": "5:24",
+      "genre": "pop"
+    },
+    {
+      "id": "os-sWKlQKNc",
+      "title": "Bon Jovi - These Days (Karaoke)",
+      "channel": "Songpan Karaoke",
+      "duration": "6:28",
+      "genre": "pop"
+    },
+    {
+      "id": "Lbohqhuo28s",
+      "title": "THE LADY IN RED - Chris De Burgh (HD Karaoke)",
+      "channel": "Atomic Karaoke... ",
+      "duration": "4:25",
+      "genre": "pop"
+    },
+    {
+      "id": "ZhX527lpXus",
+      "title": "Heaven - Bryan Adams (Karaoke version)",
+      "channel": "Bryan Adams",
+      "duration": "4:27",
+      "genre": "pop"
+    },
+    {
+      "id": "chUl_iZ7GWQ",
+      "title": "Hazard – Richard Marx 🎶🕵️ - Karaoke 🎤✨",
+      "channel": "Mic Magic Karaoke",
+      "duration": "5:17",
+      "genre": "pop"
+    },
+    {
+      "id": "prR1voH-nFc",
+      "title": "Lonely is the Night - Air Supply (Acoustic karaoke)",
+      "channel": "Acoustic Lounge",
+      "duration": "4:32",
+      "genre": "pop"
+    },
+    {
+      "id": "bXhYQ87hTog",
+      "title": "KARAOKÊ - Sequência Elétrico - Biguinho Sensação - Carnaval Atualizado 2024",
+      "channel": "Karaokê - Luan Diniz ",
+      "duration": "7:18",
+      "genre": "festa"
+    },
+    {
+      "id": "xHld8-_stgs",
+      "title": "Karaokê - O Menino de Vó Vai Deixar Vovó - Axé Elétrico (Carnaval)",
+      "channel": "Karaokê - Luan Diniz ",
+      "duration": "2:32",
+      "genre": "festa"
+    },
+    {
+      "id": "2qY-bboZtMI",
+      "title": "Karaokê - Praieiro - Axé Elétrico (Carnaval)",
+      "channel": "Karaokê - Luan Diniz ",
+      "duration": "2:30",
+      "genre": "festa"
+    },
+    {
+      "id": "hQHmzeIT77Y",
+      "title": "Karaokê - Diga Que Valeu - Bell Marques (Chiclete com Banana) - Axé Elétrico (Carnaval)",
+      "channel": "Karaokê - Luan Diniz ",
+      "duration": "2:46",
+      "genre": "festa"
+    },
+    {
+      "id": "46Uc8-XFZm0",
+      "title": "Karaokê - Jumentinho - Carnaval (Axé Elétrico)",
+      "channel": "Karaokê - Luan Diniz ",
+      "duration": "3:11",
+      "genre": "festa"
+    },
+    {
+      "id": "-ONX8QKfNPM",
+      "title": "Karaokê - Daqui Pra Sempre - Tom Masculino - Playback de Axé com letra (CARNAVAL)",
+      "channel": "Karaokê - Luan Diniz ",
+      "duration": "2:26",
+      "genre": "festa"
+    },
+    {
+      "id": "1bPQ3O22ads",
+      "title": "KARAOKÊ - Sequência Elétrico - Carnaval Atualizado 2024",
+      "channel": "Karaokê - Luan Diniz ",
+      "duration": "10:31",
+      "genre": "festa"
+    },
+    {
+      "id": "Q0AGIXtvdcs",
+      "title": "Karaokê - Daqui Pra Sempre - Tom Feminino - Playback de Axé com letra (CARNAVAL)",
+      "channel": "Karaokê - Luan Diniz ",
+      "duration": "2:26",
+      "genre": "festa"
     }
   ]
 }
