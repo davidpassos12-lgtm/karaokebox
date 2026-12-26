@@ -1,0 +1,53 @@
+{
+  "instrucoes": "Cole o link completo de 1 ou mais playlists públicas de karaokê do YouTube em cada gênero. Depois, rode a automação na aba Actions do GitHub.",
+  "generos": [
+    {
+      "id": "sertanejo",
+      "nome": "Sertanejo",
+      "emoji": "🤠",
+      "playlists": [
+        "COLE_AQUI_O_LINK_DA_PLAYLIST_DE_SERTANEJO"
+      ]
+    },
+    {
+      "id": "pagode",
+      "nome": "Pagode",
+      "emoji": "🥁",
+      "playlists": [
+        "COLE_AQUI_O_LINK_DA_PLAYLIST_DE_PAGODE"
+      ]
+    },
+    {
+      "id": "rock",
+      "nome": "Rock Nacional",
+      "emoji": "🎸",
+      "playlists": [
+        "COLE_AQUI_O_LINK_DA_PLAYLIST_DE_ROCK"
+      ]
+    },
+    {
+      "id": "mpb",
+      "nome": "MPB",
+      "emoji": "🎶",
+      "playlists": [
+        "COLE_AQUI_O_LINK_DA_PLAYLIST_DE_MPB"
+      ]
+    },
+    {
+      "id": "pop",
+      "nome": "Pop",
+      "emoji": "🎤",
+      "playlists": [
+        "COLE_AQUI_O_LINK_DA_PLAYLIST_DE_POP"
+      ]
+    },
+    {
+      "id": "festa",
+      "nome": "Axé & Festa",
+      "emoji": "🔥",
+      "playlists": [
+        "COLE_AQUI_O_LINK_DA_PLAYLIST_DE_FESTA"
+      ]
+    }
+  ]
+}

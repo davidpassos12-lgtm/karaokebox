@@ -1,0 +1,13 @@
+{
+  "updatedAt": null,
+  "totalSongs": 0,
+  "genres": [
+    { "id": "sertanejo", "nome": "Sertanejo", "emoji": "🤠" },
+    { "id": "pagode", "nome": "Pagode", "emoji": "🥁" },
+    { "id": "rock", "nome": "Rock Nacional", "emoji": "🎸" },
+    { "id": "mpb", "nome": "MPB", "emoji": "🎶" },
+    { "id": "pop", "nome": "Pop", "emoji": "🎤" },
+    { "id": "festa", "nome": "Axé & Festa", "emoji": "🔥" }
+  ],
+  "songs": []
+}
