@@ -72,4 +72,1179 @@
   <!-- Setup Warning Banner (shown only if config.js was not filled yet) -->
   <div id="configWarning" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-950/95 p-6">
     <div class="max-w-lg rounded-2xl border border-amber-500/40 bg-slate-900 p-6 text-center shadow-2xl">
-      <div class="mx-auto mb-3
+      <div class="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-xl bg-amber-500/20 text-amber-300">
+        <i data-lucide="wrench" class="h-6 w-6"></i>
+      </div>
+      <h1 class="text-lg font-bold text-white">Falta colar seu Firebase no arquivo config.js</h1>
+      <p class="mt-2 text-sm text-slate-300">
+        Abra o arquivo <code class="rounded bg-slate-800 px-1.5 py-0.5 text-cyan-300">config.js</code> no seu repositório do GitHub e substitua os campos de exemplo pelo seu <strong>firebaseConfig</strong>. Assim que salvar, recarregue esta página!
+      </p>
+    </div>
+  </div>
+
+  <!-- ==================== SMART TV MODE ==================== -->
+  <div id="tvMode" class="hidden fixed inset-0 flex flex-col bg-black">
+    <div class="stage-bg relative flex-1 overflow-hidden">
+      <div id="ytPlayerContainer" class="absolute inset-0 z-10 hidden">
+        <div id="ytPlayer"></div>
+      </div>
+
+      <!-- Floating Emojis Layer -->
+      <div id="tvEmojiLayer" class="pointer-events-none absolute inset-0 z-30 overflow-hidden"></div>
+
+      <!-- Shoutout ("Mande um Alô") Banner -->
+      <div id="tvShoutoutBanner" class="hidden pointer-events-none absolute left-1/2 top-5 z-40 w-[min(90vw,640px)] -translate-x-1/2">
+        <div class="shoutout-animate flex items-center gap-3 rounded-2xl border border-fuchsia-400/40 bg-slate-950/90 px-5 py-3.5 shadow-2xl shadow-fuchsia-500/20 backdrop-blur-md">
+          <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-fuchsia-500 to-cyan-500 text-xl">
+            📣
+          </div>
+          <div class="min-w-0">
+            <p id="tvShoutoutSender" class="text-[11px] font-bold uppercase tracking-wider text-cyan-300">Recado da Plateia</p>
+            <p id="tvShoutoutText" class="truncate text-base font-extrabold text-white sm:text-lg"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Persistent Corner QR Code (when playing) -->
+      <div id="tvCornerQr" class="hidden absolute right-4 top-4 z-30 flex items-center gap-3 rounded-2xl bg-slate-950/85 p-2.5 backdrop-blur-md ring-1 ring-white/15">
+        <div id="qrSmall" class="rounded-lg bg-white p-1.5"></div>
+        <div class="pr-1">
+          <p class="text-[10px] font-bold uppercase tracking-wider text-cyan-300">Pedir música</p>
+          <p id="tvRoomCodeSmall" class="text-base font-extrabold tracking-widest text-white">----</p>
+          <p class="text-[10px] text-slate-300">Aponte a câmera</p>
+        </div>
+      </div>
+
+      <!-- Current Singer Badge (when playing) -->
+      <div id="tvNowPlayingBadge" class="hidden absolute left-4 top-4 z-30 max-w-[55%] rounded-2xl bg-slate-950/80 px-4 py-2.5 backdrop-blur-md ring-1 ring-white/15">
+        <p class="text-[11px] font-semibold text-fuchsia-300">
+          🎤 Cantando agora: <strong id="tvSingerLabel" class="text-white">---</strong>
+        </p>
+        <p id="tvTitleLabel" class="truncate text-sm font-bold text-white">---</p>
+        <p id="tvLiveScoreLabel" class="hidden mt-0.5 text-[11px] font-bold text-amber-300"></p>
+      </div>
+
+      <!-- Score Reveal Overlay (end of song) -->
+      <div id="tvScoreOverlay" class="hidden absolute inset-0 z-40 flex flex-col items-center justify-center bg-slate-950/92 p-6 text-center backdrop-blur-md">
+        <div class="mb-3 text-6xl">🏆</div>
+        <p class="text-xs font-bold uppercase tracking-[0.25em] text-cyan-300">Nota da Plateia</p>
+        <h2 id="tvScoreSinger" class="mt-2 text-3xl font-extrabold text-white sm:text-4xl">---</h2>
+        <p id="tvScoreSong" class="mt-1 max-w-xl truncate text-sm text-slate-300 sm:text-base">---</p>
+        <div class="mt-5 flex items-baseline gap-2 rounded-3xl border border-amber-400/40 bg-gradient-to-br from-amber-500/20 to-fuchsia-500/20 px-10 py-5 shadow-2xl">
+          <span id="tvScoreValue" class="text-6xl font-black text-amber-300 sm:text-7xl">10.0</span>
+          <span class="text-xl font-bold text-amber-200/80">/ 10</span>
+        </div>
+        <p id="tvScoreMeta" class="mt-3 text-sm font-medium text-slate-300"></p>
+        <p class="mt-4 text-xs text-slate-400">Preparando a próxima música...</p>
+      </div>
+
+      <!-- Unlock Overlay (Smart TV Autoplay Rule) -->
+      <div id="tvUnlockOverlay" class="absolute inset-0 z-40 flex flex-col items-center justify-center bg-slate-950/92 p-6 text-center backdrop-blur-sm">
+        <div class="mb-5 flex h-20 w-20 items-center justify-center rounded-3xl bg-gradient-to-br from-fuchsia-500 to-indigo-600 shadow-2xl shadow-fuchsia-500/30">
+          <i data-lucide="mic-2" class="h-10 w-10 text-white"></i>
+        </div>
+        <h1 class="text-3xl font-extrabold text-white sm:text-4xl">KaraokêBox</h1>
+        <p class="mt-2 max-w-md text-sm text-slate-300 sm:text-base">
+          Aperte <strong>OK</strong> no controle da Smart TV uma única vez para liberar o som e os efeitos. Depois, os celulares comandam tudo sozinhos.
+        </p>
+        <button type="button" id="tvStartBtn" class="mt-6 inline-flex items-center gap-2.5 rounded-2xl bg-gradient-to-r from-fuchsia-500 to-indigo-600 px-8 py-4 text-lg font-bold text-white shadow-xl shadow-fuchsia-500/30 transition hover:brightness-110 focus:outline-none focus:ring-4 focus:ring-cyan-400">
+          <i data-lucide="play" class="h-5 w-5 fill-current"></i>
+          <span>Iniciar Karaokê na TV</span>
+        </button>
+
+        <button type="button" id="openPhoneJoinBtn" class="mt-6 text-xs font-medium text-slate-400 underline underline-offset-4 hover:text-white">
+          Está abrindo pelo celular? Toque aqui para digitar o código da sala
+        </button>
+      </div>
+
+      <!-- Idle Screen (Waiting for First Song + Top 3 Ranking) -->
+      <div id="tvIdleOverlay" class="hidden absolute inset-0 z-20 flex flex-col items-center justify-center p-6 text-center">
+        <div class="flex flex-col items-center gap-8 md:flex-row md:items-center">
+          <div class="flex flex-col items-center">
+            <div class="rounded-3xl bg-white p-4 shadow-2xl">
+              <div id="qrLarge"></div>
+            </div>
+            <p class="mt-4 text-xs font-bold uppercase tracking-widest text-cyan-300">Código da Sala</p>
+            <p id="tvRoomCodeLarge" class="mt-1 text-4xl font-extrabold tracking-[0.2em] text-white sm:text-5xl">----</p>
+          </div>
+
+          <div id="tvIdleRankingBox" class="hidden w-72 rounded-3xl border border-white/10 bg-slate-950/75 p-5 text-left backdrop-blur-md">
+            <p class="text-xs font-bold uppercase tracking-wider text-amber-300">🏆 Ranking da Noite</p>
+            <div id="tvIdleRankingList" class="mt-3 space-y-2.5"></div>
+          </div>
+        </div>
+        <h2 class="mt-5 text-lg font-bold text-white sm:text-2xl">Escaneie o QR Code no celular para pedir músicas, mandar emojis e votar!</h2>
+        <p class="mt-1 text-xs text-slate-300 sm:text-sm">Sem instalar aplicativo e sem precisar de login.</p>
+      </div>
+    </div>
+
+    <!-- TV Bottom Bar (Up Next + Quick Controls) -->
+    <footer class="z-30 flex flex-wrap items-center justify-between gap-3 border-t border-slate-800 bg-slate-950 px-5 py-3">
+      <div class="flex min-w-0 items-center gap-2.5 text-sm">
+        <span class="shrink-0 rounded-md bg-cyan-500/20 px-2 py-0.5 text-xs font-bold uppercase text-cyan-300">A seguir</span>
+        <span id="tvNextSongText" class="truncate font-medium text-slate-200">Fila livre — escaneie o QR Code para pedir uma música</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button type="button" id="tvPauseBtn" class="rounded-xl bg-slate-800 px-3.5 py-2 text-xs font-semibold text-white hover:bg-slate-700">
+          Pausar / Tocar
+        </button>
+        <button type="button" id="tvSkipBtn" class="rounded-xl bg-indigo-600 px-3.5 py-2 text-xs font-semibold text-white hover:bg-indigo-500">
+          Próxima ⏭
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ==================== PHONE JOIN MODAL ==================== -->
+  <div id="joinRoomModal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-950/95 p-5">
+    <div class="w-full max-w-sm rounded-2xl border border-slate-800 bg-slate-900 p-6">
+      <h2 class="text-lg font-bold text-white">Entrar na sala da TV</h2>
+      <p class="mt-1 text-xs text-slate-400">Digite o código de 4 letras que aparece no canto da Smart TV.</p>
+      <input id="joinCodeInput" type="text" maxlength="6" placeholder="Ex.: K4B9" class="mt-4 w-full rounded-xl border border-slate-700 bg-slate-950 px-4 py-3 text-center text-lg font-extrabold uppercase tracking-widest text-white focus:border-fuchsia-500 focus:outline-none" />
+      <div class="mt-4 flex gap-2">
+        <button type="button" id="cancelJoinBtn" class="flex-1 rounded-xl bg-slate-800 py-2.5 text-xs font-semibold text-slate-300">Voltar</button>
+        <button type="button" id="confirmJoinBtn" class="flex-1 rounded-xl bg-fuchsia-600 py-2.5 text-xs font-bold text-white">Conectar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SMARTPHONE REMOTE MODE ==================== -->
+  <div id="phoneMode" class="hidden mx-auto flex min-h-screen max-w-md flex-col bg-slate-950">
+    <header class="sticky top-0 z-30 border-b border-slate-800 bg-slate-950/95 px-4 py-3 backdrop-blur-md">
+      <div class="flex items-center justify-between gap-2">
+        <div class="min-w-0">
+          <h1 class="text-base font-extrabold text-white">KaraokêBox</h1>
+          <p class="text-[11px] font-medium text-emerald-400">● Sala <span id="phoneRoomCode">----</span></p>
+        </div>
+        <div class="flex rounded-xl bg-slate-900 p-1 ring-1 ring-slate-800">
+          <button type="button" id="tabCatalogBtn" class="rounded-lg bg-fuchsia-600 px-2.5 py-1.5 text-xs font-semibold text-white">
+            Músicas
+          </button>
+          <button type="button" id="tabPartyBtn" class="rounded-lg px-2.5 py-1.5 text-xs font-medium text-slate-300">
+            Festa 🎉
+          </button>
+          <button type="button" id="tabQueueBtn" class="rounded-lg px-2.5 py-1.5 text-xs font-medium text-slate-300">
+            Fila <span id="phoneQueueBadge" class="ml-0.5 rounded-full bg-slate-800 px-1.5 py-0.5 text-[10px] font-bold text-cyan-300">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- PHONE TAB 1: UNIFIED CATALOG -->
+    <div id="phoneCatalogTab" class="flex flex-1 flex-col">
+      <div class="sticky top-[61px] z-20 space-y-2.5 border-b border-slate-800/80 bg-slate-950/95 p-4 backdrop-blur-md">
+        <div class="flex items-center gap-2">
+          <label for="singerNameInput" class="shrink-0 text-xs font-medium text-slate-400">Seu nome:</label>
+          <input id="singerNameInput" type="text" maxlength="22" placeholder="Quem canta ou interage?" class="w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-white focus:border-fuchsia-500 focus:outline-none" />
+        </div>
+
+        <div class="relative">
+          <i data-lucide="search" class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400"></i>
+          <input id="catalogSearchInput" type="text" placeholder="Buscar música ou cantor (ex.: Marília, Gusttavo...)" class="w-full rounded-xl border border-slate-700 bg-slate-900 py-2.5 pl-9 pr-9 text-sm text-white placeholder-slate-500 focus:border-cyan-400 focus:outline-none" />
+          <button type="button" id="clearCatalogSearchBtn" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white">
+            <i data-lucide="x" class="h-4 w-4"></i>
+          </button>
+        </div>
+
+        <div class="flex items-center justify-between gap-2 text-[11px] text-slate-400">
+          <span id="songCountLabel" class="truncate">Carregando músicas...</span>
+          <button type="button" id="surpriseMeBtn" class="shrink-0 inline-flex items-center gap-1 rounded-lg bg-gradient-to-r from-fuchsia-600 to-cyan-600 px-2.5 py-1.5 text-[11px] font-bold text-white shadow active:scale-95">
+            🎲 Surpreenda-me
+          </button>
+        </div>
+      </div>
+
+      <!-- Song Cards -->
+      <div id="phoneSongList" class="flex-1 space-y-2.5 p-4"></div>
+
+      <!-- Load More Button -->
+      <div id="loadMoreWrap" class="hidden px-4 pb-4">
+        <button type="button" id="loadMoreBtn" class="w-full rounded-xl bg-slate-900 py-3 text-xs font-bold text-cyan-300 ring-1 ring-slate-800 hover:bg-slate-800">
+          Mostrar mais músicas
+        </button>
+      </div>
+
+      <!-- Quick Manual YouTube Link Adder -->
+      <div class="border-t border-slate-800 bg-slate-900/70 p-4">
+        <p class="text-xs font-bold text-slate-200">Não achou na lista? Cole qualquer link do YouTube:</p>
+        <div class="mt-2 flex gap-2">
+          <input id="manualYoutubeInput" type="url" placeholder="https://youtu.be/..." class="flex-1 rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-xs text-white placeholder-slate-500 focus:border-fuchsia-500 focus:outline-none" />
+          <button type="button" id="addManualYoutubeBtn" class="shrink-0 rounded-xl bg-fuchsia-600 px-3.5 py-2 text-xs font-bold text-white hover:bg-fuchsia-500">
+            + Enviar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PHONE TAB 2: PARTY / INTERACTIVE -->
+    <div id="phonePartyTab" class="hidden flex-1 space-y-4 p-4">
+
+      <!-- Emoji Rain -->
+      <section class="rounded-2xl bg-slate-900 p-4 ring-1 ring-slate-800">
+        <p class="text-xs font-bold uppercase tracking-wider text-fuchsia-300">Chuva de Emojis na TV</p>
+        <p class="mt-0.5 text-[11px] text-slate-400">Toque para jogar reações ao vivo na tela!</p>
+        <div class="mt-3 grid grid-cols-5 gap-2">
+          <button type="button" data-emoji="👏" class="emoji-btn rounded-xl bg-slate-800 py-3 text-2xl transition active:scale-90 hover:bg-slate-700">👏</button>
+          <button type="button" data-emoji="🔥" class="emoji-btn rounded-xl bg-slate-800 py-3 text-2xl transition active:scale-90 hover:bg-slate-700">🔥</button>
+          <button type="button" data-emoji="😂" class="emoji-btn rounded-xl bg-slate-800 py-3 text-2xl transition active:scale-90 hover:bg-slate-700">😂</button>
+          <button type="button" data-emoji="❤️" class="emoji-btn rounded-xl bg-slate-800 py-3 text-2xl transition active:scale-90 hover:bg-slate-700">❤️</button>
+          <button type="button" data-emoji="🎤" class="emoji-btn rounded-xl bg-slate-800 py-3 text-2xl transition active:scale-90 hover:bg-slate-700">🎤</button>
+        </div>
+      </section>
+
+      <!-- Audience Voting (1 to 10) -->
+      <section class="rounded-2xl bg-slate-900 p-4 ring-1 ring-slate-800">
+        <div class="flex items-center justify-between gap-2">
+          <p class="text-xs font-bold uppercase tracking-wider text-amber-300">⭐ Votação da Plateia</p>
+          <span id="phoneVoteSummary" class="text-[11px] font-semibold text-slate-400"></span>
+        </div>
+        <div id="phoneVoteArea" class="mt-2.5"></div>
+      </section>
+
+      <!-- Shoutout ("Mande um Alô") -->
+      <section class="rounded-2xl bg-slate-900 p-4 ring-1 ring-slate-800">
+        <p class="text-xs font-bold uppercase tracking-wider text-cyan-300">📣 Mande um Alô na TV</p>
+        <p class="mt-0.5 text-[11px] text-slate-400">Aparece em destaque no topo da tela por alguns segundos.</p>
+        <div class="mt-3 flex gap-2">
+          <input id="shoutoutInput" type="text" maxlength="60" placeholder="Ex.: Solta a voz! Nota 10 no gogó!" class="flex-1 rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-xs text-white placeholder-slate-500 focus:border-cyan-400 focus:outline-none" />
+          <button type="button" id="sendShoutoutBtn" class="shrink-0 rounded-xl bg-cyan-600 px-3.5 py-2 text-xs font-bold text-white active:scale-95">
+            Enviar
+          </button>
+        </div>
+      </section>
+
+      <!-- Sound Effects Board -->
+      <section class="rounded-2xl bg-slate-900 p-4 ring-1 ring-slate-800">
+        <p class="text-xs font-bold uppercase tracking-wider text-emerald-300">🔊 Mesa de Efeitos na TV</p>
+        <div class="mt-3 grid grid-cols-2 gap-2">
+          <button type="button" data-sfx="applause" class="sfx-btn rounded-xl bg-slate-800 px-3 py-3 text-xs font-bold text-white transition active:scale-95 hover:bg-slate-700">👏 Aplausos</button>
+          <button type="button" data-sfx="airhorn" class="sfx-btn rounded-xl bg-slate-800 px-3 py-3 text-xs font-bold text-white transition active:scale-95 hover:bg-slate-700">🎺 Corneta</button>
+          <button type="button" data-sfx="laugh" class="sfx-btn rounded-xl bg-slate-800 px-3 py-3 text-xs font-bold text-white transition active:scale-95 hover:bg-slate-700">😂 Risada</button>
+          <button type="button" data-sfx="drumroll" class="sfx-btn rounded-xl bg-slate-800 px-3 py-3 text-xs font-bold text-white transition active:scale-95 hover:bg-slate-700">🥁 Tambores</button>
+        </div>
+      </section>
+
+      <!-- Night Ranking -->
+      <section class="rounded-2xl bg-slate-900 p-4 ring-1 ring-slate-800">
+        <div class="flex items-center justify-between">
+          <p class="text-xs font-bold uppercase tracking-wider text-amber-300">🏆 Ranking da Noite</p>
+          <button type="button" id="clearRankingBtn" class="hidden text-[11px] font-semibold text-rose-400">Zerar</button>
+        </div>
+        <div id="phoneRankingList" class="mt-3 space-y-2"></div>
+      </section>
+    </div>
+
+    <!-- PHONE TAB 3: QUEUE & CONTROLS -->
+    <div id="phoneQueueTab" class="hidden flex-1 space-y-4 p-4">
+      <div class="flex items-center justify-between rounded-xl bg-slate-900 px-3.5 py-3 ring-1 ring-slate-800">
+        <div>
+          <p class="text-xs font-bold text-white">Modo Anfitrião</p>
+          <p class="text-[11px] text-slate-400">Bloqueia o botão "Pular" nos celulares</p>
+        </div>
+        <button type="button" id="phoneHostLockBtn" role="switch" aria-checked="false" class="relative inline-flex h-6 w-11 items-center rounded-full bg-slate-700 transition">
+          <span id="phoneHostLockKnob" class="inline-block h-4 w-4 translate-x-1 rounded-full bg-white transition"></span>
+        </button>
+      </div>
+
+      <div>
+        <p class="mb-2 text-[11px] font-bold uppercase tracking-wider text-slate-400">Tocando na TV</p>
+        <div id="phoneNowPlayingBox" class="rounded-xl bg-slate-900 p-3.5 ring-1 ring-slate-800"></div>
+      </div>
+
+      <div>
+        <div class="mb-2 flex items-center justify-between">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Próximas na fila</p>
+          <button type="button" id="phoneClearQueueBtn" class="hidden text-xs font-semibold text-rose-400">Limpar fila</button>
+        </div>
+        <div id="phoneQueueItems" class="space-y-2"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="pointer-events-none fixed bottom-6 left-1/2 z-50 -translate-x-1/2"></div>
+
+  <script>
+    const cfg = window.KARAOKE_FIREBASE_CONFIG || {};
+    const isConfigured = cfg.apiKey && !String(cfg.apiKey).includes('COLE_SUA_API_KEY') && cfg.databaseURL;
+
+    const toastEl = document.getElementById('toast');
+    let toastTimer = null;
+    function showToast(msg, tone = 'info') {
+      const tones = {
+        info: 'bg-slate-900 text-white ring-cyan-400/40',
+        success: 'bg-emerald-950 text-emerald-100 ring-emerald-400/40',
+        warn: 'bg-amber-950 text-amber-100 ring-amber-400/40'
+      };
+      toastEl.innerHTML = `<div class="rounded-full px-4 py-2 text-xs font-semibold shadow-2xl ring-1 backdrop-blur-md ${tones[tone] || tones.info}">${msg}</div>`;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { toastEl.innerHTML = ''; }, 2600);
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&')
+        .replace(/</g, '<')
+        .replace(/>/g, '>')
+        .replace(/"/g, '"');
+    }
+
+    function normalizeText(str) {
+      return String(str || '')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase();
+    }
+
+    function extractYoutubeId(url) {
+      const m = String(url || '').match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([A-Za-z0-9_-]{11})/);
+      return m ? m[1] : '';
+    }
+
+    function generateRoomCode() {
+      const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+      let out = '';
+      for (let i = 0; i < 4; i++) out += chars[Math.floor(Math.random() * chars.length)];
+      return out;
+    }
+
+    function getDeviceId() {
+      try {
+        let id = localStorage.getItem('karaoke_device_id');
+        if (!id) {
+          id = 'd_' + Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
+          localStorage.setItem('karaoke_device_id', id);
+        }
+        return id;
+      } catch (_) {
+        return 'd_' + Math.random().toString(36).slice(2, 10);
+      }
+    }
+
+    function getPerfKey(song) {
+      if (!song || !song.id) return '';
+      return `${song.id}_${song.startedAt || 0}`.replace(/[.#$/[\]]/g, '_');
+    }
+
+    function computeVoteStats(votesObj) {
+      const vals = Object.values(votesObj || {})
+        .map((v) => Number(v))
+        .filter((n) => Number.isFinite(n) && n >= 1 && n <= 10);
+      if (vals.length === 0) return { avg: null, count: 0 };
+      const sum = vals.reduce((a, b) => a + b, 0);
+      return { avg: sum / vals.length, count: vals.length };
+    }
+
+    function getSortedRanking(rankingObj) {
+      return Object.values(rankingObj || {})
+        .filter((r) => r && typeof r.score === 'number')
+        .sort((a, b) => b.score - a.score || (b.votes || 0) - (a.votes || 0));
+    }
+
+    // ==================== WEB AUDIO SFX ENGINE (TV) ====================
+    let audioCtx = null;
+    function ensureAudioCtx() {
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return null;
+        if (!audioCtx) audioCtx = new AC();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        return audioCtx;
+      } catch (_) {
+        return null;
+      }
+    }
+
+    function playTvSfx(type) {
+      const ctx = ensureAudioCtx();
+      if (!ctx) return;
+      const now = ctx.currentTime;
+
+      try {
+        if (type === 'applause') {
+          const duration = 2.0;
+          const bufferSize = Math.floor(ctx.sampleRate * duration);
+          const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+          const data = buffer.getChannelData(0);
+          for (let i = 0; i < bufferSize; i++) {
+            data[i] = (Math.random() * 2 - 1) * 0.6;
+          }
+          for (let k = 0; k < 14; k++) {
+            const src = ctx.createBufferSource();
+            src.buffer = buffer;
+            const filter = ctx.createBiquadFilter();
+            filter.type = 'bandpass';
+            filter.frequency.value = 900 + Math.random() * 1400;
+            filter.Q.value = 1.8;
+            const gain = ctx.createGain();
+            const start = now + Math.random() * 0.35;
+            gain.gain.setValueAtTime(0.001, start);
+            gain.gain.linearRampToValueAtTime(0.14, start + 0.08);
+            gain.gain.exponentialRampToValueAtTime(0.001, start + 1.5);
+            src.connect(filter);
+            filter.connect(gain);
+            gain.connect(ctx.destination);
+            src.start(start);
+            src.stop(start + 1.6);
+          }
+        } else if (type === 'airhorn') {
+          const freqs = [392, 493.88, 587.33];
+          freqs.forEach((f) => {
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = 'sawtooth';
+            osc.frequency.setValueAtTime(f * 0.94, now);
+            osc.frequency.exponentialRampToValueAtTime(f, now + 0.07);
+            gain.gain.setValueAtTime(0.001, now);
+            gain.gain.linearRampToValueAtTime(0.11, now + 0.04);
+            gain.gain.setValueAtTime(0.11, now + 0.55);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + 0.85);
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start(now);
+            osc.stop(now + 0.9);
+          });
+        } else if (type === 'laugh') {
+          [0, 0.19, 0.38, 0.57, 0.76].forEach((offset, idx) => {
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = 'triangle';
+            const base = 440 - idx * 32;
+            osc.frequency.setValueAtTime(base, now + offset);
+            osc.frequency.exponentialRampToValueAtTime(base * 0.72, now + offset + 0.14);
+            gain.gain.setValueAtTime(0.001, now + offset);
+            gain.gain.linearRampToValueAtTime(0.22, now + offset + 0.03);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + offset + 0.15);
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start(now + offset);
+            osc.stop(now + offset + 0.17);
+          });
+        } else if (type === 'drumroll') {
+          const steps = 16;
+          for (let i = 0; i < steps; i++) {
+            const t = now + i * 0.07;
+            const buf = ctx.createBuffer(1, Math.floor(ctx.sampleRate * 0.06), ctx.sampleRate);
+            const ch = buf.getChannelData(0);
+            for (let j = 0; j < ch.length; j++) ch[j] = (Math.random() * 2 - 1) * (1 - j / ch.length);
+            const src = ctx.createBufferSource();
+            src.buffer = buf;
+            const filter = ctx.createBiquadFilter();
+            filter.type = 'highpass';
+            filter.frequency.value = 600;
+            const gain = ctx.createGain();
+            gain.gain.setValueAtTime(0.08 + (i / steps) * 0.18, t);
+            src.connect(filter);
+            filter.connect(gain);
+            gain.connect(ctx.destination);
+            src.start(t);
+          }
+          // Final boom
+          const boom = ctx.createOscillator();
+          const boomGain = ctx.createGain();
+          boom.type = 'sine';
+          boom.frequency.setValueAtTime(150, now + steps * 0.07);
+          boom.frequency.exponentialRampToValueAtTime(48, now + steps * 0.07 + 0.45);
+          boomGain.gain.setValueAtTime(0.35, now + steps * 0.07);
+          boomGain.gain.exponentialRampToValueAtTime(0.001, now + steps * 0.07 + 0.5);
+          boom.connect(boomGain);
+          boomGain.connect(ctx.destination);
+          boom.start(now + steps * 0.07);
+          boom.stop(now + steps * 0.07 + 0.55);
+        }
+      } catch (_) {}
+    }
+
+    if (!isConfigured) {
+      document.getElementById('configWarning').classList.remove('hidden');
+      lucide.createIcons();
+    } else {
+      firebase.initializeApp(cfg);
+      const db = firebase.database();
+      const params = new URLSearchParams(window.location.search);
+      const salaParam = (params.get('sala') || '').trim().toUpperCase();
+
+      if (salaParam) {
+        initPhoneMode(db, salaParam);
+      } else {
+        initTvMode(db);
+      }
+      lucide.createIcons();
+    }
+
+    // ==================== TV MODE ====================
+    function initTvMode(db) {
+      document.getElementById('tvMode').classList.remove('hidden');
+
+      let roomCode = '';
+      try {
+        roomCode = sessionStorage.getItem('karaoke_room_code') || '';
+        if (!roomCode) {
+          roomCode = generateRoomCode();
+          sessionStorage.setItem('karaoke_room_code', roomCode);
+        }
+      } catch (_) {
+        roomCode = generateRoomCode();
+      }
+
+      const joinUrl = `${window.location.origin}${window.location.pathname}?sala=${roomCode}`;
+      document.getElementById('tvRoomCodeLarge').textContent = roomCode;
+      document.getElementById('tvRoomCodeSmall').textContent = roomCode;
+
+      new QRCode(document.getElementById('qrLarge'), { text: joinUrl, width: 170, height: 170 });
+      new QRCode(document.getElementById('qrSmall'), { text: joinUrl, width: 64, height: 64 });
+
+      const roomRef = db.ref(`salas/${roomCode}`);
+      const tvSessionStart = Date.now();
+      let tvUnlocked = false;
+      let ytReady = false;
+      let player = null;
+      let currentKey = null;
+      let revealingScore = false;
+      let revealTimer = null;
+      let shoutoutTimer = null;
+      let latestState = { current: null, queue: {}, votes: {}, ranking: {} };
+
+      window.onYouTubeIframeAPIReady = function () {
+        ytReady = true;
+        if (tvUnlocked) syncTvPlayback();
+      };
+      const tag = document.createElement('script');
+      tag.src = 'https://www.youtube.com/iframe_api';
+      document.head.appendChild(tag);
+
+      function spawnFloatingEmoji(emoji) {
+        const layer = document.getElementById('tvEmojiLayer');
+        const el = document.createElement('span');
+        el.className = 'floating-emoji';
+        el.textContent = emoji;
+        el.style.left = `${8 + Math.random() * 82}%`;
+        el.style.fontSize = `${2.4 + Math.random() * 1.4}rem`;
+        layer.appendChild(el);
+        setTimeout(() => { el.remove(); }, 3500);
+      }
+
+      function showShoutout(sender, text) {
+        const banner = document.getElementById('tvShoutoutBanner');
+        document.getElementById('tvShoutoutSender').textContent = `📣 Alô de ${sender || 'Plateia'}`;
+        document.getElementById('tvShoutoutText').textContent = text;
+        banner.classList.remove('hidden');
+        clearTimeout(shoutoutTimer);
+        shoutoutTimer = setTimeout(() => {
+          banner.classList.add('hidden');
+        }, 6500);
+      }
+
+      function renderIdleRanking() {
+        const list = getSortedRanking(latestState.ranking).slice(0, 3);
+        const box = document.getElementById('tvIdleRankingBox');
+        const listEl = document.getElementById('tvIdleRankingList');
+        if (list.length === 0) {
+          box.classList.add('hidden');
+          return;
+        }
+        const medals = ['🥇', '🥈', '🥉'];
+        box.classList.remove('hidden');
+        listEl.innerHTML = list.map((r, i) => `
+          <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-900/90 px-3 py-2">
+            <div class="min-w-0">
+              <p class="truncate text-xs font-bold text-white">${medals[i] || '🎤'} ${escapeHtml(r.singer)}</p>
+              <p class="truncate text-[10px] text-slate-400">${escapeHtml(r.title)}</p>
+            </div>
+            <span class="shrink-0 rounded-lg bg-amber-500/20 px-2 py-0.5 text-xs font-extrabold text-amber-300">${r.score.toFixed(1)}</span>
+          </div>
+        `).join('');
+      }
+
+      function getQueueArray() {
+        const q = latestState.queue || {};
+        return Object.keys(q).sort().map((k) => ({ key: k, ...q[k] }));
+      }
+
+      function advanceQueue() {
+        clearTimeout(revealTimer);
+        revealingScore = false;
+        document.getElementById('tvScoreOverlay').classList.add('hidden');
+
+        const items = getQueueArray();
+        if (items.length > 0) {
+          const next = items[0];
+          roomRef.child(`queue/${next.key}`).remove();
+          roomRef.child('current').set({
+            id: next.id,
+            title: next.title,
+            singer: next.singer || 'Convidado',
+            startedAt: Date.now()
+          });
+        } else {
+          roomRef.child('current').remove();
+        }
+      }
+
+      function finishCurrentSongWithScore() {
+        if (revealingScore) return;
+        const cur = latestState.current;
+        if (!cur) {
+          advanceQueue();
+          return;
+        }
+
+        const perfKey = getPerfKey(cur);
+        const stats = computeVoteStats((latestState.votes || {})[perfKey]);
+
+        // If nobody voted, give a fun automatic applause score; otherwise use the real audience average
+        const finalScore = stats.count > 0 ? Number(stats.avg.toFixed(1)) : Number((8.5 + Math.random() * 1.5).toFixed(1));
+        const metaText = stats.count > 0
+          ? `Média de ${stats.count} voto${stats.count === 1 ? '' : 's'} da plateia`
+          : 'Sem votos da plateia — nota da casa! 🎉';
+
+        roomRef.child('ranking').push({
+          singer: cur.singer || 'Convidado',
+          title: cur.title || 'Karaokê',
+          score: finalScore,
+          votes: stats.count,
+          ts: Date.now()
+        });
+
+        revealingScore = true;
+        document.getElementById('tvScoreSinger').textContent = cur.singer || 'Convidado';
+        document.getElementById('tvScoreSong').textContent = cur.title || 'Karaokê';
+        document.getElementById('tvScoreValue').textContent = finalScore.toFixed(1);
+        document.getElementById('tvScoreMeta').textContent = metaText;
+        document.getElementById('tvScoreOverlay').classList.remove('hidden');
+
+        playTvSfx('applause');
+        for (let i = 0; i < 6; i++) {
+          setTimeout(() => spawnFloatingEmoji(['👏', '🏆', '🔥', '🎉'][i % 4]), i * 250);
+        }
+
+        clearTimeout(revealTimer);
+        revealTimer = setTimeout(() => {
+          advanceQueue();
+        }, 6500);
+      }
+
+      function playVideoOnTv(song) {
+        document.getElementById('tvIdleOverlay').classList.add('hidden');
+        document.getElementById('tvScoreOverlay').classList.add('hidden');
+        document.getElementById('ytPlayerContainer').classList.remove('hidden');
+        document.getElementById('tvCornerQr').classList.remove('hidden');
+        document.getElementById('tvNowPlayingBadge').classList.remove('hidden');
+        document.getElementById('tvSingerLabel').textContent = song.singer || 'Convidado';
+        document.getElementById('tvTitleLabel').textContent = song.title || 'Karaokê';
+
+        if (!ytReady) return;
+        if (!player) {
+          player = new YT.Player('ytPlayer', {
+            videoId: song.id,
+            playerVars: { autoplay: 1, controls: 1, rel: 0, modestbranding: 1, playsinline: 1 },
+            events: {
+              onReady: (e) => e.target.playVideo(),
+              onStateChange: (e) => {
+                if (e.data === YT.PlayerState.ENDED) {
+                  finishCurrentSongWithScore();
+                }
+              },
+              onError: () => {
+                showToast('Vídeo bloqueado pelo canal — pulando para o próximo...', 'warn');
+                setTimeout(() => advanceQueue(), 2000);
+              }
+            }
+          });
+        } else {
+          player.loadVideoById(song.id);
+        }
+      }
+
+      function syncTvPlayback() {
+        renderIdleRanking();
+
+        const items = getQueueArray();
+        const upNextEl = document.getElementById('tvNextSongText');
+        if (items.length > 0) {
+          const extra = items.length > 1 ? ` (+${items.length - 1} na fila)` : '';
+          upNextEl.textContent = `${items[0].title} — ${items[0].singer || 'Convidado'}${extra}`;
+        } else {
+          upNextEl.textContent = 'Fila livre — escaneie o QR Code para pedir uma música';
+        }
+
+        const cur = latestState.current;
+        const liveScoreEl = document.getElementById('tvLiveScoreLabel');
+        if (cur) {
+          const stats = computeVoteStats((latestState.votes || {})[getPerfKey(cur)]);
+          if (stats.count > 0) {
+            liveScoreEl.textContent = `⭐ Nota ao vivo: ${stats.avg.toFixed(1)} (${stats.count} voto${stats.count === 1 ? '' : 's'})`;
+            liveScoreEl.classList.remove('hidden');
+          } else {
+            liveScoreEl.classList.add('hidden');
+          }
+        }
+
+        if (!tvUnlocked || revealingScore) return;
+
+        if (!cur) {
+          if (items.length > 0) {
+            advanceQueue();
+            return;
+          }
+          currentKey = null;
+          document.getElementById('tvIdleOverlay').classList.remove('hidden');
+          document.getElementById('ytPlayerContainer').classList.add('hidden');
+          document.getElementById('tvCornerQr').classList.add('hidden');
+          document.getElementById('tvNowPlayingBadge').classList.add('hidden');
+          if (player && typeof player.stopVideo === 'function') player.stopVideo();
+          return;
+        }
+
+        const sig = `${cur.id}_${cur.startedAt || 0}`;
+        if (sig !== currentKey) {
+          currentKey = sig;
+          playVideoOnTv(cur);
+        }
+      }
+
+      roomRef.on('value', (snap) => {
+        latestState = snap.val() || { current: null, queue: {}, votes: {}, ranking: {} };
+        syncTvPlayback();
+      });
+
+      roomRef.child('command').on('value', (snap) => {
+        const cmd = snap.val();
+        if (!cmd || !tvUnlocked) return;
+        if (cmd.action === 'skip') {
+          advanceQueue();
+        } else if (cmd.action === 'togglePause' && player && typeof player.getPlayerState === 'function') {
+          if (player.getPlayerState() === YT.PlayerState.PLAYING) {
+            player.pauseVideo();
+          } else {
+            player.playVideo();
+          }
+        }
+        roomRef.child('command').remove();
+      });
+
+      // Live Emojis Listener
+      roomRef.child('reactions').limitToLast(15).on('child_added', (snap) => {
+        const item = snap.val();
+        if (!item || !item.emoji || !tvUnlocked) return;
+        if ((item.ts || 0) < tvSessionStart - 1000) return;
+        spawnFloatingEmoji(item.emoji);
+      });
+
+      // Live Shoutouts Listener
+      roomRef.child('shoutouts').limitToLast(5).on('child_added', (snap) => {
+        const item = snap.val();
+        if (!item || !item.text || !tvUnlocked) return;
+        if ((item.ts || 0) < tvSessionStart - 1000) return;
+        showShoutout(item.sender, item.text);
+      });
+
+      // Live SFX Listener
+      roomRef.child('sfx').on('value', (snap) => {
+        const item = snap.val();
+        if (!item || !item.type || !tvUnlocked) return;
+        if ((item.ts || 0) < tvSessionStart - 1000) return;
+        playTvSfx(item.type);
+        roomRef.child('sfx').remove();
+      });
+
+      document.getElementById('tvStartBtn').addEventListener('click', () => {
+        ensureAudioCtx();
+        tvUnlocked = true;
+        document.getElementById('tvUnlockOverlay').classList.add('hidden');
+        syncTvPlayback();
+      });
+
+      document.getElementById('tvPauseBtn').addEventListener('click', () => {
+        if (!player || typeof player.getPlayerState !== 'function') return;
+        if (player.getPlayerState() === YT.PlayerState.PLAYING) player.pauseVideo();
+        else player.playVideo();
+      });
+
+      document.getElementById('tvSkipBtn').addEventListener('click', () => advanceQueue());
+
+      const joinModal = document.getElementById('joinRoomModal');
+      document.getElementById('openPhoneJoinBtn').addEventListener('click', () => {
+        joinModal.classList.remove('hidden');
+      });
+      document.getElementById('cancelJoinBtn').addEventListener('click', () => {
+        joinModal.classList.add('hidden');
+      });
+      document.getElementById('confirmJoinBtn').addEventListener('click', () => {
+        const code = document.getElementById('joinCodeInput').value.trim().toUpperCase();
+        if (!code) return;
+        window.location.href = `${window.location.pathname}?sala=${encodeURIComponent(code)}`;
+      });
+    }
+
+    // ==================== SMARTPHONE REMOTE MODE ====================
+    function initPhoneMode(db, roomCode) {
+      document.getElementById('phoneMode').classList.remove('hidden');
+      document.getElementById('phoneRoomCode').textContent = roomCode;
+
+      const deviceId = getDeviceId();
+      const roomRef = db.ref(`salas/${roomCode}`);
+      const singerInput = document.getElementById('singerNameInput');
+      try {
+        singerInput.value = localStorage.getItem('karaoke_singer_name') || '';
+      } catch (_) {}
+      singerInput.addEventListener('input', () => {
+        try { localStorage.setItem('karaoke_singer_name', singerInput.value); } catch (_) {}
+      });
+
+      let allSongs = [];
+      let searchTerm = '';
+      let visibleLimit = 80;
+      let lastEmojiTs = 0;
+      let lastSfxTs = 0;
+      let roomData = { current: null, queue: {}, hostLocked: false, votes: {}, ranking: {} };
+
+      const tabCatalogBtn = document.getElementById('tabCatalogBtn');
+      const tabPartyBtn = document.getElementById('tabPartyBtn');
+      const tabQueueBtn = document.getElementById('tabQueueBtn');
+      const phoneCatalogTab = document.getElementById('phoneCatalogTab');
+      const phonePartyTab = document.getElementById('phonePartyTab');
+      const phoneQueueTab = document.getElementById('phoneQueueTab');
+      const searchInput = document.getElementById('catalogSearchInput');
+      const clearSearchBtn = document.getElementById('clearCatalogSearchBtn');
+      const songCountLabel = document.getElementById('songCountLabel');
+      const songListEl = document.getElementById('phoneSongList');
+      const loadMoreWrap = document.getElementById('loadMoreWrap');
+      const loadMoreBtn = document.getElementById('loadMoreBtn');
+
+      function switchTab(active) {
+        const activeClass = 'rounded-lg bg-fuchsia-600 px-2.5 py-1.5 text-xs font-semibold text-white';
+        const idleClass = 'rounded-lg px-2.5 py-1.5 text-xs font-medium text-slate-300';
+
+        phoneCatalogTab.classList.toggle('hidden', active !== 'catalog');
+        phonePartyTab.classList.toggle('hidden', active !== 'party');
+        phoneQueueTab.classList.toggle('hidden', active !== 'queue');
+
+        tabCatalogBtn.className = active === 'catalog' ? activeClass : idleClass;
+        tabPartyBtn.className = active === 'party' ? activeClass : idleClass;
+        tabQueueBtn.className = active === 'queue' ? activeClass : idleClass;
+      }
+
+      function renderSongs() {
+        const terms = normalizeText(searchTerm).split(/\s+/).filter(Boolean);
+        clearSearchBtn.classList.toggle('hidden', terms.length === 0);
+
+        const filtered = allSongs.filter((s) => {
+          if (terms.length === 0) return true;
+          const haystack = normalizeText(`${s.title || ''} ${s.channel || ''}`);
+          return terms.every((t) => haystack.includes(t));
+        });
+
+        if (terms.length > 0) {
+          songCountLabel.textContent = `${filtered.length} música${filtered.length === 1 ? '' : 's'} encontrada${filtered.length === 1 ? '' : 's'}`;
+        } else {
+          songCountLabel.textContent = `${allSongs.length} músicas na lista`;
+        }
+
+        if (filtered.length === 0) {
+          loadMoreWrap.classList.add('hidden');
+          songListEl.innerHTML = `
+            <div class="rounded-2xl border border-dashed border-slate-800 p-6 text-center">
+              <p class="text-xs font-semibold text-slate-300">${
+                allSongs.length === 0
+                  ? 'Lista ainda vazia! Rode o robô na aba Actions do GitHub ou cole um link do YouTube abaixo.'
+                  : 'Nenhuma música encontrada para essa busca. Tente outro nome ou cole o link do YouTube abaixo!'
+              }</p>
+            </div>
+          `;
+          return;
+        }
+
+        const shown = filtered.slice(0, visibleLimit);
+        songListEl.innerHTML = shown.map((s) => `
+          <div class="flex items-center justify-between gap-3 rounded-xl bg-slate-900 p-3 ring-1 ring-slate-800">
+            <div class="min-w-0">
+              <p class="truncate text-xs font-bold text-white">${escapeHtml(s.title)}</p>
+              <p class="truncate text-[11px] text-slate-400">${escapeHtml(s.channel || 'YouTube')} ${s.duration ? '• ' + escapeHtml(s.duration) : ''}</p>
+            </div>
+            <button type="button" data-vid="${escapeHtml(s.id)}" data-title="${escapeHtml(s.title)}" class="add-btn shrink-0 rounded-lg bg-indigo-600 px-3 py-2 text-xs font-bold text-white active:scale-95">
+              + Fila
+            </button>
+          </div>
+        `).join('');
+
+        if (filtered.length > visibleLimit) {
+          loadMoreWrap.classList.remove('hidden');
+          loadMoreBtn.textContent = `Mostrar mais músicas (${shown.length} de ${filtered.length})`;
+        } else {
+          loadMoreWrap.classList.add('hidden');
+        }
+      }
+
+      function renderPartyTab() {
+        const cur = roomData.current;
+        const voteArea = document.getElementById('phoneVoteArea');
+        const voteSummary = document.getElementById('phoneVoteSummary');
+
+        if (!cur) {
+          voteSummary.textContent = '';
+          voteArea.innerHTML = '<p class="text-xs text-slate-400">Assim que alguém começar a cantar na TV, você poderá dar sua nota aqui!</p>';
+        } else {
+          const perfKey = getPerfKey(cur);
+          const votesObj = (roomData.votes || {})[perfKey] || {};
+          const myVote = Number(votesObj[deviceId] || 0);
+          const stats = computeVoteStats(votesObj);
+
+          voteSummary.textContent = stats.count > 0
+            ? `Média: ${stats.avg.toFixed(1)} (${stats.count})`
+            : 'Nenhum voto ainda';
+
+          const nums = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+          voteArea.innerHTML = `
+            <p class="truncate text-xs font-bold text-white">🎤 ${escapeHtml(cur.singer || 'Convidado')}</p>
+            <p class="truncate text-[11px] text-slate-400">${escapeHtml(cur.title || 'Karaokê')}</p>
+            <div class="mt-3 grid grid-cols-5 gap-1.5">
+              ${nums.map((n) => `
+                <button type="button" data-vote="${n}" class="vote-btn rounded-xl py-2.5 text-xs font-extrabold transition active:scale-95 ${
+                  myVote === n
+                    ? 'bg-amber-400 text-slate-950 shadow-lg shadow-amber-400/30'
+                    : 'bg-slate-800 text-white hover:bg-slate-700'
+                }">${n}</button>
+              `).join('')}
+            </div>
+            ${myVote ? `<p class="mt-2 text-center text-[11px] font-semibold text-amber-300">Seu voto atual: ${myVote}/10 (pode alterar até o fim da música)</p>` : ''}
+          `;
+        }
+
+        const ranking = getSortedRanking(roomData.ranking);
+        const clearBtn = document.getElementById('clearRankingBtn');
+        const rankingEl = document.getElementById('phoneRankingList');
+        clearBtn.classList.toggle('hidden', ranking.length === 0);
+
+        if (ranking.length === 0) {
+          rankingEl.innerHTML = '<p class="text-xs text-slate-400">O ranking aparece automaticamente ao fim das apresentações.</p>';
+        } else {
+          const medals = ['🥇', '🥈', '🥉'];
+          rankingEl.innerHTML = ranking.slice(0, 10).map((r, i) => `
+            <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-950/70 px-3 py-2.5 ring-1 ring-slate-800">
+              <div class="min-w-0">
+                <p class="truncate text-xs font-bold text-white">${medals[i] || `${i + 1}º`} ${escapeHtml(r.singer)}</p>
+                <p class="truncate text-[11px] text-slate-400">${escapeHtml(r.title)}</p>
+              </div>
+              <span class="shrink-0 rounded-lg bg-amber-500/20 px-2.5 py-1 text-xs font-extrabold text-amber-300">${r.score.toFixed(1)}</span>
+            </div>
+          `).join('');
+        }
+      }
+
+      function renderQueue() {
+        const qObj = roomData.queue || {};
+        const items = Object.keys(qObj).sort().map((k) => ({ key: k, ...qObj[k] }));
+        document.getElementById('phoneQueueBadge').textContent = String(items.length);
+        document.getElementById('phoneClearQueueBtn').classList.toggle('hidden', items.length === 0);
+
+        const locked = Boolean(roomData.hostLocked);
+        const lockBtn = document.getElementById('phoneHostLockBtn');
+        const lockKnob = document.getElementById('phoneHostLockKnob');
+        lockBtn.setAttribute('aria-checked', String(locked));
+        lockBtn.className = `relative inline-flex h-6 w-11 items-center rounded-full transition ${locked ? 'bg-fuchsia-600' : 'bg-slate-700'}`;
+        lockKnob.className = `inline-block h-4 w-4 rounded-full bg-white transition ${locked ? 'translate-x-6' : 'translate-x-1'}`;
+
+        const nowBox = document.getElementById('phoneNowPlayingBox');
+        if (!roomData.current) {
+          nowBox.innerHTML = '<p class="text-xs text-slate-400">Nenhuma música tocando agora na TV.</p>';
+        } else {
+          nowBox.innerHTML = `
+            <div class="flex items-center justify-between gap-2">
+              <div class="min-w-0">
+                <p class="truncate text-xs font-bold text-white">${escapeHtml(roomData.current.title)}</p>
+                <p class="text-[11px] text-cyan-300">🎤 ${escapeHtml(roomData.current.singer || 'Convidado')}</p>
+              </div>
+              <div class="flex shrink-0 gap-1.5">
+                <button type="button" id="remotePauseBtn" class="rounded-lg bg-slate-800 px-2.5 py-2 text-xs font-semibold text-white">⏯</button>
+                <button type="button" id="remoteSkipBtn" class="rounded-lg px-3 py-2 text-xs font-semibold ${
+                  locked ? 'bg-slate-800 text-slate-500' : 'bg-rose-500/20 text-rose-300'
+                }">${locked ? '🔒' : 'Pular'}</button>
+              </div>
+            </div>
+          `;
+        }
+
+        const listEl = document.getElementById('phoneQueueItems');
+        if (items.length === 0) {
+          listEl.innerHTML = '<div class="rounded-xl border border-dashed border-slate-800 py-8 text-center text-xs text-slate-400">Fila vazia.</div>';
+        } else {
+          listEl.innerHTML = items.map((item, idx) => `
+            <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-900 p-3 ring-1 ring-slate-800">
+              <div class="flex min-w-0 items-center gap-2.5">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-slate-800 text-[11px] font-bold text-cyan-300">${idx + 1}</span>
+                <div class="min-w-0">
+                  <p class="truncate text-xs font-bold text-white">${escapeHtml(item.title)}</p>
+                  <p class="truncate text-[11px] text-slate-400">🎤 ${escapeHtml(item.singer || 'Convidado')}</p>
+                </div>
+              </div>
+              <button type="button" data-del-key="${escapeHtml(item.key)}" class="rounded-lg p-1.5 text-slate-400 hover:bg-rose-500/20 hover:text-rose-300">✕</button>
+            </div>
+          `).join('');
+        }
+      }
+
+      fetch(`./catalogo.json?t=${Date.now()}`)
+        .then((r) => r.json())
+        .then((data) => {
+          const seen = new Set();
+          allSongs = (data && data.songs ? data.songs : []).filter((s) => {
+            if (!s || !s.id || seen.has(s.id)) return false;
+            seen.add(s.id);
+            return true;
+          });
+          renderSongs();
+        })
+        .catch(() => {
+          allSongs = [];
+          renderSongs();
+        });
+
+      roomRef.on('value', (snap) => {
+        roomData = snap.val() || { current: null, queue: {}, hostLocked: false, votes: {}, ranking: {} };
+        renderQueue();
+        renderPartyTab();
+      });
+
+      searchInput.addEventListener('input', (e) => {
+        searchTerm = e.target.value;
+        visibleLimit = 80;
+        renderSongs();
+      });
+
+      clearSearchBtn.addEventListener('click', () => {
+        searchTerm = '';
+        searchInput.value = '';
+        visibleLimit = 80;
+        renderSongs();
+      });
+
+      loadMoreBtn.addEventListener('click', () => {
+        visibleLimit += 80;
+        renderSongs();
+      });
+
+      // Surprise Me (Random Song)
+      document.getElementById('surpriseMeBtn').addEventListener('click', () => {
+        if (allSongs.length === 0) {
+          showToast('Catálogo ainda carregando ou vazio.', 'warn');
+          return;
+        }
+        const picked = allSongs[Math.floor(Math.random() * allSongs.length)];
+        const singer = singerInput.value.trim() || 'Convidado';
+        roomRef.child('queue').push({ id: picked.id, title: picked.title, singer, addedAt: Date.now() });
+        showToast(`🎲 Sorteada: ${picked.title}`, 'success');
+      });
+
+      songListEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('.add-btn');
+        if (!btn) return;
+        const vid = btn.getAttribute('data-vid');
+        const title = btn.getAttribute('data-title');
+        const singer = singerInput.value.trim() || 'Convidado';
+        roomRef.child('queue').push({ id: vid, title, singer, addedAt: Date.now() });
+        showToast(`Adicionada à fila: ${title}`, 'success');
+      });
+
+      document.getElementById('addManualYoutubeBtn').addEventListener('click', () => {
+        const input = document.getElementById('manualYoutubeInput');
+        const vid = extractYoutubeId(input.value);
+        if (!vid) {
+          showToast('Cole um link válido do YouTube.', 'warn');
+          return;
+        }
+        const singer = singerInput.value.trim() || 'Convidado';
+        roomRef.child('queue').push({ id: vid, title: `Música do YouTube (${vid})`, singer, addedAt: Date.now() });
+        input.value = '';
+        showToast('Link enviado para a fila da TV!', 'success');
+      });
+
+      // Emoji Rain buttons
+      phonePartyTab.addEventListener('click', (e) => {
+        const emojiBtn = e.target.closest('.emoji-btn');
+        if (emojiBtn) {
+          const now = Date.now();
+          if (now - lastEmojiTs < 300) return;
+          lastEmojiTs = now;
+          const emoji = emojiBtn.getAttribute('data-emoji');
+          roomRef.child('reactions').push({ emoji, ts: now });
+          return;
+        }
+
+        const voteBtn = e.target.closest('.vote-btn');
+        if (voteBtn && roomData.current) {
+          const val = Number(voteBtn.getAttribute('data-vote'));
+          const perfKey = getPerfKey(roomData.current);
+          roomRef.child(`votes/${perfKey}/${deviceId}`).set(val);
+          showToast(`Nota ${val} enviada! ⭐`, 'success');
+          return;
+        }
+
+        const sfxBtn = e.target.closest('.sfx-btn');
+        if (sfxBtn) {
+          const now = Date.now();
+          if (now - lastSfxTs < 1200) {
+            showToast('Aguarde 1 segundo para o próximo efeito.', 'info');
+            return;
+          }
+          lastSfxTs = now;
+          const type = sfxBtn.getAttribute('data-sfx');
+          roomRef.child('sfx').set({ type, ts: now });
+          showToast('Efeito disparado na TV! 🔊', 'success');
+        }
+      });
+
+      // Shoutout button
+      document.getElementById('sendShoutoutBtn').addEventListener('click', () => {
+        const input = document.getElementById('shoutoutInput');
+        const text = input.value.trim();
+        if (!text) {
+          showToast('Escreva um recado curto antes de enviar.', 'warn');
+          return;
+        }
+        const sender = singerInput.value.trim() || 'Convidado';
+        roomRef.child('shoutouts').push({ sender, text, ts: Date.now() });
+        input.value = '';
+        showToast('Alô enviado para a TV! 📣', 'success');
+      });
+
+      document.getElementById('clearRankingBtn').addEventListener('click', () => {
+        roomRef.child('ranking').remove();
+        showToast('Ranking zerado.', 'info');
+      });
+
+      tabCatalogBtn.addEventListener('click', () => switchTab('catalog'));
+      tabPartyBtn.addEventListener('click', () => switchTab('party'));
+      tabQueueBtn.addEventListener('click', () => switchTab('queue'));
+
+      document.getElementById('phoneHostLockBtn').addEventListener('click', () => {
+        roomRef.child('hostLocked').set(!Boolean(roomData.hostLocked));
+      });
+
+      document.getElementById('phoneNowPlayingBox').addEventListener('click', (e) => {
+        if (e.target.closest('#remotePauseBtn')) {
+          roomRef.child('command').set({ action: 'togglePause', ts: Date.now() });
+        } else if (e.target.closest('#remoteSkipBtn')) {
+          if (roomData.hostLocked) {
+            showToast('Modo Anfitrião ativo: pular está bloqueado.', 'warn');
+            return;
+          }
+          roomRef.child('command').set({ action: 'skip', ts: Date.now() });
+        }
+      });
+
+      document.getElementById('phoneQueueItems').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-del-key]');
+        if (!btn) return;
+        roomRef.child(`queue/${btn.getAttribute('data-del-key')}`).remove();
+        showToast('Música removida da fila.', 'info');
+      });
+
+      document.getElementById('phoneClearQueueBtn').addEventListener('click', () => {
+        roomRef.child('queue').remove();
+        showToast('Fila limpa.', 'info');
+      });
+    }
+  </script>
+</body>
+</html>
