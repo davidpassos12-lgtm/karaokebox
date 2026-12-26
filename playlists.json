@@ -1,53 +1,26 @@
 {
-  "instrucoes": "Cole o link completo de 1 ou mais playlists públicas de karaokê do YouTube em cada gênero. Depois, rode a automação na aba Actions do GitHub.",
+  "instrucoes": "Cole quantos links de playlists públicas de karaokê do YouTube quiser na lista abaixo e rode o robô na aba Actions.",
   "generos": [
     {
-      "id": "sertanejo",
-      "nome": "Sertanejo",
-      "emoji": "🤠",
-      "playlists": [
-        "https://music.youtube.com/playlist?list=PLVzFqsVZwbAFMgau6D8fMi11fqcj9-Ram"
-      ]
-    },
-    {
-      "id": "pagode",
-      "nome": "Pagode",
-      "emoji": "🥁",
-      "playlists": [
-        "https://music.youtube.com/playlist?list=PLG_EDRrSIStZ-BRcG-zgxuKJ5dTWVBleJ",
-        "https://music.youtube.com/playlist?list=PL6tAsc3btYhTjY20yFTpkao5BWltiQCsX"
-      ]
-    },
-    {
-      "id": "rock",
-      "nome": "Rock Nacional",
-      "emoji": "🎸",
-      "playlists": [
-        "https://www.youtube.com/playlist?list=PLnL90Ifb_fM6jO0YAAfPXO8Y2KFHAduqR"
-      ]
-    },
-    {
-      "id": "mpb",
-      "nome": "MPB",
-      "emoji": "🎶",
-      "playlists": [
-        "https://music.youtube.com/playlist?list=PLM6HOa74ZrAaKQsRke7y9rrRDn9HmMqfo"
-      ]
-    },
-    {
-      "id": "pop",
-      "nome": "Pop",
+      "id": "todas",
+      "nome": "Todas as Músicas",
       "emoji": "🎤",
       "playlists": [
-        "https://music.youtube.com/playlist?list=PLYsWO_YHjL6lKyl9_vNxItFHjfHInelnE"
-      ]
-    },
-    {
-      "id": "festa",
-      "nome": "Axé & Festa",
-      "emoji": "🔥",
-      "playlists": [
-        "https://music.youtube.com/playlist?list=PLVEWFdQJxlnkrUuIB5NSwPpJGyr5Lj2xs"
+        "https://music.youtube.com/playlist?list=PLVzFqsVZwbAFMgau6D8fMi11fqcj9-Ram",
+        "https://www.youtube.com/playlist?list=PL_Q15fKxrBb6xsieff84zLNY012DKL6vP",
+        "https://music.youtube.com/playlist?list=PLVguYl4XPqSFW7CCFz3ysKGJG8f1CMawa",
+        "https://music.youtube.com/playlist?list=PL8wDMj3zy_f8ad5ry9gPrm1Zv8FEJIvBw",
+        "https://music.youtube.com/playlist?list=PLviVdOhMl_f0OfSwGSWPEju7YscTX1vWm",
+        "https://music.youtube.com/playlist?list=PLyv3LaUT6IO_OMDbri9qVKwvkhUutgS5Z",
+        "https://music.youtube.com/playlist?list=PLjn2aVN9MA_kHyvm0NGbowmZabvqGgCHD",
+        "https://www.youtube.com/playlist?list=PLqcAUo1pKlrhT8dNcvVmZ42u1uEGNhv4R",
+        "https://music.youtube.com/playlist?list=PLHkOv10J65FdJ67xEx01M4h-YkMrTrCWj",
+        "https://music.youtube.com/playlist?list=PLa9JuEsBib-IqbrzZeCFYpqXwJGkDsKXP",
+        "https://music.youtube.com/playlist?list=PLGM1G1GMh2hZJ2ulZoKeE6SVPmAPmktOw",
+        "https://music.youtube.com/playlist?list=PLzs4FvzqjDQrdWTl-7fIx6rztfXGMDyX6",
+        "https://music.youtube.com/playlist?list=PLUpXhnYdy9UZe-kwqU7oOS1tsZiEzsCNh",
+        "https://music.youtube.com/playlist?list=PLPMcyZuLkHmkIILiEbp1r4nmV6xbC6u1Z",
+        "https://music.youtube.com/playlist?list=PLDKwLZav3oSMFcXprdnDXXHiYMTuUACzB"
       ]
     }
   ]
