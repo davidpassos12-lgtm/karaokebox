@@ -6,7 +6,7 @@
       "nome": "Sertanejo",
       "emoji": "🤠",
       "playlists": [
-        "COLE_AQUI_O_LINK_DA_PLAYLIST_DE_SERTANEJO"
+        "https://music.youtube.com/playlist?list=PLVzFqsVZwbAFMgau6D8fMi11fqcj9-Ram"
       ]
     },
     {
@@ -14,7 +14,8 @@
       "nome": "Pagode",
       "emoji": "🥁",
       "playlists": [
-        "COLE_AQUI_O_LINK_DA_PLAYLIST_DE_PAGODE"
+        "https://music.youtube.com/playlist?list=PLG_EDRrSIStZ-BRcG-zgxuKJ5dTWVBleJ",
+        "https://music.youtube.com/playlist?list=PL6tAsc3btYhTjY20yFTpkao5BWltiQCsX"
       ]
     },
     {
@@ -22,7 +23,7 @@
       "nome": "Rock Nacional",
       "emoji": "🎸",
       "playlists": [
-        "COLE_AQUI_O_LINK_DA_PLAYLIST_DE_ROCK"
+        "https://www.youtube.com/playlist?list=PLnL90Ifb_fM6jO0YAAfPXO8Y2KFHAduqR"
       ]
     },
     {
@@ -30,7 +31,7 @@
       "nome": "MPB",
       "emoji": "🎶",
       "playlists": [
-        "COLE_AQUI_O_LINK_DA_PLAYLIST_DE_MPB"
+        "https://music.youtube.com/playlist?list=PLM6HOa74ZrAaKQsRke7y9rrRDn9HmMqfo"
       ]
     },
     {
@@ -38,7 +39,7 @@
       "nome": "Pop",
       "emoji": "🎤",
       "playlists": [
-        "COLE_AQUI_O_LINK_DA_PLAYLIST_DE_POP"
+        "https://music.youtube.com/playlist?list=PLYsWO_YHjL6lKyl9_vNxItFHjfHInelnE"
       ]
     },
     {
@@ -46,7 +47,7 @@
       "nome": "Axé & Festa",
       "emoji": "🔥",
       "playlists": [
-        "COLE_AQUI_O_LINK_DA_PLAYLIST_DE_FESTA"
+        "https://music.youtube.com/playlist?list=PLVEWFdQJxlnkrUuIB5NSwPpJGyr5Lj2xs"
       ]
     }
   ]
