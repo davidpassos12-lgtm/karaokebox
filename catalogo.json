@@ -1,696 +1,2960 @@
 {
-  "updatedAt": "2026-12-26T19:58:14.012621+00:00",
-  "totalSongs": 94,
+  "updatedAt": "2026-12-26T20:10:05.766711+00:00",
+  "totalSongs": 421,
   "genres": [
     {
-      "id": "sertanejo",
-      "nome": "Sertanejo",
-      "emoji": "🤠"
-    },
-    {
-      "id": "pagode",
-      "nome": "Pagode",
-      "emoji": "🥁"
-    },
-    {
-      "id": "rock",
-      "nome": "Rock Nacional",
-      "emoji": "🎸"
-    },
-    {
-      "id": "mpb",
-      "nome": "MPB",
-      "emoji": "🎶"
-    },
-    {
-      "id": "pop",
-      "nome": "Pop",
+      "id": "todas",
+      "nome": "Todas as Músicas",
       "emoji": "🎤"
-    },
-    {
-      "id": "festa",
-      "nome": "Axé & Festa",
-      "emoji": "🔥"
     }
   ],
   "songs": [
     {
-      "id": "s45lbJ6TRrc",
-      "title": "Raça Negra SozinhoEstou MalVolta (DVD Raça Negra & Amigos 2) Karaokê",
-      "channel": "Clubinho do Karaokê",
-      "duration": "4:53",
-      "genre": "pagode"
+      "id": "3nBAoA5sZC4",
+      "title": "⭐ Te Esperando - Luan Santana (Karaokê Version) (Cover)",
+      "channel": "Muramatsu Karaoke",
+      "duration": "4:11",
+      "genre": "todas"
     },
     {
-      "id": "bcKiU6n_jyw",
-      "title": "🎤 É Tarde Demais - Raça Negra - Karaokê #karaokê #karaokêSamba #raçanegra",
-      "channel": "Viguiba Karaokê",
-      "duration": "3:34",
-      "genre": "pagode"
+      "id": "RkwOeLUDa_8",
+      "title": "⭐ Pós - Felipe e Rodrigo (Karaokê Version) (Cover)",
+      "channel": "Muramatsu Karaoke",
+      "duration": "3:01",
+      "genre": "todas"
     },
     {
-      "id": "INhhtLeAMvA",
-      "title": "RAÇA NEGRA - REINCIDENTE ( KARAOKE )",
-      "channel": "Karaokê Club",
-      "duration": "4:48",
-      "genre": "pagode"
+      "id": "iRRR586XqcA",
+      "title": "Borboletas - Victor & Léo (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:25",
+      "genre": "todas"
     },
     {
-      "id": "Ti21VM7ICa4",
-      "title": "Raça Negra - E Não Vou Mais Deixar Você Tão Só(Karaokê)",
-      "channel": "Karaokê Pede Mais Um",
-      "duration": "4:00",
-      "genre": "pagode"
+      "id": "xF7ssnCsfBw",
+      "title": "Dois Tristes - Simone Mendes (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:15",
+      "genre": "todas"
     },
     {
-      "id": "WdEKYqq-Wdg",
-      "title": "Karaokê Você virou saudade (COM VOCAIS) - Alexandre Pires",
-      "channel": "Deni Toledo Karaokê 2",
-      "duration": "3:46",
-      "genre": "pagode"
+      "id": "v1-wnNY0dbI",
+      "title": "Hugo e Guilherme - Não Miava Só Pra Mim | Colecionando Momentos 💠",
+      "channel": "Hugo e Guilherme",
+      "duration": "2:41",
+      "genre": "todas"
     },
     {
-      "id": "dTJov9RQpqA",
-      "title": "Swing e Simpatia karaokê - Porque?",
-      "channel": "Bom demais KARAOKÊ",
-      "duration": "4:03",
-      "genre": "pagode"
+      "id": "uev6vtege2Q",
+      "title": "⭐ Apaga Apaga Apaga (Meu Amor, Por Favor) - Danilo e Davi (Karaokê Version) (Cover)",
+      "channel": "Muramatsu Karaoke",
+      "duration": "3:00",
+      "genre": "todas"
     },
     {
-      "id": "JG7tdL8l6Bw",
-      "title": "Zezo Samba Canção - Karaokê/ Deixa eu te Amar",
-      "channel": "G G karaokê Show",
-      "duration": "3:31",
-      "genre": "pagode"
+      "id": "SXOjOga25Ig",
+      "title": "⭐ Peão Todo Tatuado - Jeninho & Mariana Fagundes (Karaokê Version) (Cover)",
+      "channel": "Muramatsu Karaoke",
+      "duration": "2:22",
+      "genre": "todas"
     },
     {
-      "id": "_8xTiIfXJz0",
-      "title": "Zezo Samba Canção - Karaokê/ Mulheres",
-      "channel": "G G karaokê Show",
-      "duration": "2:42",
-      "genre": "pagode"
-    },
-    {
-      "id": "NRpjVjKvK-g",
-      "title": "Zezo Samba Canção - Karaokê/ Fio de Cabelo",
-      "channel": "G G karaokê Show",
-      "duration": "3:54",
-      "genre": "pagode"
-    },
-    {
-      "id": "ic7Mi_O-HRc",
-      "title": "Zezo Samba Canção - Karaokê/ Pra não Morrer de Tristeza",
-      "channel": "G G karaokê Show",
-      "duration": "2:57",
-      "genre": "pagode"
-    },
-    {
-      "id": "KeNwz_S1CxQ",
-      "title": "Zezo Samba Canção - Karaokê/ Iracema",
-      "channel": "G G karaokê Show",
-      "duration": "3:29",
-      "genre": "pagode"
-    },
-    {
-      "id": "cKWXuzfRVAQ",
-      "title": "pagodao sa garoto de aluguel karaoke",
-      "channel": "canal do magal",
-      "duration": "2:19",
-      "genre": "pagode"
-    },
-    {
-      "id": "W1RFvhSeg0w",
-      "title": "só você não ver pagodao sa",
-      "channel": "canal do magal",
-      "duration": "4:20",
-      "genre": "pagode"
-    },
-    {
-      "id": "jLGTJGtLCGs",
-      "title": "pagodao sa senta aqui comigo no sofa",
-      "channel": "canal do magal",
-      "duration": "4:12",
-      "genre": "pagode"
-    },
-    {
-      "id": "0D4uSruodZQ",
-      "title": "pagodao sa eu te amo eu te amo karaoke",
-      "channel": "canal do magal",
-      "duration": "5:44",
-      "genre": "pagode"
-    },
-    {
-      "id": "4L1BFPCUyrg",
-      "title": "Raça Negra - Solidão - karaokê (versão original)",
-      "channel": "LADO B KARAOKÊ",
+      "id": "Fmq5JcX0zO4",
+      "title": "Sua Boca Mente - Zé Felipe, Ana Castela (Karaokê Version)",
+      "channel": "Singer! Karaokê",
       "duration": "3:22",
-      "genre": "pagode"
+      "genre": "todas"
     },
     {
-      "id": "DZRG4uvKBbA",
-      "title": "INSTINTO GAMADINHO KARAOKE",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "3:26",
-      "genre": "pagode"
+      "id": "PuM0JA49UfY",
+      "title": "Palavras de Perdão - Marília Tavares (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:29",
+      "genre": "todas"
     },
     {
-      "id": "yb8xW_unP6I",
-      "title": "Karaokê - Dona da Minha Cabeça - Péricles e Geraldo Azevedo (PAGODE)",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "3:18",
-      "genre": "pagode"
+      "id": "lWmWNHuMUgo",
+      "title": "Cobaia - Lauana Prado (Karaokê Classic Collection)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:47",
+      "genre": "todas"
     },
     {
-      "id": "DRwtDaY9FJA",
-      "title": "PRETEXTO - @ImaginasambaOficial Karaokê (Letra Completa) (Playback)",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "3:33",
-      "genre": "pagode"
-    },
-    {
-      "id": "rrHKBC4_NPc",
-      "title": "Karaokê A CARTA - Exalta Samba",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "4:42",
-      "genre": "pagode"
-    },
-    {
-      "id": "pyoUndbe5ic",
-      "title": "Karaokê Com Você Tô Completo - Imagina Samba",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "3:27",
-      "genre": "pagode"
-    },
-    {
-      "id": "lrfc4f3_0d4",
-      "title": "Karaokê Essa Tal Liberdade - SPC",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "4:05",
-      "genre": "pagode"
-    },
-    {
-      "id": "h-vuhSIeXH4",
-      "title": "ME BLOQUEIA - FERRUGEM (Karaoke Version)",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "3:17",
-      "genre": "pagode"
-    },
-    {
-      "id": "g1PqXzyfg78",
-      "title": "Karaokê SINAIS - SORRISO MAROTO",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "4:04",
-      "genre": "pagode"
-    },
-    {
-      "id": "pElu6c9qf-Y",
-      "title": "REFÉM - DILSINHO (Karaoke Version)",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "3:42",
-      "genre": "pagode"
-    },
-    {
-      "id": "ioCjG0RP9Lo",
-      "title": "NEM UM TOQUE - SUEL (Karaoke Version)",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "3:50",
-      "genre": "pagode"
-    },
-    {
-      "id": "ijKEErof_Lc",
-      "title": "INSTINTO GICA - KARAOKÊ",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "3:15",
-      "genre": "pagode"
-    },
-    {
-      "id": "jAFNzz7VNKU",
-      "title": "karaokê Modo Absurdo - Ferrugem",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "3:14",
-      "genre": "pagode"
-    },
-    {
-      "id": "mH4r_A2xXSU",
-      "title": "AQUELE LUGAR - Grupo Menos É Mais (Karaoke Version)",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "2:45",
-      "genre": "pagode"
-    },
-    {
-      "id": "Wcr-mNb01ro",
-      "title": "Karaokê FAROL DAS ESTRELAS - Soweto",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "3:52",
-      "genre": "pagode"
-    },
-    {
-      "id": "mQoEhe4T1aQ",
-      "title": "POR FAVOR - Gamadinho (Karaoke Version)",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "3:05",
-      "genre": "pagode"
-    },
-    {
-      "id": "9UzjIRfBi5c",
-      "title": "AMOR PERFEITO - Thiaguinho Versão Pagode (Karaoke Version)",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "3:12",
-      "genre": "pagode"
-    },
-    {
-      "id": "5L1WU-7CexA",
-      "title": "KARAOKÊ – NOSSO PRIMEIRO BEIJO- GLÓRIA GROOVE - Playback Exclusivo",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "2:42",
-      "genre": "pagode"
-    },
-    {
-      "id": "sYGNwaBYhnA",
-      "title": "EM BUSCAR DA MINHA SORTE Thiaguinho KARAOKÊ",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "3:05",
-      "genre": "pagode"
-    },
-    {
-      "id": "OExB7_LPJKM",
-      "title": "VELOCIDADE DA LUZ GRUPO REVELAÇÃO KARAOKE",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "3:43",
-      "genre": "pagode"
-    },
-    {
-      "id": "OyUYxaBRdz0",
-      "title": "MAIS DO MESMO - MENOS É MAIS KARAOKE",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
+      "id": "6yvhgY7xpKQ",
+      "title": "Leão - Marília Mendonça (Karaokê Version)",
+      "channel": "Singer! Karaokê",
       "duration": "2:55",
-      "genre": "pagode"
+      "genre": "todas"
     },
     {
-      "id": "3SiKg__ls74",
-      "title": "MALICIOSA LUDMILA KARAOKE",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "2:46",
-      "genre": "pagode"
+      "id": "j82J4PvifUE",
+      "title": "Hackearam-me - Tierry, Marília Mendonça (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:26",
+      "genre": "todas"
     },
     {
-      "id": "9gk462RH9Bo",
-      "title": "Karaokê CORAÇÃO PARTIDO – Menos é Mais | A Melhor Versão pra Você Cantar! 🎧",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "3:08",
-      "genre": "pagode"
+      "id": "7Xsqa6aiQVY",
+      "title": "Erro Gostoso - Simone Mendes (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:16",
+      "genre": "todas"
     },
     {
-      "id": "9a7m__CswEY",
-      "title": "Karaoke Tubarões – Pagode (Versão Exclusiva)",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "2:09",
-      "genre": "pagode"
+      "id": "PWVONH-QcRE",
+      "title": "Vira Homem - Marília Mendonça (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:32",
+      "genre": "todas"
     },
     {
-      "id": "mRTm76Ch7CY",
-      "title": "Karaokê BOTECORAPIA - Alexandre Pires e Léo Santana",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "3:04",
-      "genre": "pagode"
+      "id": "4kAEcAR7myY",
+      "title": "Alemão do Forró, Brenno & Matheus - ARROCHA NELA | Alemão do Brasil",
+      "channel": "Alemão Do Forró Oficial",
+      "duration": "3:02",
+      "genre": "todas"
     },
     {
-      "id": "52PFmAK0zl8",
-      "title": "Karaokê - O Que é Que Eu Faço Amanhã - Ferrugem",
-      "channel": "KARAOKÊ JS STUDIO 🎤",
-      "duration": "4:53",
-      "genre": "pagode"
+      "id": "TYe88e4CCWM",
+      "title": "Esqueça-me se for Capaz - Marília Mendonça, Maiara e Maraísa (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "2:53",
+      "genre": "todas"
     },
     {
-      "id": "EYZrTfVS3Io",
-      "title": "Cazuza - O Tempo Não Para (Versão Karaokê)",
-      "channel": "PARTY TYME KARAOKE em português",
-      "duration": "4:48",
-      "genre": "rock"
+      "id": "QQSKKJJShrA",
+      "title": "Barulho do Foguete - Zé Neto & Cristiano (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "2:23",
+      "genre": "todas"
     },
     {
-      "id": "bvO9hWfgEew",
-      "title": "Karaokê - Na sua estante - Pitty 🎤",
-      "channel": "Karaokê Line",
-      "duration": "3:53",
-      "genre": "rock"
+      "id": "uddlS2OiMys",
+      "title": "Termina Comigo Antes - Gusttavo Lima (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:06",
+      "genre": "todas"
     },
     {
-      "id": "smQkgTpbhtE",
-      "title": "Karaokê - Olhos certos - Detonautas 🎤",
-      "channel": "Karaokê Line",
-      "duration": "4:26",
-      "genre": "rock"
+      "id": "jC3FVFuV3TE",
+      "title": "Todo Mundo Menos Você - Marília Mendonça, Maiara e Maraísa (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:24",
+      "genre": "todas"
     },
     {
-      "id": "TDsQiQuxo_o",
-      "title": "Primeiros Erros - Capital Inicial / VERSÃO KARAOKÊ",
-      "channel": "Viguiba Karaokê",
-      "duration": "4:03",
-      "genre": "rock"
+      "id": "s0MscyClNKQ",
+      "title": "Tiago e Rodrigo - Tentei Te Esquecer / Evidências | TOME MODA",
+      "channel": "Tiago e Rodrigo",
+      "duration": "5:04",
+      "genre": "todas"
     },
     {
-      "id": "-JPD6100h4w",
-      "title": "Nenhum de Nós - O Astronauta de mármore - Karaokê",
-      "channel": "Clubinho do Karaokê",
-      "duration": "3:35",
-      "genre": "rock"
+      "id": "aorrMojEBcw",
+      "title": "Desejo Imortal - Gusttavo Lima (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:05",
+      "genre": "todas"
     },
     {
-      "id": "BmMKbefmrIE",
-      "title": "Aonde Quer Que Eu Vá - Paralamas do Sucesso (Playback) Com Letra",
-      "channel": "Mykéias Bemol",
-      "duration": "4:20",
-      "genre": "rock"
+      "id": "fnOW_vHF0ts",
+      "title": "Quem é o Louco Entre Nós - Raphaela Santos (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:41",
+      "genre": "todas"
     },
     {
-      "id": "rVY_xtS8mFw",
-      "title": "Karaokê - Aonde Quer Que Eu Vá - Os Paralamas do Sucesso 🎤",
-      "channel": "Karaokê Line",
-      "duration": "4:37",
-      "genre": "rock"
+      "id": "qbGSHtuHcPk",
+      "title": "A Maior Saudade - Henrique e Juliano (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:13",
+      "genre": "todas"
     },
     {
-      "id": "nRBGHmi2rOU",
-      "title": "Charlie Brown Jr O Preço Karaokê",
-      "channel": "Projeto Ac4",
-      "duration": "3:31",
-      "genre": "rock"
+      "id": "W3Gys60NrOg",
+      "title": "Narcisista - Maiara e Maraisa (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:32",
+      "genre": "todas"
     },
     {
-      "id": "NPvMO_11q0I",
-      "title": "Nx Zero - Cedo ou Tarde - Karaoke Real",
-      "channel": "Karaoke Real ",
-      "duration": "3:15",
-      "genre": "rock"
+      "id": "ihs96St01k0",
+      "title": "Quero Você do Jeito que Quiser - Marilia Mendonça e Maiara e Maraísa (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:38",
+      "genre": "todas"
     },
     {
-      "id": "rE0-KRhSmzY",
-      "title": "NX Zero - Razões E Emoções (Versão Karaokê)",
-      "channel": "PARTY TYME KARAOKE em português",
-      "duration": "3:43",
-      "genre": "rock"
+      "id": "aynd--K1Vok",
+      "title": "Vai Lá em Casa Hoje - George Henrique e Rodrigo, Marília Mendonça (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "2:37",
+      "genre": "todas"
     },
     {
-      "id": "oPEsF8Rj0w8",
-      "title": "Tempo Perdido - Legião Urbana (Karaokê Version)",
+      "id": "hSy9GmI8M00",
+      "title": "Palhaça - Naiara Azevedo, Ana Castela (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "2:43",
+      "genre": "todas"
+    },
+    {
+      "id": "3geI-Kl_cpY",
+      "title": "Hugo e Guilherme - No Peito do Cara | Colecionando Momentos 💠",
+      "channel": "Hugo e Guilherme",
+      "duration": "2:53",
+      "genre": "todas"
+    },
+    {
+      "id": "i3JeIykeugU",
+      "title": "Anestesiado - Murilo Huff (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:00",
+      "genre": "todas"
+    },
+    {
+      "id": "uvWbMOCJGJU",
+      "title": "Que Sorte a Nossa - Paula Mattos - Karaokê",
+      "channel": "Karaokê Show Oficial",
+      "duration": "3:32",
+      "genre": "todas"
+    },
+    {
+      "id": "TjSfEOu6JfM",
+      "title": "Kart Love & Mariana Fagundes - OMO (Clipe Oficial)",
+      "channel": "Kart Love",
+      "duration": "2:40",
+      "genre": "todas"
+    },
+    {
+      "id": "FrIeLzTAWvg",
+      "title": "Presepada - Marília Mendonça, Maiara e Maraísa (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:30",
+      "genre": "todas"
+    },
+    {
+      "id": "aVcY4ciIVYw",
+      "title": "Te Amo Demais - Marília Mendonça (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:34",
+      "genre": "todas"
+    },
+    {
+      "id": "Ze0yT4CqlOk",
+      "title": "HOLLYWOOD (CENA DE CINEMA) - LUAN PEREIRA, HEITOR SANTOS (EU TE AMO RODEIO)",
+      "channel": "Luan Pereira LP",
+      "duration": "2:43",
+      "genre": "todas"
+    },
+    {
+      "id": "Algv2gHQWjM",
+      "title": "Minha Herança - Ana Castela (Karaokê Version)",
       "channel": "Singer! Karaokê",
       "duration": "3:54",
-      "genre": "rock"
+      "genre": "todas"
     },
     {
-      "id": "p_YV3w0M2Rk",
-      "title": "Marisa Monte- Ainda Bem - Karaokê",
-      "channel": "Karaokê Show Oficial",
-      "duration": "3:33",
-      "genre": "mpb"
+      "id": "HGsvGm7GXK4",
+      "title": "Dois Fugitivos - Simone Mendes (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "2:56",
+      "genre": "todas"
     },
     {
-      "id": "phebOheeiqA",
-      "title": "Jorge Ben Jor Chove Chuva Karaokê",
-      "channel": "Joka Campos",
-      "duration": "3:00",
-      "genre": "mpb"
+      "id": "PoeB1pcjvAw",
+      "title": "Fronteira - Ana Castela, Gustavo Mioto (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "2:51",
+      "genre": "todas"
     },
     {
-      "id": "AqHOwBsQEuo",
-      "title": "Olhos Coloridos - Sandra de Sá - Karaokê",
-      "channel": "Karaokê Show Oficial",
-      "duration": "4:23",
-      "genre": "mpb"
+      "id": "J7oyaPEtYpI",
+      "title": "Amiga - Simone e Simaria (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "2:45",
+      "genre": "todas"
     },
     {
-      "id": "w5Neh72ngfc",
-      "title": "Tim Maia - Gostava tanto de você - Karaoke",
-      "channel": "Karaokes do M@rcio",
+      "id": "o8miYP1-iFw",
+      "title": "Ficha Limpa - Gusttavo Lima (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:21",
+      "genre": "todas"
+    },
+    {
+      "id": "YH8JDFRkMik",
+      "title": "Igor Deoz - Paredão no Quarto (Clipe Oficial)",
+      "channel": "Igor Deoz",
+      "duration": "2:33",
+      "genre": "todas"
+    },
+    {
+      "id": "Fs5HNDj7ZqU",
+      "title": "Edson e Hudson - Apaixonado (Karaokê / Playback)",
+      "channel": "Kantaokê",
+      "duration": "2:48",
+      "genre": "todas"
+    },
+    {
+      "id": "fMqQaswxCmI",
+      "title": "Leonardo e Eduardo Costa - Boate Azul / Fio de Cabelo / Telefone Mudo (Karaokê/Playback)",
+      "channel": "Kantaokê",
+      "duration": "8:54",
+      "genre": "todas"
+    },
+    {
+      "id": "aMyuTObgipc",
+      "title": "César Menotti e Fabiano - Memórias (Karaokê/Playback)",
+      "channel": "Kantaokê",
       "duration": "3:14",
-      "genre": "mpb"
+      "genre": "todas"
     },
     {
-      "id": "lLebQLRbhxg",
-      "title": "Karaokê Tim Maia Vale Tudo",
-      "channel": "karaokê🎤🎧SansaoVerissimo@",
-      "duration": "3:03",
-      "genre": "mpb"
+      "id": "B6O5DuRsML0",
+      "title": "Matogrosso e Mathias (Ft. Dom Marcos e Davi) - Frente a Frente [Extended] (Karaokê/Playback)",
+      "channel": "Kantaokê",
+      "duration": "4:20",
+      "genre": "todas"
     },
     {
-      "id": "FdyAd-6QZsc",
-      "title": "Karaokê Tim Maia Não Quero Dinheiro",
-      "channel": "karaokê🎤🎧SansaoVerissimo@",
-      "duration": "3:04",
-      "genre": "mpb"
+      "id": "WqaGPFYB8YM",
+      "title": "Milionário e José Rico - Decida / Jogo do Amor / Tribunal do Amor / Meu Martírio (Karaokê/Playback)",
+      "channel": "Kantaokê",
+      "duration": "8:37",
+      "genre": "todas"
     },
     {
-      "id": "EN-pxdi78fY",
-      "title": "Karaokê Tim Maia Descobridor dos Sete Mares ( Playback completo )",
-      "channel": "karaokê🎤🎧SansaoVerissimo@",
-      "duration": "2:47",
-      "genre": "mpb"
+      "id": "5rqDniMQ6gY",
+      "title": "Chitãozinho & Xororó - Fio de Cabelo, Karaokê (2 TOM e MEIO ABAIXO [C-Dó])",
+      "channel": "Karaokezinho",
+      "duration": "2:43",
+      "genre": "todas"
     },
     {
-      "id": "MUUMF2I8JhA",
-      "title": "Promessas Demais Ney Matogrosso Karaoke",
-      "channel": "VALDATA KARAOKE MUSICAL",
-      "duration": "4:25",
-      "genre": "mpb"
+      "id": "VtRzGFIWjo0",
+      "title": "Tião Carreiro e Parinho - Amargurado, Karaokê (Meio Tom Abaixo)",
+      "channel": "Karaokezinho",
+      "duration": "3:06",
+      "genre": "todas"
     },
     {
-      "id": "ThH8var4zX8",
-      "title": "Karaokê Alceu Valença Girassol",
-      "channel": "karaokê🎤🎧SansaoVerissimo@",
-      "duration": "2:55",
-      "genre": "mpb"
+      "id": "XNNmOpfn-tY",
+      "title": "Amargurado, Tião Carreiro, Karaokê Tom Original",
+      "channel": "Karaokezinho",
+      "duration": "3:06",
+      "genre": "todas"
     },
     {
-      "id": "j_es_cw8ehE",
-      "title": "CASSIA ELLER ECT KARAOKE",
-      "channel": "LAURO LOPES KARAOKÊ",
-      "duration": "3:47",
-      "genre": "mpb"
+      "id": "zFwBTwp960M",
+      "title": "Último Adeus, Trio Parada Dura, Eduardo Costa, Leonardo - Karaokê (2 TONS ABAIXO)",
+      "channel": "Karaokezinho",
+      "duration": "3:49",
+      "genre": "todas"
     },
     {
-      "id": "M1Xd2bkFZAw",
-      "title": "Karaokê Zé Ramalho - Chão De Giz",
-      "channel": "DeDeCult",
-      "duration": "4:01",
-      "genre": "mpb"
+      "id": "Y2L_t-2ofA8",
+      "title": "Nova York, Chrystian & Ralf - Karaokê (2 Tons e Meio Abaixo)",
+      "channel": "Karaokezinho",
+      "duration": "3:02",
+      "genre": "todas"
     },
     {
-      "id": "CxrtM0U1lsY",
-      "title": "Karaokê Zé Ramalho - Avôhai",
-      "channel": "DeDeCult",
-      "duration": "5:12",
-      "genre": "mpb"
+      "id": "-bVIn-UEewk",
+      "title": "Só Dá Você Na Minha Vida - João Paulo & Daniel, Karaokê (1 Tom Abaixo)",
+      "channel": "Karaokezinho",
+      "duration": "3:13",
+      "genre": "todas"
     },
     {
-      "id": "_oX23r5VxAM",
-      "title": "Karaoke Raul Seixas - Medo da chuva Karaoke",
-      "channel": "edmilsom28",
-      "duration": "2:50",
-      "genre": "mpb"
+      "id": "JDlmMLjiE9Y",
+      "title": "Só Dá Você Na Minha Vida - João Paulo & Daniel, Karaokê",
+      "channel": "Karaokezinho",
+      "duration": "3:13",
+      "genre": "todas"
     },
     {
-      "id": "-1iqy6KDb6E",
-      "title": "Raul Seixas - Maluco Beleza - Karaoke",
-      "channel": "Karaokes do M@rcio",
-      "duration": "3:47",
-      "genre": "mpb"
+      "id": "595cLlVvhps",
+      "title": "Só Dá Você Na Minha Vida - João Paulo & Daniel, Karaokê (2 Tons Abaixo)",
+      "channel": "Karaokezinho",
+      "duration": "3:13",
+      "genre": "todas"
     },
     {
-      "id": "ERdIK2RAVS0",
-      "title": "Raul Seixas - Tente Outra Vez - Karaokê",
-      "channel": "BornOnTheBayouSD",
-      "duration": "2:14",
-      "genre": "mpb"
+      "id": "go7LdAe-3Xw",
+      "title": "Evidências - Chitãozinho & Xororó, Karaokê (3 Tons e Meio Abaixo)",
+      "channel": "Karaokezinho",
+      "duration": "4:56",
+      "genre": "todas"
     },
     {
-      "id": "PDNDSe--DZQ",
-      "title": "Zé Ramalho Mulher Nova, Bonita e Carinhosa Karaokê",
-      "channel": "Clubinho do Karaokê",
+      "id": "GiIuALRIdU4",
+      "title": "CANUDINHO GUSTTAVO LIMA & ANA CASTELA (KARAOKÊ INSTRUMENTAL)-Unlocking Your Singing Potential",
+      "channel": "planeta capella",
+      "duration": "2:09",
+      "genre": "todas"
+    },
+    {
+      "id": "_7EC7qiRX8w",
+      "title": "(KARAOKE )POR ISSO QUE EU BEBO MARIA CECILIA E RODOLFO - 15 ANOS #karaoke #lauanaprado",
+      "channel": "planeta capella",
+      "duration": "1:00",
+      "genre": "todas"
+    },
+    {
+      "id": "jzdImD-kqqI",
+      "title": "Dentro da Hilux / Luan Pereira /Mc Daniel /Mc Ryan SP - Karaoke -Letra",
+      "channel": "planeta capella",
+      "duration": "2:48",
+      "genre": "todas"
+    },
+    {
+      "id": "IaUp0ESghlY",
+      "title": "DENTRO DA HILUX /Luan Pereira /MC Daniel/ MC Ryan SP - (KaraoKê Instrumental) #dentrodahilux",
+      "channel": "planeta capella",
+      "duration": "3:02",
+      "genre": "todas"
+    },
+    {
+      "id": "QadS2bSUtsM",
+      "title": "Karaokê dentro da hilux #karaoke #karaokeversion",
+      "channel": "planeta capella",
+      "duration": "1:00",
+      "genre": "todas"
+    },
+    {
+      "id": "iGeChPdPul4",
+      "title": "(Karaoke ) solteiro Forçado - Ana Castela #solteiroforçado #karaokeversion",
+      "channel": "planeta capella",
+      "duration": "3:18",
+      "genre": "todas"
+    },
+    {
+      "id": "sf_1mhDqhfs",
+      "title": "INSTRUMENTAL IVETE SANGALO ACELERA AE PLAYBACK KARAOKE",
+      "channel": "planeta capella",
+      "duration": "2:38",
+      "genre": "todas"
+    },
+    {
+      "id": "lJXYBI0VxL8",
+      "title": "Me ajuda a te esquecer eduardo costa - karaokê /completo",
+      "channel": "planeta capella",
+      "duration": "2:29",
+      "genre": "todas"
+    },
+    {
+      "id": "ezC5CRrzLF8",
+      "title": "Karaoke frente fria Zeze di Camargo",
+      "channel": "planeta capella",
+      "duration": "3:31",
+      "genre": "todas"
+    },
+    {
+      "id": "EuORX_aMKQM",
+      "title": "Karaoke Parece Fake Alexandre Pires Part Maiara & Maraisa",
+      "channel": "planeta capella",
       "duration": "3:58",
-      "genre": "mpb"
+      "genre": "todas"
     },
     {
-      "id": "SaTpnqRX_mo",
-      "title": "Karaokê Cássia Eller - O segundo sol",
-      "channel": "DeDeCult",
-      "duration": "4:27",
-      "genre": "mpb"
+      "id": "Lff940C0C6s",
+      "title": "karaokê eu tô indo aí Junior Marques",
+      "channel": "planeta capella",
+      "duration": "3:01",
+      "genre": "todas"
     },
     {
-      "id": "449RK516Ptg",
-      "title": "When A Man Loves A Woman (KARAOKE) | Michael Bolton",
-      "channel": "Pinoy Karaoke Battle",
-      "duration": "4:08",
-      "genre": "pop"
+      "id": "PK6OxUf3Rmw",
+      "title": "Karaokê Déjà Vu Luan Santana Ana Castela instrumental",
+      "channel": "planeta capella",
+      "duration": "3:27",
+      "genre": "todas"
     },
     {
-      "id": "2-G6OcQ48CU",
-      "title": "I Will Always Love You (KARAOKE) | Whitney Houston",
-      "channel": "Pinoy Karaoke Battle",
-      "duration": "4:34",
-      "genre": "pop"
-    },
-    {
-      "id": "BN_PRww8RtA",
-      "title": "Hard To Say I'm Sorry (KARAOKE) | Chicago",
-      "channel": "Pinoy Karaoke Battle",
-      "duration": "4:02",
-      "genre": "pop"
-    },
-    {
-      "id": "MIssH_Rn4ZY",
-      "title": "Photograph - Ed Sheeran (KARAOKE VERSION) with BACKING VOCAL 🎤",
-      "channel": "GOOD HOPE BRAZIL",
-      "duration": "4:48",
-      "genre": "pop"
-    },
-    {
-      "id": "4cp5cONMgao",
-      "title": "Can You Feel the Love Tonight - Elton John [ KARAOKE VERSION ] Original Male Key",
-      "channel": "Relaxing Musical",
-      "duration": "4:11",
-      "genre": "pop"
-    },
-    {
-      "id": "x2J4QGcUXVE",
-      "title": "Stars (KARAOKE) | Simply Red",
-      "channel": "Pinoy Karaoke Battle",
-      "duration": "4:36",
-      "genre": "pop"
-    },
-    {
-      "id": "o95LKdklh2Y",
-      "title": "Always Remember Us this Way Lady Gaga Karaoke Minus1 Version",
-      "channel": "Karaoke Bomb 💣",
+      "id": "pzS-GL1xHCM",
+      "title": "Karaokê toneladas de paixão Eduardo costa",
+      "channel": "planeta capella",
       "duration": "3:37",
-      "genre": "pop"
+      "genre": "todas"
     },
     {
-      "id": "eIZPQouGQAU",
-      "title": "Maná - Vivir Sin Aire - karaokê (versão acústica ao vivo)",
-      "channel": "LADO B KARAOKÊ",
-      "duration": "5:45",
-      "genre": "pop"
+      "id": "X4bgv8m3rgM",
+      "title": "Karaokê inventor dos amores Gusttavo lima & jorge e mateus",
+      "channel": "planeta capella",
+      "duration": "3:24",
+      "genre": "todas"
     },
     {
-      "id": "3rhi7Km_aAo",
-      "title": "Back For Good Karaoke Version by Gary Barlow/Take That #pop",
-      "channel": "Karaoke Bomb 💣",
-      "duration": "4:10",
-      "genre": "pop"
+      "id": "yX7_S98XfJw",
+      "title": "Karaokê Equivocada traia véia e Gusttavo lima instrumental",
+      "channel": "planeta capella",
+      "duration": "3:22",
+      "genre": "todas"
     },
     {
-      "id": "DBC9d4wp-sY",
-      "title": "Aquecimento vocal FEMININO RÁPIDO 2 MIN contralto mezzo soprano Como aquecer a voz antes de cantar",
-      "channel": "Claudio Olliver Vocal Coach",
-      "duration": "8:45",
-      "genre": "pop"
+      "id": "BDA3ZsCragQ",
+      "title": "Karaokê - relação errada Gusttavo lima part Bruno e marrone",
+      "channel": "planeta capella",
+      "duration": "2:54",
+      "genre": "todas"
     },
     {
-      "id": "hetd0gGHAE4",
-      "title": "Enchanted - Taylor Swift (Karaoke)",
-      "channel": "Mi Balmz Karaoke Tracks",
-      "duration": "6:07",
-      "genre": "pop"
+      "id": "Gl1Z_60yEFE",
+      "title": "Karaoke amanhã não se sabe gusttavo lima letra",
+      "channel": "planeta capella",
+      "duration": "3:10",
+      "genre": "todas"
     },
     {
-      "id": "-ZchzSxMwPY",
-      "title": "Kiss From a Rose - Seal (KARAOKE VERSION) with BACKING VOCAL🎤",
-      "channel": "GOOD HOPE BRAZIL",
-      "duration": "5:24",
-      "genre": "pop"
+      "id": "bCWhmri9SUg",
+      "title": "Karaokê frases tão doídas Gusttavo Lima Embaixador acústico in greece",
+      "channel": "planeta capella",
+      "duration": "2:54",
+      "genre": "todas"
     },
     {
-      "id": "os-sWKlQKNc",
-      "title": "Bon Jovi - These Days (Karaoke)",
-      "channel": "Songpan Karaoke",
-      "duration": "6:28",
-      "genre": "pop"
+      "id": "9Ro2fB3lMgc",
+      "title": "Karaokê - estaca zero junior marques - instrumenta letra",
+      "channel": "planeta capella",
+      "duration": "2:52",
+      "genre": "todas"
     },
     {
-      "id": "Lbohqhuo28s",
-      "title": "THE LADY IN RED - Chris De Burgh (HD Karaoke)",
-      "channel": "Atomic Karaoke... ",
-      "duration": "4:25",
-      "genre": "pop"
+      "id": "IwbjoQXAbi4",
+      "title": "( Karaoke ) Gustavo Mioto - Princesa - Part Ana Castela",
+      "channel": "planeta capella",
+      "duration": "3:33",
+      "genre": "todas"
     },
     {
-      "id": "ZhX527lpXus",
-      "title": "Heaven - Bryan Adams (Karaoke version)",
-      "channel": "Bryan Adams",
-      "duration": "4:27",
-      "genre": "pop"
+      "id": "stBPZXnir68",
+      "title": "Karaoke LAÍS YASMIN E GUSTTAVO LIMA 3 HORAS DA MANHÃ é o Melhor SHOW!",
+      "channel": "planeta capella",
+      "duration": "3:48",
+      "genre": "todas"
     },
     {
-      "id": "chUl_iZ7GWQ",
-      "title": "Hazard – Richard Marx 🎶🕵️ - Karaoke 🎤✨",
-      "channel": "Mic Magic Karaoke",
-      "duration": "5:17",
-      "genre": "pop"
+      "id": "Qjd2FI60sXM",
+      "title": "kARAOKE OU EU OU ELE NEGUINHO SAFADÃO LETRA COMPLETA",
+      "channel": "planeta capella",
+      "duration": "2:38",
+      "genre": "todas"
     },
     {
-      "id": "prR1voH-nFc",
-      "title": "Lonely is the Night - Air Supply (Acoustic karaoke)",
-      "channel": "Acoustic Lounge",
-      "duration": "4:32",
-      "genre": "pop"
+      "id": "Z8jTnXSNXV8",
+      "title": "karaokê Será Void - instrumental",
+      "channel": "planeta capella",
+      "duration": "2:42",
+      "genre": "todas"
     },
     {
-      "id": "bXhYQ87hTog",
-      "title": "KARAOKÊ - Sequência Elétrico - Biguinho Sensação - Carnaval Atualizado 2024",
-      "channel": "Karaokê - Luan Diniz ",
-      "duration": "7:18",
-      "genre": "festa"
+      "id": "LAd46nDxw-o",
+      "title": "Eu Não Iria (Originally Performed By Gusttavo Lima) (Karaoke Version)",
+      "channel": "Playback Show - Topic",
+      "duration": "3:13",
+      "genre": "todas"
     },
     {
-      "id": "xHld8-_stgs",
-      "title": "Karaokê - O Menino de Vó Vai Deixar Vovó - Axé Elétrico (Carnaval)",
-      "channel": "Karaokê - Luan Diniz ",
-      "duration": "2:32",
-      "genre": "festa"
+      "id": "ZczpnzfkdDY",
+      "title": "Karaokê Café e Amor - Gusttavo Lima (Playback)",
+      "channel": "KARAOKÊ TV",
+      "duration": "3:22",
+      "genre": "todas"
     },
     {
-      "id": "2qY-bboZtMI",
-      "title": "Karaokê - Praieiro - Axé Elétrico (Carnaval)",
-      "channel": "Karaokê - Luan Diniz ",
+      "id": "9UF2cWKKjjc",
+      "title": "Karaokê De Menina Pra Mulher - Gusttavo Lima (Playback)",
+      "channel": "KARAOKÊ TV",
+      "duration": "3:29",
+      "genre": "todas"
+    },
+    {
+      "id": "xi0wfYtBpkM",
+      "title": "Karaokê Tudo Que Eu Queria - Gusttavo Lima (Playback)",
+      "channel": "KARAOKÊ TV",
+      "duration": "2:55",
+      "genre": "todas"
+    },
+    {
+      "id": "_AkENjJRZZE",
+      "title": "Karaokê Ele Não Tem - Jonas Esticado feat. Gusttavo Lima (Playback)",
+      "channel": "KARAOKÊ TV",
+      "duration": "3:33",
+      "genre": "todas"
+    },
+    {
+      "id": "kBQlrxtcOfo",
+      "title": "Gusttavo Lima - Cidade Inteira | Playback Profissional + Cifra",
+      "channel": "Adoro Musicas",
+      "duration": "3:44",
+      "genre": "todas"
+    },
+    {
+      "id": "g5VyrE2ORxI",
+      "title": "Karaokê Troca de Calçada - Marília Mendonça",
+      "channel": "Ponto do Karaokê 3",
+      "duration": "3:23",
+      "genre": "todas"
+    },
+    {
+      "id": "ZGeZuY5PXdg",
+      "title": "⭐ Segundo Amor da Sua Vida - Marília Mendonça (Karaokê Version) (Cover)",
+      "channel": "Muramatsu Karaoke",
+      "duration": "2:48",
+      "genre": "todas"
+    },
+    {
+      "id": "kvvEq99zko8",
+      "title": "Flor e o beija flor - Marília Mendonça - Karaokê",
+      "channel": "JJ Karaokê",
+      "duration": "3:29",
+      "genre": "todas"
+    },
+    {
+      "id": "3U4JNGY7aOU",
+      "title": "BYE BYE - Marília Mendonça (KARAOKÊ VERSION)",
+      "channel": "Sfalsin Produções Karaokê",
+      "duration": "2:42",
+      "genre": "todas"
+    },
+    {
+      "id": "eFfRgqTrg3I",
+      "title": "Karaokê De Quem É A Culpa? - Marília Mendonça",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "3:26",
+      "genre": "todas"
+    },
+    {
+      "id": "J8hzbQESILs",
+      "title": "KARAOKÊ - CIUMEIRA - MARÍLIA MENDONÇA",
+      "channel": "Karaoke Ample",
+      "duration": "3:07",
+      "genre": "todas"
+    },
+    {
+      "id": "-dcfwGMKsPs",
+      "title": "BEM PIOR QUE EU - Marília Mendonça (KARAOKÊ VERSION)",
+      "channel": "Sfalsin Produções Karaokê",
+      "duration": "2:44",
+      "genre": "todas"
+    },
+    {
+      "id": "MMYcmmylChQ",
+      "title": "Só pensando em você - karaokê - Maiara e Maraísa, Marília Mendonça",
+      "channel": "JJ Karaokê",
+      "duration": "3:46",
+      "genre": "todas"
+    },
+    {
+      "id": "SZ_ogaJanME",
+      "title": "Karaokê Flor e o Beija-Flor - Marilía Mendonça, Henrique e Juliano",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "3:18",
+      "genre": "todas"
+    },
+    {
+      "id": "O-TXpnoU4sI",
+      "title": "Eu Sei De Cor / Infiel / Amante Não Tem Lar / Alô Porteiro - Marilia Mendonça🎙 Karaokê / Playback",
+      "channel": "Karaokê no Tom",
+      "duration": "7:25",
+      "genre": "todas"
+    },
+    {
+      "id": "Gi4vHPZNkxY",
+      "title": "MARILIA MENDONÇA - ME DESCULPE MAS EU SOU FIEL ( KARAOKE )",
+      "channel": "Karaokê Club",
+      "duration": "2:43",
+      "genre": "todas"
+    },
+    {
+      "id": "P6gPhS2kxOM",
+      "title": "SEM SAL - Marília Mendonça (KARAOKÊ VERSION)",
+      "channel": "Sfalsin Produções Karaokê",
+      "duration": "2:39",
+      "genre": "todas"
+    },
+    {
+      "id": "iknuHvMYmSU",
+      "title": "Karaokê Estrelinha (Um tom abaixo - Tom: Ré) - Di Paullo e Paulino",
+      "channel": "Deni Toledo Karaokê 2",
+      "duration": "3:26",
+      "genre": "todas"
+    },
+    {
+      "id": "-daxT1_EpmQ",
+      "title": "AR CONDICIONADO NO 15 - Wesley Safadão (KARAOKÊ VERSION)",
+      "channel": "Sfalsin Produções Karaokê",
+      "duration": "2:47",
+      "genre": "todas"
+    },
+    {
+      "id": "_mrHZZ3lD6Q",
+      "title": "Hugo Pena & Gabriel - Mala Pronta - Karaokê",
+      "channel": "Clubinho do Karaokê",
+      "duration": "2:55",
+      "genre": "todas"
+    },
+    {
+      "id": "QBtHeF7N42Q",
+      "title": "🎤 Coração Bipolar – Zé Henrique e Gabriel, Ícaro e Gilmar",
+      "channel": "Mega Karaokê",
+      "duration": "3:07",
+      "genre": "todas"
+    },
+    {
+      "id": "-QkYKDTIcUU",
+      "title": "KARAOKÊ - MOTEL AFRODITE - MARÍLIA MENDONÇA - (part. Maiara e Maraísa).",
+      "channel": "Karaoke Ample",
+      "duration": "2:51",
+      "genre": "todas"
+    },
+    {
+      "id": "9W6NMGISYhU",
+      "title": "SONHO DE AMOR - Natanzinho lima (Playback / Karaokê )",
+      "channel": "Karaokê Show",
+      "duration": "3:15",
+      "genre": "todas"
+    },
+    {
+      "id": "_m-gV-TD00o",
+      "title": "LOGO EU - Natanzinho Lima | Karaokê deArrocha (Playback com Letra)",
+      "channel": "Karaokê Show",
+      "duration": "2:42",
+      "genre": "todas"
+    },
+    {
+      "id": "cgh0MG0zgd4",
+      "title": "Um beijo por minuto - Natanzinho Lima | Karaokê Arrocha (Playback com Letra)",
+      "channel": "Karaokê Show",
+      "duration": "3:25",
+      "genre": "todas"
+    },
+    {
+      "id": "GLrSbBk1wTw",
+      "title": "Sem Limites Pra Sonhar - Natanzinho Lima | Karaokê deArrocha (Com Letra)",
+      "channel": "Karaokê Show",
+      "duration": "3:08",
+      "genre": "todas"
+    },
+    {
+      "id": "HdlK5VT6jpw",
+      "title": "KARAOKE DE ARROCHA - Quem manda em mim sou eu - Natanzinho lima (playback com letra )",
+      "channel": "Karaokê Show",
+      "duration": "2:52",
+      "genre": "todas"
+    },
+    {
+      "id": "w-11CIaalKg",
+      "title": "VOANDO BAIXO - NATANZINHO LIMA - VERSÃO KARAOKÊ E PLAYBACK GRÁTIS",
+      "channel": "Karaokê Show",
+      "duration": "4:03",
+      "genre": "todas"
+    },
+    {
+      "id": "W5Sp_89lt4U",
+      "title": "5 da Manhã - Natanzinho Lima (versão Karaokê )",
+      "channel": "Karaokê Show",
+      "duration": "2:28",
+      "genre": "todas"
+    },
+    {
+      "id": "lpBKMEHTa9w",
+      "title": "ME APAIXONEI NESSA MORENA - Natanzinho lima (Karaokê/ Playback",
+      "channel": "Karaokê Show",
+      "duration": "2:45",
+      "genre": "todas"
+    },
+    {
+      "id": "Fdx15LNTS5o",
+      "title": "te esperando - natanzinho lima-karaokê de arrocha ( playback com letra na tela )",
+      "channel": "Karaokê Show",
+      "duration": "3:42",
+      "genre": "todas"
+    },
+    {
+      "id": "08LPB9A3RII",
+      "title": "UM SONHADOR - Natanzinho Lima e Leonardo | Karaokê Arrocha (Playback com Letra na tela)",
+      "channel": "Karaokê Show",
+      "duration": "4:15",
+      "genre": "todas"
+    },
+    {
+      "id": "_WaHRiwPA-I",
+      "title": "Do Meu Jeito - Natanzinho Lima | Karaokê de Arrocha (Playback com Letra na tela )",
+      "channel": "Karaokê Show",
+      "duration": "3:06",
+      "genre": "todas"
+    },
+    {
+      "id": "HexFdBr_F0M",
+      "title": "ATÉ QUANDO - Natanzinho Lima | Karaokê Arrocha (Playback com Letra)",
+      "channel": "Karaokê Show",
+      "duration": "3:00",
+      "genre": "todas"
+    },
+    {
+      "id": "exVApMaBbLo",
+      "title": "TELEFONE FORA DE ÁREA - Natanzinho lima (Playback / karaokê )",
+      "channel": "Karaokê Show",
+      "duration": "3:38",
+      "genre": "todas"
+    },
+    {
+      "id": "If5Xuttr1sI",
+      "title": "SE NÃO VALORIZAR - Natanzinho lima ( Karaokê / Playback Grátis )",
+      "channel": "Karaokê Show",
+      "duration": "3:10",
+      "genre": "todas"
+    },
+    {
+      "id": "_0Z-ls6ghXw",
+      "title": "Á NOITE - Natanzinho lima ( playback / Karaokê )",
+      "channel": "Karaokê Show",
+      "duration": "3:09",
+      "genre": "todas"
+    },
+    {
+      "id": "pB1OZ9wE_e4",
+      "title": "Pra mim valeu - Natanzinho lima ( playback / Karaokê grátis )",
+      "channel": "Karaokê Show",
+      "duration": "3:37",
+      "genre": "todas"
+    },
+    {
+      "id": "-x0bQfvH9Lo",
+      "title": "PORQUÊ - NATANZINHO LIMA - VERSÃO ARROCHA ( Karaokê / Playback Grátis )",
+      "channel": "Karaokê Show",
+      "duration": "3:36",
+      "genre": "todas"
+    },
+    {
+      "id": "9gBP0fPJwf0",
+      "title": "Só Você - Toque Dez | Karaokê deArrocha (Playback com Letra na Tela)",
+      "channel": "Karaokê Show",
+      "duration": "2:25",
+      "genre": "todas"
+    },
+    {
+      "id": "5X17TDH5t8I",
+      "title": "FILHA MAIS NOVA DO PATRÃO - Natanzinho Lima (Karaokê dearrocha / Playback com Letra)",
+      "channel": "Karaokê Show",
+      "duration": "2:40",
+      "genre": "todas"
+    },
+    {
+      "id": "y4Ld0p2d-Z4",
+      "title": "NÃO DESLIGUE O TELEFONE - Natanzinho lima - versão arrocha ( karaokê / Playback grátis )",
+      "channel": "Karaokê Show",
+      "duration": "3:30",
+      "genre": "todas"
+    },
+    {
+      "id": "QIUZ9KZUczs",
+      "title": "ROMÂNTICO ANÔNIMO - Natanzinho Lima (Karaokê de arrocha/ Playback com Letra)",
+      "channel": "Karaokê Show",
+      "duration": "3:23",
+      "genre": "todas"
+    },
+    {
+      "id": "ss5HXXsrSU8",
+      "title": "AO VIVO E A CORES (A TELA FRIA DESSE CELULAR) - Natanzinho lima| Karaokê -Playback com Letra na Tela",
+      "channel": "Karaokê Show",
+      "duration": "2:44",
+      "genre": "todas"
+    },
+    {
+      "id": "14N4jcvlYcg",
+      "title": "INSTINTO - CHUVA DE ARROZ - Natanzinho Lima | Karaokê Arrocha (Playback com Letra)",
+      "channel": "Karaokê Show",
+      "duration": "3:48",
+      "genre": "todas"
+    },
+    {
+      "id": "zwxCTfivI2o",
+      "title": "Karaoke Natanzinho lima - Bipolar ( Playback com letra grátis )",
+      "channel": "Karaokê Show",
+      "duration": "2:53",
+      "genre": "todas"
+    },
+    {
+      "id": "LlZSMrKTCpo",
+      "title": "QUEM MANDA EM MIM (TOM BAIXO ) - Toque Dez | Karaokê de Arrocha (Playback com Letra na Tela)",
+      "channel": "Karaokê Show",
+      "duration": "2:52",
+      "genre": "todas"
+    },
+    {
+      "id": "aJec6X79Ju0",
+      "title": "Natanzinho Lima -REFÉM - | Karaokê Arrocha (Playback com Letra na tela)",
+      "channel": "Karaokê Show",
+      "duration": "3:15",
+      "genre": "todas"
+    },
+    {
+      "id": "LZ3H72CLsfo",
+      "title": "DEIXE-ME IR - Natanzinho Lima | Karaokê Arrocha (Playback com Letra)",
+      "channel": "Karaokê Show",
+      "duration": "2:45",
+      "genre": "todas"
+    },
+    {
+      "id": "1Yn7UEmswek",
+      "title": "MANDA EU - Natanzinho Lima feat. Xand avião | Karaokê de Arrocha (Playback com Letra na tela )",
+      "channel": "Karaokê Show",
+      "duration": "2:55",
+      "genre": "todas"
+    },
+    {
+      "id": "sB06SlqpZvk",
+      "title": "QUASE FOI- Netto Brito, Kamisa 10 | Karaokê Arrocha (Playback com Letra)",
+      "channel": "Karaokê Show",
+      "duration": "2:37",
+      "genre": "todas"
+    },
+    {
+      "id": "Ha5GZFHauFo",
+      "title": "A ROSA E O BEIJA FLOR - Natanzinho Lima | Karaokê Arrocha (Playback com Letra na tela)",
+      "channel": "Karaokê Show",
+      "duration": "2:45",
+      "genre": "todas"
+    },
+    {
+      "id": "6HZIrHoGdo4",
+      "title": "Playback abertura para show arrocha musicas 2019 #GRATIS#",
+      "channel": "ACL descomplicando elétricidade ",
+      "duration": "1:50",
+      "genre": "todas"
+    },
+    {
+      "id": "s3HafhhEip8",
+      "title": "EU AMO VOCE - NATANZINHO LIMA - KARAOKÊ",
+      "channel": "Stmusicsts-letras",
+      "duration": "3:09",
+      "genre": "todas"
+    },
+    {
+      "id": "n2QXVvvNgaM",
+      "title": "Karaokê de Arrocha - Mentira Estampada Na Cara",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "2:58",
+      "genre": "todas"
+    },
+    {
+      "id": "ejg7-pvd0-g",
+      "title": "Karaokê - Me Apaixonei Nessa Morena - Natanzinho Lima, MC Tato e Gabb MC",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "2:45",
+      "genre": "todas"
+    },
+    {
+      "id": "sfFyf_Zs3E4",
+      "title": "PLAYBACK - CHUVA DE ARROZ - NATANZINHO LIMA (KARAOKÊ)",
+      "channel": "CASSACO MUSIC",
+      "duration": "3:02",
+      "genre": "todas"
+    },
+    {
+      "id": "P-kkTzgBOso",
+      "title": "PLAYBACK - 5 DA MANHÃ - NATANZINHO LIMA E RAI SAIA RODADA (KARAOKÊ)",
+      "channel": "CASSACO MUSIC",
+      "duration": "3:03",
+      "genre": "todas"
+    },
+    {
+      "id": "3JeHAiOET4Y",
+      "title": "Karaokê de Arrocha - Meu Jeito de Amar",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "3:02",
+      "genre": "todas"
+    },
+    {
+      "id": "pLpmvDXpHg4",
+      "title": "KARAOKÊ MEGA SENA / PABLO , TOM BAIXO Playback com letra / Arrocha",
+      "channel": "Play Da Galera",
+      "duration": "4:01",
+      "genre": "todas"
+    },
+    {
+      "id": "2DG_ZWpLh4I",
+      "title": "KARAOKÊ, Tom Baixo , PORQUE HOMEM NÃO CHORA / PABLO , playback",
+      "channel": "Play do Povão ",
+      "duration": "3:15",
+      "genre": "todas"
+    },
+    {
+      "id": "hgcE3t6pzI0",
+      "title": "Ao Sabor do Vento - Vitor Fernandes, Pablo (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "4:30",
+      "genre": "todas"
+    },
+    {
+      "id": "2RD71sFTyV4",
+      "title": "KARAOKÊ - QUEM É O LOUCO ENTRE NÓS - NADSON, O FERINHA",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "3:02",
+      "genre": "todas"
+    },
+    {
+      "id": "3jKHj17YfhE",
+      "title": "KARAOKÊ DE SERESTA - SE FOR TERMINAR (NADSON O FERINHA)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "2:42",
+      "genre": "todas"
+    },
+    {
+      "id": "8XjReSEgLz0",
+      "title": "KARAOKÊ - SÓ FALTA EU - Nadson o Ferinha, Vitor Fernandes - Karaoke Viny Teclas",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "2:43",
+      "genre": "todas"
+    },
+    {
+      "id": "R3xk27qKJIA",
+      "title": "KARAOKE CLIMA FRIO Nadsom Ferinha - Playback De Arrocha",
+      "channel": "Bebeto Shorts ",
+      "duration": "3:00",
+      "genre": "todas"
+    },
+    {
+      "id": "COPJHRAZzrA",
+      "title": "Karaokê - Sete Bilhões - Nadson O Ferinha",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "3:51",
+      "genre": "todas"
+    },
+    {
+      "id": "8-iXc6uK-rs",
+      "title": "KARAOKÊ - SOLTEIRO FORÇADO - NADSON O FERINHA",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "2:48",
+      "genre": "todas"
+    },
+    {
+      "id": "1hBFtfyHX_M",
+      "title": "KARAOKÊ DE ARROCHA - CHEGOU UM ÁUDIO",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "2:36",
+      "genre": "todas"
+    },
+    {
+      "id": "n-QE0OBtV3I",
+      "title": "KARAOKÊ DE SERESTA - MOÇA DA CAIXA POSTAL (NADSON FEAT. SERESTA DA KLESSINHA)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "3:03",
+      "genre": "todas"
+    },
+    {
+      "id": "zqJvv0Tw9KE",
+      "title": "Duas - Nadson, Ferinha (Karaokê Version)",
+      "channel": "Singer! Karaokê",
       "duration": "2:30",
-      "genre": "festa"
+      "genre": "todas"
     },
     {
-      "id": "hQHmzeIT77Y",
-      "title": "Karaokê - Diga Que Valeu - Bell Marques (Chiclete com Banana) - Axé Elétrico (Carnaval)",
-      "channel": "Karaokê - Luan Diniz ",
+      "id": "mxBjwzWOblQ",
+      "title": "KARAOKÊ DE ARROCHA - ERRO QUE DÁ CERTO - THIAGO AQUINO",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "2:56",
+      "genre": "todas"
+    },
+    {
+      "id": "nAZjdK6ZpHc",
+      "title": "KARAOKÊ DE ARROCHA - CHOREI NA VAQUEJADA - TARCÍSIO DO ACORDEON",
+      "channel": "Karaokê Viny Teclas",
       "duration": "2:46",
-      "genre": "festa"
+      "genre": "todas"
     },
     {
-      "id": "46Uc8-XFZm0",
-      "title": "Karaokê - Jumentinho - Carnaval (Axé Elétrico)",
-      "channel": "Karaokê - Luan Diniz ",
+      "id": "NtAOOQz35iE",
+      "title": "QUANDO TEM SENTIMENTO -KARAOKE NADSOM FERINHA",
+      "channel": "Bebeto Shorts ",
+      "duration": "3:08",
+      "genre": "todas"
+    },
+    {
+      "id": "RmPmXwbs8e8",
+      "title": "KARAOKÊ - NÃO FOSSE TÃO TARDE - ARROCHA - NADSON FERINHA",
+      "channel": "Karaokê Key",
+      "duration": "2:50",
+      "genre": "todas"
+    },
+    {
+      "id": "SPdcPzK-KPA",
+      "title": "KARAOKÊ DE ARROCHA - VOU COMEÇAR A NÃO PRESTAR (THEUZINHO)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "2:35",
+      "genre": "todas"
+    },
+    {
+      "id": "Qik9hHBr4vc",
+      "title": "Oi Balde - Nadson o Ferinha (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:27",
+      "genre": "todas"
+    },
+    {
+      "id": "scj4OBjkA30",
+      "title": "NÃO DIGITA - NADSON O FERINHA (VERSÃO KARAOKÊ)",
+      "channel": "Karaokê Space",
+      "duration": "2:32",
+      "genre": "todas"
+    },
+    {
+      "id": "P1TE8fuN2bM",
+      "title": "Cadê Seu Namorado Moça - Nadson, Ferinha (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:57",
+      "genre": "todas"
+    },
+    {
+      "id": "5sLpiZiycYA",
+      "title": "KARAOKÊ - MANDE UM SINAL - NADSON O FERINHA",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "3:58",
+      "genre": "todas"
+    },
+    {
+      "id": "zlPkAjfi2yI",
+      "title": "Karaokê - Zezo - Decida",
+      "channel": "Genno Karaokê",
+      "duration": "5:09",
+      "genre": "todas"
+    },
+    {
+      "id": "dSWD89X3PPw",
+      "title": "DECIDA = ZEZO DOS TECLADOS - karaokê",
+      "channel": "Claudio Gaia",
+      "duration": "4:24",
+      "genre": "todas"
+    },
+    {
+      "id": "SdGKsbyU2d4",
+      "title": "Decida Zezo Karaokê com Fran Lima",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "5:17",
+      "genre": "todas"
+    },
+    {
+      "id": "RKrr-UiXI5Q",
+      "title": "Clima Frio - Karaokê/ Nadson o Ferinha",
+      "channel": "G G karaokê Show",
+      "duration": "3:00",
+      "genre": "todas"
+    },
+    {
+      "id": "RiV686fQA6Y",
+      "title": "VIVER SEM TI - Alexandrino feat. Marília Reis",
+      "channel": "Alexandrino Oficial ",
+      "duration": "3:26",
+      "genre": "todas"
+    },
+    {
+      "id": "PEGXcgvKCd8",
+      "title": "Karaokê - Tá a Fim de Um Romance - Silvanno Salles - Arrocha",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "3:26",
+      "genre": "todas"
+    },
+    {
+      "id": "9G9I2WN78SY",
+      "title": "Não Precisa Negar - Karaokê/ Natanzinho Lima",
+      "channel": "G G karaokê Show",
+      "duration": "2:12",
+      "genre": "todas"
+    },
+    {
+      "id": "2ywWh6CvLuE",
+      "title": "Pior Parte - Karaokê/ Nadson o Ferinha",
+      "channel": "G G karaokê Show",
       "duration": "3:11",
-      "genre": "festa"
+      "genre": "todas"
     },
     {
-      "id": "-ONX8QKfNPM",
-      "title": "Karaokê - Daqui Pra Sempre - Tom Masculino - Playback de Axé com letra (CARNAVAL)",
-      "channel": "Karaokê - Luan Diniz ",
+      "id": "glTtnUhK9y8",
+      "title": "Mala dos Porta Malas - Karaokê/ Nadson o Ferinha",
+      "channel": "G G karaokê Show",
+      "duration": "2:35",
+      "genre": "todas"
+    },
+    {
+      "id": "YeMhfEQ4HEw",
+      "title": "Manda um Oi - Karaokê/ Nadson o Ferinha",
+      "channel": "G G karaokê Show",
+      "duration": "3:09",
+      "genre": "todas"
+    },
+    {
+      "id": "4YG49Ii0QBA",
+      "title": "KARAOKE - EU GOSTO ASSIM NADSOM O FERINHA",
+      "channel": "Bebeto Shorts ",
+      "duration": "2:43",
+      "genre": "todas"
+    },
+    {
+      "id": "_3-M0Z9nB7w",
+      "title": "Karaokê de Arrocha - Águas de Chuva - Silvanno Salles",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "3:49",
+      "genre": "todas"
+    },
+    {
+      "id": "N9nTT0P9nEs",
+      "title": "Karaokê de Arrocha - Pássaro Noturno",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "4:09",
+      "genre": "todas"
+    },
+    {
+      "id": "eUCPEtAUvkA",
+      "title": "KARAOKÊ DE ARROCHA - BASTA VOCÊ ME LIGAR",
+      "channel": "O Som Que Detona Produções",
+      "duration": "2:57",
+      "genre": "todas"
+    },
+    {
+      "id": "6zOyW-scdJs",
+      "title": "Karaokê Quem é O Louco Entre Nós (Playback Versão Arrocha)",
+      "channel": "VS Playbacks",
+      "duration": "3:02",
+      "genre": "todas"
+    },
+    {
+      "id": "TJGL2072JtA",
+      "title": "Sete Bilhões - Karaokê/ Nadson o Ferinha",
+      "channel": "G G karaokê Show",
+      "duration": "3:43",
+      "genre": "todas"
+    },
+    {
+      "id": "AupFZ3kCLS4",
+      "title": "Não Digita - Karaokê/ Nadson o Ferinha",
+      "channel": "G G karaokê Show",
+      "duration": "2:32",
+      "genre": "todas"
+    },
+    {
+      "id": "Untq1ZK5jQs",
+      "title": "KARAOKÊ DE ARROCHA - A CULPA É NOSSA (MAIARA E MARAÍSA)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "2:20",
+      "genre": "todas"
+    },
+    {
+      "id": "jHhxtS_0WLM",
+      "title": "A Lua - Evoney Fernandes, Allanzinho (Karaokê Version)",
+      "channel": "Singer! Karaokê",
+      "duration": "3:47",
+      "genre": "todas"
+    },
+    {
+      "id": "0raSCJHr5iI",
+      "title": "Karaokê de Arrocha - A Noite",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "3:11",
+      "genre": "todas"
+    },
+    {
+      "id": "PFhzv3D37Xs",
+      "title": "KARAOKÊ - UMA E QUINZE DA MANHÃ - NATANZINHO LIMA",
+      "channel": "Karaokê Key",
+      "duration": "2:43",
+      "genre": "todas"
+    },
+    {
+      "id": "bq4Q5p2HNgo",
+      "title": "Karaoke Que Amor é esse? Tayrone",
+      "channel": "Karaoke Single player",
+      "duration": "3:27",
+      "genre": "todas"
+    },
+    {
+      "id": "RP8sfH0BjIE",
+      "title": "Fernando Mendes - Pot-Pourri - (Seresta) - Playback",
+      "channel": "Estação Playbacks",
+      "duration": "9:39",
+      "genre": "todas"
+    },
+    {
+      "id": "zhMDkqm4XqQ",
+      "title": "KARAOKÊ DE ARROCHA - MEXEU COMIGO - DEVINHO NOVAES",
+      "channel": "O Som Que Detona Produções",
+      "duration": "2:39",
+      "genre": "todas"
+    },
+    {
+      "id": "ptewQ1uSx7M",
+      "title": "KARAOKÊ ENTRE A SERPENTE E A ESTRELA NATANZINHO LIMA",
+      "channel": "Só karaoke Top",
+      "duration": "2:24",
+      "genre": "todas"
+    },
+    {
+      "id": "RAIlZueN3MY",
+      "title": "KARAOKÊ - A CULPA É NOSSA - ARROCHA - NADSON FERINHA - DILSINHO",
+      "channel": "Karaokê Key",
+      "duration": "2:08",
+      "genre": "todas"
+    },
+    {
+      "id": "0fmhPYyCHNI",
+      "title": "KARAOKÊ PRA SEMPRE - CIEL RODRIGUES",
+      "channel": "Karaokê no Tom",
+      "duration": "3:07",
+      "genre": "todas"
+    },
+    {
+      "id": "V6wJrAGBgN8",
+      "title": "KARAOKE ARROCHA - 5 DA MANHÃ - NATANZINHO LIMA (5 da manhã e eu aqui fazendo merda) Rai Saia Rodada",
+      "channel": "CAJU ENTRETENIMENTO  ",
+      "duration": "2:54",
+      "genre": "todas"
+    },
+    {
+      "id": "lgeXrM7JzZo",
+      "title": "Karaokê Gatinha Manhosa - Meu Anjo Azul (Tom Original)",
+      "channel": "GP Karaokê",
+      "duration": "3:39",
+      "genre": "todas"
+    },
+    {
+      "id": "LUnMGk-Vll4",
+      "title": "Karaokê de Arrocha - Tá Com Medo de Amar",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "3:41",
+      "genre": "todas"
+    },
+    {
+      "id": "syJArq15Zmc",
+      "title": "CANTE AGORA! KARAOKÊ ASSUNTO DELICADO - NATANZINHO LIMA",
+      "channel": "CLUB DO KARAOKÊ",
       "duration": "2:26",
-      "genre": "festa"
+      "genre": "todas"
     },
     {
-      "id": "1bPQ3O22ads",
-      "title": "KARAOKÊ - Sequência Elétrico - Carnaval Atualizado 2024",
-      "channel": "Karaokê - Luan Diniz ",
-      "duration": "10:31",
-      "genre": "festa"
+      "id": "kJMusJf9UwE",
+      "title": "PLAYBACK - A NOITE - TOM MAIS BAIXO - NATANZINHO LIMA (KARAOKÊ)",
+      "channel": "CASSACO MUSIC",
+      "duration": "3:16",
+      "genre": "todas"
     },
     {
-      "id": "Q0AGIXtvdcs",
-      "title": "Karaokê - Daqui Pra Sempre - Tom Feminino - Playback de Axé com letra (CARNAVAL)",
-      "channel": "Karaokê - Luan Diniz ",
+      "id": "ysaH2IMit9o",
+      "title": "Linda Bela - Karaokê/ Natanzinho Lima",
+      "channel": "G G karaokê Show",
+      "duration": "2:46",
+      "genre": "todas"
+    },
+    {
+      "id": "NVAouFUCOb4",
+      "title": "PLAYBACK - MENTIRA ESTAMPADA - VERSÃO NATANZINHO LIMA (KARAOKÊ)",
+      "channel": "CASSACO MUSIC",
+      "duration": "2:59",
+      "genre": "todas"
+    },
+    {
+      "id": "KZRx9AK6Ef8",
+      "title": "KARAOKÊ NATANZINHO LIMA FOTOS E LEMBRAÇAS",
+      "channel": "Betinho Teclas - karaokê e Playbacks",
+      "duration": "2:20",
+      "genre": "todas"
+    },
+    {
+      "id": "qGjAU1mNgts",
+      "title": "Pablo Quem ama não machuca Karaokê Seresta (Tom original)",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:39",
+      "genre": "todas"
+    },
+    {
+      "id": "THu2mk0iyx0",
+      "title": "KARAOKÊ 🎤 - NA MALDADE - SIMONE MORENA",
+      "channel": "Cante Karaokê",
+      "duration": "3:02",
+      "genre": "todas"
+    },
+    {
+      "id": "WWDs3gppx8U",
+      "title": "KARAOKÊ - VIVER EM PAZ asas livres. (tom baixo).Em ritmo de seresta.",
+      "channel": "Guedes  Karaokês ",
+      "duration": "4:05",
+      "genre": "todas"
+    },
+    {
+      "id": "YXwwcnb8Dmg",
+      "title": "Senhorita - Vicente Nery -Karaokê arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:17",
+      "genre": "todas"
+    },
+    {
+      "id": "FNg5vLx7jNs",
+      "title": "PLAYBACK - MEDLEY NATANZINHO 2.0 - TOM BAIXO - SONHO DE AMOR, PENSA EM MIM, TENTATIVAS EM..(KARAOKÊ)",
+      "channel": "CASSACO MUSIC",
+      "duration": "8:34",
+      "genre": "todas"
+    },
+    {
+      "id": "0lhu5YAMaYA",
+      "title": "KARAOKÊ DA MÚSICA DEUSA DE ITAMARACÁ VERSÃO SERESTA EM ( Tom Baixo ) playback com letra",
+      "channel": "Play Da Galera",
+      "duration": "3:01",
+      "genre": "todas"
+    },
+    {
+      "id": "XvgyqKMdazc",
+      "title": "Karaokê de Seresta 🎤 – É Tarde Demais, Espumas ao Vento, CDs e Livros",
+      "channel": "Galera do Karaoke",
+      "duration": "13:10",
+      "genre": "todas"
+    },
+    {
+      "id": "mnWi-LJ0ef0",
+      "title": "Pablo - Don't Cry - (Tom Baixo) - Playback",
+      "channel": "Estação Playbacks",
+      "duration": "4:05",
+      "genre": "todas"
+    },
+    {
+      "id": "9H5hLFcyVe0",
+      "title": "Pablo - I Love You Baby - (Tom Baixo) - Playback",
+      "channel": "Estação Playbacks",
+      "duration": "4:04",
+      "genre": "todas"
+    },
+    {
+      "id": "HzIcOtRbQ9c",
+      "title": "Asas Livres - Vou Te Procurar - (Tom Baixo) - Playback",
+      "channel": "Estação Playbacks",
+      "duration": "3:41",
+      "genre": "todas"
+    },
+    {
+      "id": "YCmKHODLjXM",
+      "title": "ALIANÇAS = ASAS LIVRES = KARAOKE = CANTAR FAZ BEM",
+      "channel": "J MELO KARAOKÊ CLUB BRAZIL",
+      "duration": "3:32",
+      "genre": "todas"
+    },
+    {
+      "id": "zvQvvk8LD-I",
+      "title": "KARAOKÊ DA MÚSICA POR CAUSA DE VOCÊ de THE FEVERES ( Versão ) SERESTA Tom Baixo playback com letra",
+      "channel": "Play Da Galera",
+      "duration": "3:19",
+      "genre": "todas"
+    },
+    {
+      "id": "dZY11-WdF-k",
+      "title": "KARAOKÊ DE ARROCHA - DIGA SIM PRA MIM (TOQUE DEZ)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "4:36",
+      "genre": "todas"
+    },
+    {
+      "id": "YsrUOdinfzI",
+      "title": "KARAOKÊ DE ARROCHA - POR DEUS EU TE AMO",
+      "channel": "O Som Que Detona Produções",
+      "duration": "5:31",
+      "genre": "todas"
+    },
+    {
+      "id": "GHm-gDnb3Sc",
+      "title": "Karaokê de Arrocha - Amor dos Outros",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "4:17",
+      "genre": "todas"
+    },
+    {
+      "id": "gflsw5vy67A",
+      "title": "KARAOKÊ DE ARROCHA - MAL ACOSTUMADO (TOQUE DEZ E PABLO)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "4:53",
+      "genre": "todas"
+    },
+    {
+      "id": "vc_3BA6XC9Q",
+      "title": "Caetano Veloso - Sozinho - Seresta --Playback",
+      "channel": "Estação Playbacks",
+      "duration": "3:53",
+      "genre": "todas"
+    },
+    {
+      "id": "tsF63V3tM34",
+      "title": "KARAOKÊ | Só Hoje – Jota Quest | Ritmo de Arrocha | DLKARAOKÊ’S",
+      "channel": "DL Karaokê`s",
+      "duration": "3:49",
+      "genre": "todas"
+    },
+    {
+      "id": "Tu5CSgVCYX4",
+      "title": "KARAOKÊ DE ARROCHA - COMO EU QUERO - KID ABELHA (VERSÃO NATANZINHO LIMA)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "3:06",
+      "genre": "todas"
+    },
+    {
+      "id": "0tUpX2Go8rQ",
+      "title": "KARAOKÊ DE ARROCHA - GOSTAVA TANTO DE VOCÊ - TIM MAIA (VERSÃO NATANZINHO LIMA)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "2:16",
+      "genre": "todas"
+    },
+    {
+      "id": "gey0p_BThWA",
+      "title": "KARAOKÊ DE ARROCHA - JOÃO DE BARRO - MARIA GADÚ (VERSÃO NATANZINHO LIMA)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "2:36",
+      "genre": "todas"
+    },
+    {
+      "id": "GFwwLISlN44",
+      "title": "Karaokê de Arrocha - Cigana - Vou te amar",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "3:46",
+      "genre": "todas"
+    },
+    {
+      "id": "FVPFWtxNSls",
+      "title": "Pablo - A casa ao lado (Karaokê)",
+      "channel": "Pablo Oficial",
+      "duration": "4:26",
+      "genre": "todas"
+    },
+    {
+      "id": "v_BElqHzjhA",
+      "title": "Pablo - Karaokê/ Agora",
+      "channel": "G G karaokê Show",
+      "duration": "3:37",
+      "genre": "todas"
+    },
+    {
+      "id": "bEi4Tip6R8c",
+      "title": "🎤 Contato – Pablo",
+      "channel": "Mega Karaokê",
+      "duration": "4:39",
+      "genre": "todas"
+    },
+    {
+      "id": "ghGw7HIILj0",
+      "title": "Como é que Cancela (Karaokê)",
+      "channel": "Pablo - Topic",
+      "duration": "3:11",
+      "genre": "todas"
+    },
+    {
+      "id": "WKlm52RQi3c",
+      "title": "Pablo - Tomara (Karaokê)",
+      "channel": "Pablo Oficial",
+      "duration": "3:54",
+      "genre": "todas"
+    },
+    {
+      "id": "1Sjr8f2-7uM",
+      "title": "Pablo - Chora não Bebê (Karaokê)",
+      "channel": "Pablo Oficial",
+      "duration": "3:28",
+      "genre": "todas"
+    },
+    {
+      "id": "GDtl33RcEH8",
+      "title": "Pablo - Porque Homem não Chora (Karaokê)",
+      "channel": "Pablo Oficial",
+      "duration": "2:51",
+      "genre": "todas"
+    },
+    {
+      "id": "DoraUkHKFwg",
+      "title": "Mega Sena",
+      "channel": "Pablo - Topic",
+      "duration": "3:56",
+      "genre": "todas"
+    },
+    {
+      "id": "5M8QCPAXm8I",
+      "title": "E Aí, Bê",
+      "channel": "Pablo - Topic",
+      "duration": "4:01",
+      "genre": "todas"
+    },
+    {
+      "id": "JG0neb5NgS0",
+      "title": "KARAOKÊ DE ARROCHA - DOIS TRISTES (SIMONE MENDES)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "3:59",
+      "genre": "todas"
+    },
+    {
+      "id": "mP2Xdi9Tnok",
+      "title": "Pablo - Pecado de Amor (Karaokê)",
+      "channel": "Pablo Oficial",
+      "duration": "4:13",
+      "genre": "todas"
+    },
+    {
+      "id": "MwcGgC5vfPM",
+      "title": "KARAOKÊ DE ARROCHA - SEU POLÍCIA (ZÉ NETO E CRISTIANO)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "3:11",
+      "genre": "todas"
+    },
+    {
+      "id": "WTTglf421s0",
+      "title": "KARAOKÊ DE ARROCHA - AGORA SOMOS EX (NENHO)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "3:45",
+      "genre": "todas"
+    },
+    {
+      "id": "1_LRbH2kerI",
+      "title": "QUEM AMA NÃO MACHUCA - KARAOKE PABLO TOM BAIXO",
+      "channel": "CLUB DO KARAOKÊ",
+      "duration": "2:35",
+      "genre": "todas"
+    },
+    {
+      "id": "4eP9Ybzd0UY",
+      "title": "Pablo - Pra não chorar um dia | Karaokê Sofrência/Arrocha",
+      "channel": "Barão Karaokê",
+      "duration": "3:53",
+      "genre": "todas"
+    },
+    {
+      "id": "oI4J-Kp7oA4",
+      "title": "Karaokê de Arrocha - Frio da Solidão",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "4:47",
+      "genre": "todas"
+    },
+    {
+      "id": "jxHnskMiC_0",
+      "title": "Karaokê Limão com Mel - Por que não Vê",
+      "channel": "GP Karaokê",
+      "duration": "4:21",
+      "genre": "todas"
+    },
+    {
+      "id": "NeCRErd9DSU",
+      "title": "KARAOKÊ DE ARROCHA - ALÔ POLÍCIA (UNHA PINTADA)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "2:50",
+      "genre": "todas"
+    },
+    {
+      "id": "Y40VSQa9QjY",
+      "title": "Vou te amar Karaokê - Pablo",
+      "channel": "Naty Norris",
+      "duration": "3:53",
+      "genre": "todas"
+    },
+    {
+      "id": "Bj3filTbJ1Q",
+      "title": "Pablo - Mega Sena (Karaokê)",
+      "channel": "Pablo Oficial",
+      "duration": "3:55",
+      "genre": "todas"
+    },
+    {
+      "id": "duu3WuyWCBg",
+      "title": "Leandro Cavichioli - Morena",
+      "channel": "Leandro O Pedreiro",
+      "duration": "2:51",
+      "genre": "todas"
+    },
+    {
+      "id": "zX8j-rt1fSQ",
+      "title": "Karaokê Um Degrau Na Escada - Calcinha Preta Part. Gusttavo Lima",
+      "channel": "Ponto do Karaokê 3",
+      "duration": "3:33",
+      "genre": "todas"
+    },
+    {
+      "id": "foNH3RYR-Zw",
+      "title": "🎤 Gusttavo Lima - Na Hora de Amar - KARAOKÊ #karaokê #karaokesertanejo",
+      "channel": "Viguiba Karaokê",
+      "duration": "4:06",
+      "genre": "todas"
+    },
+    {
+      "id": "W3xzHjmps6w",
+      "title": "Karaokê - Dou a Vida Por Um Beijo - Zezé Di Camargo e Luciano 🎤",
+      "channel": "Karaokê Line",
+      "duration": "4:20",
+      "genre": "todas"
+    },
+    {
+      "id": "l3Jib3TZQzI",
+      "title": "KARAOKÊ - INFIEL - MARÍLIA MENDONÇA",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "3:22",
+      "genre": "todas"
+    },
+    {
+      "id": "RvV0JbFSOvw",
+      "title": "Karaokê Eu Sei de Cor - Marília Mendonça",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "2:58",
+      "genre": "todas"
+    },
+    {
+      "id": "XZ3xp9g7cf0",
+      "title": "Pablo Oficial - Pablo - Quem ama não machuca (KARAOKÊ)",
+      "channel": "Pablo Oficial",
+      "duration": "2:50",
+      "genre": "todas"
+    },
+    {
+      "id": "McZ2Ug7CBRY",
+      "title": "Pablo Oficial - Pablo - Pra não chorar um dia (KARAOKÊ)",
+      "channel": "Pablo Oficial",
+      "duration": "3:56",
+      "genre": "todas"
+    },
+    {
+      "id": "loGSy0eVzEQ",
+      "title": "Karaokê Como A Culpa É Minha? (Oi Nego) - Devinho Novaes",
+      "channel": "Ponto do Karaokê 2",
+      "duration": "2:36",
+      "genre": "todas"
+    },
+    {
+      "id": "Odmj4W43HaY",
+      "title": "APELIDO CARINHOSO - Devinho Novaes (KARAOKÊ VERSION)",
+      "channel": "Sfalsin Produções Karaokê",
+      "duration": "3:36",
+      "genre": "todas"
+    },
+    {
+      "id": "ydt2OHQ9fAA",
+      "title": "BENGALA E CROCHÊ - Devinho Novaes (KARAOKÊ VERSION)",
+      "channel": "Sfalsin Produções Karaokê",
+      "duration": "3:57",
+      "genre": "todas"
+    },
+    {
+      "id": "A0P5xFNYkMs",
+      "title": "KARAOKÊ DE ARROCHA - O MUNDO GIROU",
+      "channel": "O Som Que Detona Produções",
+      "duration": "3:08",
+      "genre": "todas"
+    },
+    {
+      "id": "GR24RuwjQv0",
+      "title": "MESMO SEM ESTAR - RITMO UNHA PINTADA (VERSÃO KARAOKÊ)",
+      "channel": "Karaokê Space",
+      "duration": "3:37",
+      "genre": "todas"
+    },
+    {
+      "id": "vlzHTAYkY2Y",
+      "title": "KARAOKÊ DE ARROCHA - 1, 2, 3",
+      "channel": "O Som Que Detona Produções",
+      "duration": "3:34",
+      "genre": "todas"
+    },
+    {
+      "id": "xhU3lBUz4nA",
+      "title": "KARAOKÊ DE ARROCHA - SOFRA VOCÊ (ENTÃO ACABOU)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "3:18",
+      "genre": "todas"
+    },
+    {
+      "id": "lRfnwHXq0vE",
+      "title": "KARAOKÊ DE ARROCHA - BATOM NA CAMISA",
+      "channel": "O Som Que Detona Produções",
+      "duration": "2:39",
+      "genre": "todas"
+    },
+    {
+      "id": "pv5UYM6IzTI",
+      "title": "KARAOKÊ DE ARROCHA - EU ERA",
+      "channel": "O Som Que Detona Produções",
+      "duration": "3:24",
+      "genre": "todas"
+    },
+    {
+      "id": "mDm-yxWv8pw",
+      "title": "DEVINHO NOVAES = NOTA DEZ - KARAOKÊ",
+      "channel": "Claudio Gaia",
+      "duration": "3:34",
+      "genre": "todas"
+    },
+    {
+      "id": "8NHsqJkairo",
+      "title": "Pablo - Fala a verdade pra ele - Karaokê",
+      "channel": "Clubinho do Karaokê",
+      "duration": "3:47",
+      "genre": "todas"
+    },
+    {
+      "id": "KwmWcFhKQy4",
+      "title": "Karaokê de Arrocha - Ao Sabor Do Vento - Vitor Fernandes, Pablo",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "4:24",
+      "genre": "todas"
+    },
+    {
+      "id": "9syyG0Rx2m4",
+      "title": "KARAOKÊ DE ARROCHA - TUDO AZUL (ASAS LIVRES)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "3:20",
+      "genre": "todas"
+    },
+    {
+      "id": "nGP9lohSpSc",
+      "title": "🔴 Kante Karaokê | Evoney Fernandes ( Seu Osmar ) - Nem Uma Carta Pra Lembrar (Diga pra mim) 🎙️",
+      "channel": "Kante Karaokê",
+      "duration": "4:30",
+      "genre": "todas"
+    },
+    {
+      "id": "NNIjTSnjG-4",
+      "title": "PABLO DO ARROCHA - TOMARA ( KARAOKE )",
+      "channel": "Karaokê Club",
+      "duration": "3:55",
+      "genre": "todas"
+    },
+    {
+      "id": "Li00zITFU-g",
+      "title": "SILVANNO SALLES - MENTES TÃO BEM (KARAOKÊ VERSÃO)",
+      "channel": "Karaokê Space",
+      "duration": "3:29",
+      "genre": "todas"
+    },
+    {
+      "id": "wWd_CBbW6kI",
+      "title": "Karaokê - Eu Tô Carente - Vitor Fernandes, Silvanno Salles - Arrocha",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "3:12",
+      "genre": "todas"
+    },
+    {
+      "id": "VNoH6XLtVDc",
+      "title": "POR QUÊ NÃO VÊ - SILVANNO SALLES (VERSÃO KARAOKÊ)",
+      "channel": "Karaokê Space",
+      "duration": "4:13",
+      "genre": "todas"
+    },
+    {
+      "id": "Qd9yfAKHu8s",
+      "title": "KARAOKÊ - OI BALDE - NADSON O FERINHA",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "3:21",
+      "genre": "todas"
+    },
+    {
+      "id": "FA8sWbfZmJc",
+      "title": "TEMPO PERDIDO - KARAOKÊ - ARROCHA - SILVANO SALES",
+      "channel": "CANAL TOP DIGITAL KARAOKÊ ",
+      "duration": "4:09",
+      "genre": "todas"
+    },
+    {
+      "id": "aX86n2NGq8Q",
+      "title": "SILVANNO SALLES - QUEBROU A CARA ( KARAOKE )",
+      "channel": "Karaokê Club",
+      "duration": "4:33",
+      "genre": "todas"
+    },
+    {
+      "id": "kxAkC0atv4U",
+      "title": "PLAYBACK || LOCUTOR || MEIO TOM ABAIXO || SILVANO SALES || KARAOKÊ",
+      "channel": "ZM`S PLAYBACKS",
+      "duration": "3:33",
+      "genre": "todas"
+    },
+    {
+      "id": "oa8icAYm0-c",
+      "title": "CASO INDEFINIDO - SILVANNO SALLES - (VERSÃO KARAOKÊ)",
+      "channel": "Karaokê Space",
+      "duration": "2:54",
+      "genre": "todas"
+    },
+    {
+      "id": "7jiU1JBV864",
+      "title": "KARAOKÊ DE ARROCHA - ASSUNTO DELICADO (GUILHERME E BENUTO FEAT. XAND AVIÃO)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "2:34",
+      "genre": "todas"
+    },
+    {
+      "id": "9vxKaMs1fRM",
+      "title": "KARAOKÊ DE ARROCHA - QUEM É O LOUCO ENTRE NÓS (NADSON O FERINHA)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "3:01",
+      "genre": "todas"
+    },
+    {
+      "id": "wCCkXXeaMiQ",
+      "title": "KARAOKÊ DE ARROCHA - OI BALDE (ZÉ NETO E CRISTIANO)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "3:23",
+      "genre": "todas"
+    },
+    {
+      "id": "-CmWQ-k7mfw",
+      "title": "Karaokê de Arrocha - Bipolar",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "2:57",
+      "genre": "todas"
+    },
+    {
+      "id": "NapEjvAieRA",
+      "title": "Karaokê de Arrocha - Mentes Tão Bem",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "3:35",
+      "genre": "todas"
+    },
+    {
+      "id": "aVU4HOS8ISI",
+      "title": "Dou a Vida Por Um Beijo - Karaokê/ Natanzinho Lima",
+      "channel": "G G karaokê Show",
+      "duration": "3:49",
+      "genre": "todas"
+    },
+    {
+      "id": "-gVGBRURAqo",
+      "title": "Karaokê - Chorei Na Vaquejada - Nadson O Ferinha - Arrocha",
+      "channel": "Karaokê Key",
+      "duration": "2:40",
+      "genre": "todas"
+    },
+    {
+      "id": "uZ80CCtBraw",
+      "title": "KARAOKÊ DE SERESTA - AGORA ESTOU SOFRENDO (RAQUEL DOS TECLADOS)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "3:05",
+      "genre": "todas"
+    },
+    {
+      "id": "g5W4kQt95e8",
+      "title": "KARAOKÊ DE ARROCHA - NOTIFICAÇÃO PREFERIDA",
+      "channel": "O Som Que Detona Produções",
+      "duration": "3:15",
+      "genre": "todas"
+    },
+    {
+      "id": "wPpBVIIBXdc",
+      "title": "Karaokê de Arrocha - Uma e Quinze da Manhã - Natanzinho Lima",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "2:43",
+      "genre": "todas"
+    },
+    {
+      "id": "N6U7PR9Cze8",
+      "title": "Karaokê de Arrocha - Vai ver que um dia a gente se encontra - ACASO - Karaoke Viny Teclas",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "3:57",
+      "genre": "todas"
+    },
+    {
+      "id": "B-BpajxwRAA",
+      "title": "Karaokê de Arrocha - Larajinha - Wesley Safadão, Natanzinho Lima",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "2:58",
+      "genre": "todas"
+    },
+    {
+      "id": "BDdnu3SSRUc",
+      "title": "KARAOKÊ DE ARROCHA - MALANDRAGEM - CÁSSIA ELLER (VERSÃO NATANZINHO LIMA)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "2:28",
+      "genre": "todas"
+    },
+    {
+      "id": "YDKhqzQbyS0",
+      "title": "KARAOKÊ DE ARROCHA - QUE SE CHAMA AMOR - SPC (VERSÃO NATANZINHO LIMA)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "2:18",
+      "genre": "todas"
+    },
+    {
+      "id": "6At2HA1ItfM",
+      "title": "KARAOKÊ DE ARROCHA - CÊ QUE SABE AMOR - CRISTIANO ARAÚJO (VERSÃO NATANZINHO LIMA)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "2:30",
+      "genre": "todas"
+    },
+    {
+      "id": "xiIGENYIEPs",
+      "title": "KARAOKÊ DE ARROCHA - BRILHO DE FACAS (NATANZINHO LIMA)",
+      "channel": "O Som Que Detona Produções",
+      "duration": "1:44",
+      "genre": "todas"
+    },
+    {
+      "id": "mgO4gs541g8",
+      "title": "Karaokê - Homem Não Chora - Pablo - Arrocha",
+      "channel": "Karaokê Viny Teclas",
+      "duration": "2:55",
+      "genre": "todas"
+    },
+    {
+      "id": "_KoQ5-Ct250",
+      "title": "Capital Inicial - Primeiros Erros - (Seresta) - Playback",
+      "channel": "Estação Playbacks",
+      "duration": "3:51",
+      "genre": "todas"
+    },
+    {
+      "id": "se6vG2stXUc",
+      "title": "Karaokê - Vivendo Solidão ( Limão com Mel )",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "4:07",
+      "genre": "todas"
+    },
+    {
+      "id": "EMI52Hy3FYk",
+      "title": "Brega de Vaqueiro - Ponto Final - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:31",
+      "genre": "todas"
+    },
+    {
+      "id": "hrerfghzh7c",
+      "title": "Karaokê - Amores Imortais - Eduardo Costa",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:45",
+      "genre": "todas"
+    },
+    {
+      "id": "KnxnCiWE4TA",
+      "title": "Karaokê - Diga pra mim - Zezo",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "5:13",
+      "genre": "todas"
+    },
+    {
+      "id": "w_UClNoP7VE",
+      "title": "Karaokê - Sem Direção - Rick & Renner",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "4:36",
+      "genre": "todas"
+    },
+    {
+      "id": "Sh6UyJ68FSA",
+      "title": "Karaokê - Raiva de você - Raça Negra",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:22",
+      "genre": "todas"
+    },
+    {
+      "id": "fxo4lbD6tzY",
+      "title": "Karaokê - Comentário a respeito de John ( Belchior )",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:24",
+      "genre": "todas"
+    },
+    {
+      "id": "rchXNy_ibvM",
+      "title": "Karaokê - Preciso Ter Alguém - Raça Negra",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:31",
+      "genre": "todas"
+    },
+    {
+      "id": "o0gdz-nCUXg",
+      "title": "Karaokê - Vem Me Ajudar - The Fevers",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:54",
+      "genre": "todas"
+    },
+    {
+      "id": "DOpFH5c4g04",
+      "title": "Karaokê - Você Pode Me Perder - Paulo Sérgio",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "4:00",
+      "genre": "todas"
+    },
+    {
+      "id": "h7ViJxcWzRA",
+      "title": "Karaokê - Agenda Rabiscada - Cleiton e Camargo",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:53",
+      "genre": "todas"
+    },
+    {
+      "id": "Fsd_tTH-Y1w",
+      "title": "Karaokê - Fui Fiel - Pablo",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:14",
+      "genre": "todas"
+    },
+    {
+      "id": "2ZfG7NFa1JA",
+      "title": "Karaokê - A Fila Anda - Eduardo Costa",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:33",
+      "genre": "todas"
+    },
+    {
+      "id": "C5xn7c6OBhg",
+      "title": "Karaokê - Quatro Semanas De Amor - Luan e Vanessa",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:47",
+      "genre": "todas"
+    },
+    {
+      "id": "CpDOxIIfeyQ",
+      "title": "Karaokê - Pingos de Amor - Paulo Diniz",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:19",
+      "genre": "todas"
+    },
+    {
+      "id": "JY8CnKL1rU0",
+      "title": "Karaokê - Esqueça - Roberto Carlos",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:43",
+      "genre": "todas"
+    },
+    {
+      "id": "W5HkMyR8Wgw",
+      "title": "Karaokê - Você Não Me Ensinou a Te Esquecer - Fernando Mendes",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:26",
+      "genre": "todas"
+    },
+    {
+      "id": "P5DeAHBYek8",
+      "title": "Karaokê - Doce mel - Natanzinho Lima",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:34",
+      "genre": "todas"
+    },
+    {
+      "id": "9lSpZuhyevk",
+      "title": "Karaokê - Dormi na Praça - Bruno & Marrone",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:28",
+      "genre": "todas"
+    },
+    {
+      "id": "pxoce6TVhvI",
+      "title": "Natanzinho Lima - Sonho de amor - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:14",
+      "genre": "todas"
+    },
+    {
+      "id": "OE2uGjiaqEs",
+      "title": "Karaokê - Por Causa de Você - The Fevers",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:56",
+      "genre": "todas"
+    },
+    {
+      "id": "hg1vk3mwMXo",
+      "title": "Karaokê - Deixa - Bruno & Marrone",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:58",
+      "genre": "todas"
+    },
+    {
+      "id": "IYwZK-9cBhg",
+      "title": "Karaokê - De quem é a Culpa - Marília Mendonça",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:31",
+      "genre": "todas"
+    },
+    {
+      "id": "uKgNvsXUICc",
+      "title": "Karaokê - No Toca Fita do Meu Carro - Bartô Galeno",
+      "channel": "Clubinho do Karaokê 2",
       "duration": "2:26",
-      "genre": "festa"
+      "genre": "todas"
+    },
+    {
+      "id": "JNbC80RQhBg",
+      "title": "Karaokê - Dama de Vermelho - Waldick Soriano",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:07",
+      "genre": "todas"
+    },
+    {
+      "id": "NlzXP3B4adU",
+      "title": "Karaokê - Eu Vou Rifar Meu Coração - Lindomar Castilho",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:15",
+      "genre": "todas"
+    },
+    {
+      "id": "I_BCu9SLWMQ",
+      "title": "Karaokê - O Que Combina Comigo é Você - Natanzinho Lima",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:54",
+      "genre": "todas"
+    },
+    {
+      "id": "fjIhuYmv_mM",
+      "title": "Karaokê - És Meu Amor - Jerry Adriani",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:18",
+      "genre": "todas"
+    },
+    {
+      "id": "jZRsYMH__gM",
+      "title": "Karaokê - A Volta - Roberto Carlos",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:57",
+      "genre": "todas"
+    },
+    {
+      "id": "BwZm4jQGgEs",
+      "title": "Karaokê - Garçom - Reginaldo Rossi",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:35",
+      "genre": "todas"
+    },
+    {
+      "id": "fjBe26c-04s",
+      "title": "Amado Batista - Eu Quero é Namorar - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:27",
+      "genre": "todas"
+    },
+    {
+      "id": "jeGOusq9AwU",
+      "title": "Karaokê - De Tanto te Querer - Natanzinho Lima",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:15",
+      "genre": "todas"
+    },
+    {
+      "id": "IldhYUhVFRE",
+      "title": "Karaokê - Chuva de Bala - Gabriel Fidelis",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:23",
+      "genre": "todas"
+    },
+    {
+      "id": "-PmFD5DhGY0",
+      "title": "Karaokê - Ate quando - Natanzinho Lima",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:55",
+      "genre": "todas"
+    },
+    {
+      "id": "bbbnoipH9E8",
+      "title": "Karaokê - Entre a Serpente e a Estrela - Zé Ramalho",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:39",
+      "genre": "todas"
+    },
+    {
+      "id": "CvCdHX0A7xA",
+      "title": "Zé Ramalho - Kryptônia - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "4:27",
+      "genre": "todas"
+    },
+    {
+      "id": "bbSL730CGLg",
+      "title": "Karaokê - Tudo outra vez - Belchior",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:27",
+      "genre": "todas"
+    },
+    {
+      "id": "wddXYk305pA",
+      "title": "Karaokê - José Augusto - Fui Eu (Arrocha)",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "4:46",
+      "genre": "todas"
+    },
+    {
+      "id": "3Ju0MnFDvGI",
+      "title": "Fábio Jr - Sem Limites Pra Sonhar - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:40",
+      "genre": "todas"
+    },
+    {
+      "id": "UaCnISzD8us",
+      "title": "Brega de Vaqueiro - Tudo deu em nada - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:40",
+      "genre": "todas"
+    },
+    {
+      "id": "-PZ5uH6E2wQ",
+      "title": "Brega de Vaqueiro - Perdoa - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "4:11",
+      "genre": "todas"
+    },
+    {
+      "id": "sAgkSkT3ads",
+      "title": "Karaokê - Henrique & Juliano - Amor dos Outros",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:41",
+      "genre": "todas"
+    },
+    {
+      "id": "pzLroTJqOfg",
+      "title": "Leonardo - Fonte de Desejos - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:25",
+      "genre": "todas"
+    },
+    {
+      "id": "K04cGiDuYM4",
+      "title": "Forró Seresteiro - Lembranças de amor ( Victor & Leo ) Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:24",
+      "genre": "todas"
+    },
+    {
+      "id": "N_II9tys1bI",
+      "title": "Karaokê - TORTURA DE AMOR / SE AINDA EXISTE AMOR - Zezo, Nattan",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:32",
+      "genre": "todas"
+    },
+    {
+      "id": "tC8hxe6icwQ",
+      "title": "Karaokê Arrocha - Não Diga Nada - Gilliard",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "5:33",
+      "genre": "todas"
+    },
+    {
+      "id": "ZhaeVgFbsDw",
+      "title": "Porta Aberta - Luka - Karaokê Forró",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "4:09",
+      "genre": "todas"
+    },
+    {
+      "id": "8600weGa9cU",
+      "title": "Karaokê - Muito Estranho (Cuida Bem de Mim) Dalto",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:18",
+      "genre": "todas"
+    },
+    {
+      "id": "oRnFrPk0Hv0",
+      "title": "Silvano Sales - Quebrou a Cara - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "4:05",
+      "genre": "todas"
+    },
+    {
+      "id": "NPeKiBXLJ5o",
+      "title": "Markinhos Moura - Anjo Azul - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:40",
+      "genre": "todas"
+    },
+    {
+      "id": "hira3L2yR4w",
+      "title": "Zezo - Meu universo é você - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:47",
+      "genre": "todas"
+    },
+    {
+      "id": "d5Hg0eY5IDE",
+      "title": "Markinhos Moura - Meu Mel - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:59",
+      "genre": "todas"
+    },
+    {
+      "id": "t_gMYzBm1W8",
+      "title": "Kid Abelha - Como eu quero - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:47",
+      "genre": "todas"
+    },
+    {
+      "id": "qmmjmngTMWY",
+      "title": "Zezo - Naquela Mesa - Part Nattan - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:22",
+      "genre": "todas"
+    },
+    {
+      "id": "qiqOfGFgGII",
+      "title": "Karaokê - Chrystian & Ralf - Saudade",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:50",
+      "genre": "todas"
+    },
+    {
+      "id": "sIRv8cYMOfA",
+      "title": "Eduardo Costa - Separação - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:42",
+      "genre": "todas"
+    },
+    {
+      "id": "P-iRGTsfZTU",
+      "title": "Victor & Leo - Quando Você Some - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "5:27",
+      "genre": "todas"
+    },
+    {
+      "id": "KSHZX3AeE7o",
+      "title": "Pablo - Porque Homem Não Chora - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:50",
+      "genre": "todas"
+    },
+    {
+      "id": "T4AGE107rVc",
+      "title": "Fagner - Borbulhas de amor - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:25",
+      "genre": "todas"
+    },
+    {
+      "id": "PRROlSRn_D4",
+      "title": "Robby Rosa - Chuva fina - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:22",
+      "genre": "todas"
+    },
+    {
+      "id": "5DycqSx3YKc",
+      "title": "Amado Batista - Agora ou Nunca Mais - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:32",
+      "genre": "todas"
+    },
+    {
+      "id": "G91y55RMgiQ",
+      "title": "Sérgio Reis - Coração de Papel - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:14",
+      "genre": "todas"
+    },
+    {
+      "id": "K2rFDGq5xPQ",
+      "title": "Bruno & Marrone - Coração de Pedra - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:35",
+      "genre": "todas"
+    },
+    {
+      "id": "e7ii1St1BG4",
+      "title": "Forró do Muído - Medo de Amar - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:39",
+      "genre": "todas"
+    },
+    {
+      "id": "bwT-Zc6RyV8",
+      "title": "Adelino Nascimento - Garota proibida Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:13",
+      "genre": "todas"
+    },
+    {
+      "id": "7EJi179PQ6Q",
+      "title": "Bruno & Marrone - Agarrada Em Mim - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:31",
+      "genre": "todas"
+    },
+    {
+      "id": "5SOrEA1ZvtM",
+      "title": "Caetano Veloso - Sozinho - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:17",
+      "genre": "todas"
+    },
+    {
+      "id": "Av67jOXZ0dA",
+      "title": "Zezo & Pablo - Muda de vida - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:42",
+      "genre": "todas"
+    },
+    {
+      "id": "0kzYimgrlXM",
+      "title": "Chrystian & Ralf - Nova York - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:55",
+      "genre": "todas"
+    },
+    {
+      "id": "YQ3gynW2EIc",
+      "title": "Genival Santos - Sendo Assim - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:42",
+      "genre": "todas"
+    },
+    {
+      "id": "zsnnkpMWYOg",
+      "title": "Natanzinho Lima - Alô Fala Comigo - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:34",
+      "genre": "todas"
+    },
+    {
+      "id": "P_H7v2ACHro",
+      "title": "Jorge & Mateus - Louca de saudade - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:40",
+      "genre": "todas"
+    },
+    {
+      "id": "oCbXL14HVJU",
+      "title": "Nilton César - A Namorada Que Sonhei - Karaokê 2",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:39",
+      "genre": "todas"
+    },
+    {
+      "id": "n3TGK3ChBUo",
+      "title": "Karaokê - Se meu amor não chegar - Reginaldo Rossi",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:32",
+      "genre": "todas"
+    },
+    {
+      "id": "V1LYmJmBXgs",
+      "title": "Nilton César - A Namorada Que Sonhei - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:32",
+      "genre": "todas"
+    },
+    {
+      "id": "oboQcEQjzjo",
+      "title": "KLB - Por que tem que ser assim - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:31",
+      "genre": "todas"
+    },
+    {
+      "id": "Tky4q8kY92Q",
+      "title": "Amado Batista - Não quero falar com ela - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:47",
+      "genre": "todas"
+    },
+    {
+      "id": "2nmRsNatu2M",
+      "title": "Chrystian & Ralf - Cheiro de Shampoo - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:45",
+      "genre": "todas"
+    },
+    {
+      "id": "qra3Ck3zQQ0",
+      "title": "Jota Quest - Só hoje - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:50",
+      "genre": "todas"
+    },
+    {
+      "id": "QIcqdsVdMRw",
+      "title": "Althair e Alexandre - Laço Aberto - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:36",
+      "genre": "todas"
+    },
+    {
+      "id": "s4HHyRdhzRQ",
+      "title": "Leandro & Leonardo - Não durmo sem ela - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:32",
+      "genre": "todas"
+    },
+    {
+      "id": "s9Qw_5QwmZI",
+      "title": "Leandro & Leonardo - Temporal de Amor - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:38",
+      "genre": "todas"
+    },
+    {
+      "id": "CGsjz-k18P4",
+      "title": "Leandro & Leonardo - Não Olhe Assim - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:10",
+      "genre": "todas"
+    },
+    {
+      "id": "WtfskANlcEg",
+      "title": "Henrique & Juliano - Até Você Voltar - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:48",
+      "genre": "todas"
+    },
+    {
+      "id": "KohMIKJYbfA",
+      "title": "KLB - A dor desse amor - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:19",
+      "genre": "todas"
+    },
+    {
+      "id": "i0r4skKnDsA",
+      "title": "Reginaldo Rossi - Leviana - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:51",
+      "genre": "todas"
+    },
+    {
+      "id": "nLODDRuNgls",
+      "title": "João Paulo e Daniel - Estou Apaixonado - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:56",
+      "genre": "todas"
+    },
+    {
+      "id": "TfL2MDhzogc",
+      "title": "Amado Batista - Venha até aqui - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:02",
+      "genre": "todas"
+    },
+    {
+      "id": "CY6ikZjqshI",
+      "title": "Joanna - Tô Fazendo Falta - Karaokê (Tom Baixo)",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:37",
+      "genre": "todas"
+    },
+    {
+      "id": "CVJkSaCUK10",
+      "title": "Matogrosso & Mathias Tentei Te Esquecer Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:45",
+      "genre": "todas"
+    },
+    {
+      "id": "B2ND39Tu8n0",
+      "title": "Karaokê - L´amour (Agamenon) Pablo - feat ‪silfarley‬",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:11",
+      "genre": "todas"
+    },
+    {
+      "id": "enEzvF9KaM4",
+      "title": "Jorge & Mateus - Logo Eu - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:42",
+      "genre": "todas"
+    },
+    {
+      "id": "gYhtaJ16UQE",
+      "title": "Léo Magalhães - Dá um tempo - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:55",
+      "genre": "todas"
+    },
+    {
+      "id": "DINoVG6tThg",
+      "title": "Leonardo - Te Amo Demais - Karaokê Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:34",
+      "genre": "todas"
+    },
+    {
+      "id": "33KPekPINy8",
+      "title": "Simone Mendes - SAUDADE PROIBIDA - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:37",
+      "genre": "todas"
+    },
+    {
+      "id": "U1oDWgsvvQ4",
+      "title": "Léo Magalhães - Locutor - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:55",
+      "genre": "todas"
+    },
+    {
+      "id": "ziH6NonVdwg",
+      "title": "Karaokê - Sonho de amor - Patrícia Marx (Tom baixo) Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:17",
+      "genre": "todas"
+    },
+    {
+      "id": "3yeHiwCdcCo",
+      "title": "Karaokê Cara errado Léo Magalhães Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:08",
+      "genre": "todas"
+    },
+    {
+      "id": "3iitYq9erwE",
+      "title": "Karaokê - Casa ao lado - Pablo (Arrocha)",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "4:15",
+      "genre": "todas"
+    },
+    {
+      "id": "hgsRRgmRQLU",
+      "title": "Karaokê - Não tem jeito - Katia - Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:22",
+      "genre": "todas"
+    },
+    {
+      "id": "E5X63ZXTl4U",
+      "title": "Karaokê - Sintonia - Moraes Moreira Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:33",
+      "genre": "todas"
+    },
+    {
+      "id": "rBZjyf3OVLE",
+      "title": "Karaokê - Lembranças - Katia - Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "4:17",
+      "genre": "todas"
+    },
+    {
+      "id": "sbEMog7H_rk",
+      "title": "Karaokê - Toma conta de mim - Limão com Mel (Arrocha)",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:25",
+      "genre": "todas"
+    },
+    {
+      "id": "HgA7GEbOB8E",
+      "title": "Karaokê - Frio frio - Araketu - Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:42",
+      "genre": "todas"
+    },
+    {
+      "id": "OAewvj5AK3A",
+      "title": "Karaokê - Borboleta azul - Amado Batista - Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:03",
+      "genre": "todas"
+    },
+    {
+      "id": "7hnRJP9Oq_Y",
+      "title": "Karaokê - Volte amor - Tayrone - Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:45",
+      "genre": "todas"
+    },
+    {
+      "id": "rpIuFPEjp4c",
+      "title": "Karaokê Murilo Huff e Natanzinho Lima - Vida de Cão/Ponto Final - Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:51",
+      "genre": "todas"
+    },
+    {
+      "id": "4kdHU7kFwFc",
+      "title": "Karaokê - Zé da recaída - Gustavo Lima (Arrocha)",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:58",
+      "genre": "todas"
+    },
+    {
+      "id": "VeUsBKwC5D4",
+      "title": "Karaokê - Boate Azul - Bruno & Marrone - Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:50",
+      "genre": "todas"
+    },
+    {
+      "id": "Z20YHgI9p8w",
+      "title": "Karaokê - Como um anjo Cesar - Menotti e Fabiano (Arrocha)",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:24",
+      "genre": "todas"
+    },
+    {
+      "id": "yRaODAxedhk",
+      "title": "Karaokê - Uma e Quinze da Manhã - Natanzinho Lima (Arrocha)",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:52",
+      "genre": "todas"
+    },
+    {
+      "id": "BSd0WN1QUWk",
+      "title": "Karaokê - Menina Veneno (Ritchie) Arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "4:11",
+      "genre": "todas"
+    },
+    {
+      "id": "ASKyT9_oCZY",
+      "title": "Karaokê Bolero - Talvez, Talvez, Talvez (Trio Irakitan)",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:16",
+      "genre": "todas"
+    },
+    {
+      "id": "5B-otMNFWKI",
+      "title": "Seresteiro das noites - Amado Batista - Karaokê arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "4:06",
+      "genre": "todas"
+    },
+    {
+      "id": "gnGO4wyZd-Q",
+      "title": "Evidências - Chitãozinho & Xororó - Karaokê arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "4:20",
+      "genre": "todas"
+    },
+    {
+      "id": "THR-cp6JO5c",
+      "title": "Mar de Rosas - The Fevers - Karaokê arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:03",
+      "genre": "todas"
+    },
+    {
+      "id": "RkzOdDMlXtM",
+      "title": "Marilia Mendonça - Leão - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:47",
+      "genre": "todas"
+    },
+    {
+      "id": "wEaI26rGUP4",
+      "title": "Não aprendi dizer adeus - Leandro & Leonardo - Karaokê arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:13",
+      "genre": "todas"
+    },
+    {
+      "id": "YqlLSB1O8j0",
+      "title": "Adoro amar você - Daniel - Karaokê arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:46",
+      "genre": "todas"
+    },
+    {
+      "id": "w-bhDs_-QXk",
+      "title": "Sábado - José Augusto - Karaokê arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:58",
+      "genre": "todas"
+    },
+    {
+      "id": "HtXKhZi0xiE",
+      "title": "Eu vou tirar você desse lugar - Odair José - Karaokê arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:28",
+      "genre": "todas"
+    },
+    {
+      "id": "xWCx4wgTLuw",
+      "title": "Pablo - Bilu Bilu - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:30",
+      "genre": "todas"
+    },
+    {
+      "id": "5Eg0YEE1_RI",
+      "title": "Porque homem não chora - Pablo - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:55",
+      "genre": "todas"
+    },
+    {
+      "id": "5kM2hLjqSm8",
+      "title": "Morango do Nordeste - Lairton - Karaokê arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "4:07",
+      "genre": "todas"
+    },
+    {
+      "id": "B3UI64AvYa0",
+      "title": "Chance - Amado Batista - Karaokê arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:06",
+      "genre": "todas"
+    },
+    {
+      "id": "q5M8_6WGInE",
+      "title": "Tum Tum de Saudade - Amado Batista - Karaokê arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:39",
+      "genre": "todas"
+    },
+    {
+      "id": "-CbUdBUHklE",
+      "title": "Nosso Juramento - Gilliard - Karaokê arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "4:13",
+      "genre": "todas"
+    },
+    {
+      "id": "r3EUD40kyHk",
+      "title": "Cadeira de rodas - Fernando Mendes - Karaokê arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:15",
+      "genre": "todas"
+    },
+    {
+      "id": "Gt6Wo6zcCeI",
+      "title": "Sonhei com você - Milionário e José Rico - Karaokê arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "4:07",
+      "genre": "todas"
+    },
+    {
+      "id": "BzI_6paiX-E",
+      "title": "Onde anda meu amor - Léo Magalhães - Karaokê",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:50",
+      "genre": "todas"
+    },
+    {
+      "id": "9DufZdre6j0",
+      "title": "Malena - Bartô Galeno - Karaokê arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:11",
+      "genre": "todas"
+    },
+    {
+      "id": "y9KIJXe5dR4",
+      "title": "O Grande Amor da Minha Vida - Gian & Giovani - Karaokê arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:10",
+      "genre": "todas"
+    },
+    {
+      "id": "yJUoJOq0yjk",
+      "title": "Dama de Vermelho - Bruno e Marrone - Karaokê arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:58",
+      "genre": "todas"
+    },
+    {
+      "id": "HAQtJBihIok",
+      "title": "Princesa - Amado Batista - karaokê arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:34",
+      "genre": "todas"
+    },
+    {
+      "id": "m14Tzuowmlw",
+      "title": "Talismã - Leandro & Leonardo - Karaokê arrocha",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "3:29",
+      "genre": "todas"
+    },
+    {
+      "id": "taRCANKg35U",
+      "title": "Karaokê - Quem ama não machuca (Tom baixo) Pablo",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "2:39",
+      "genre": "todas"
+    },
+    {
+      "id": "G6iOxL3-0hI",
+      "title": "Karaokê Seresta - Decida - Seresta",
+      "channel": "Clubinho do Karaokê 2",
+      "duration": "4:10",
+      "genre": "todas"
     }
   ]
 }
