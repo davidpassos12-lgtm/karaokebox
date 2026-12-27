@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T21:22:00.525458+00:00",
-  "totalSongs": 3714,
+  "updatedAt": "2026-12-27T06:33:32.615828+00:00",
+  "totalSongs": 3711,
   "genres": [
     {
       "id": "todas",
@@ -6692,27 +6692,6 @@
       "title": "SANDY E JR - DESPERDIÇOU ( KARAOKE )",
       "channel": "Karaokê Club",
       "duration": "3:21",
-      "genre": "todas"
-    },
-    {
-      "id": "bTQra9RZez8",
-      "title": "🔥 Ai Se Eu Te Pego - Michel Teló (Karaokê Version) (Cover)",
-      "channel": "Chanson Karaoke - Solte sua voz!",
-      "duration": "3:00",
-      "genre": "todas"
-    },
-    {
-      "id": "n4GrHd6Y1sU",
-      "title": "🔥 Dona Maria - Thiago Brava & Jorge (Karaokê Version) (Cover)",
-      "channel": "Chanson Karaoke - Solte sua voz!",
-      "duration": "3:07",
-      "genre": "todas"
-    },
-    {
-      "id": "MIYvDaqrzeI",
-      "title": "🔥 Anna Júlia - Los Hermanos (Karaokê Version) (Cover)",
-      "channel": "Chanson Karaoke - Solte sua voz!",
-      "duration": "3:29",
       "genre": "todas"
     },
     {
@@ -14878,17 +14857,17 @@
       "genre": "todas"
     },
     {
-      "id": "arTZcaTgLXw",
-      "title": "Karaokê - Os Travessos - Quando a Gente Ama [Backing Vocal Chorão]",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "4:28",
-      "genre": "todas"
-    },
-    {
       "id": "haWoe9rBidI",
       "title": "Karaokê - Exaltasamba - Gamei #PagodeAnos90",
       "channel": "Alysson Peña Karaokê",
       "duration": "4:14",
+      "genre": "todas"
+    },
+    {
+      "id": "arTZcaTgLXw",
+      "title": "Karaokê - Os Travessos - Quando a Gente Ama [Backing Vocal Chorão]",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "4:28",
       "genre": "todas"
     },
     {
@@ -14899,17 +14878,17 @@
       "genre": "todas"
     },
     {
-      "id": "ZBiUzoVJR6g",
-      "title": "Karaokê - Só Pra Contrariar - É Bom Demais / Out Door #PagodeAnos90",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "4:26",
-      "genre": "todas"
-    },
-    {
       "id": "HbOmcAwy2BE",
       "title": "Karaokê - Art Popular - Ôa, Ôa (Canção de Amor) #PagodeAnos90",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:38",
+      "genre": "todas"
+    },
+    {
+      "id": "ZBiUzoVJR6g",
+      "title": "Karaokê - Só Pra Contrariar - É Bom Demais / Out Door #PagodeAnos90",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "4:26",
       "genre": "todas"
     },
     {
@@ -15200,10 +15179,10 @@
       "genre": "todas"
     },
     {
-      "id": "8n4GCjlYg28",
-      "title": "Karaokê - Thiaguinho - Desafio / Gamei / Carona do Amor",
+      "id": "4qb3l04sqH8",
+      "title": "Karaokê - Grupo Malícia - Sentinela #PagodeAnos90",
       "channel": "Alysson Peña Karaokê",
-      "duration": "5:36",
+      "duration": "3:45",
       "genre": "todas"
     },
     {
@@ -15214,10 +15193,10 @@
       "genre": "todas"
     },
     {
-      "id": "4qb3l04sqH8",
-      "title": "Karaokê - Grupo Malícia - Sentinela #PagodeAnos90",
+      "id": "8n4GCjlYg28",
+      "title": "Karaokê - Thiaguinho - Desafio / Gamei / Carona do Amor",
       "channel": "Alysson Peña Karaokê",
-      "duration": "3:45",
+      "duration": "5:36",
       "genre": "todas"
     },
     {
@@ -15291,6 +15270,13 @@
       "genre": "todas"
     },
     {
+      "id": "61LjDu1hszA",
+      "title": "Karaokê - Grupo ÉD+ - Não Tem Porque #PagodeAnos90",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "4:41",
+      "genre": "todas"
+    },
+    {
       "id": "D-_39iLWYnc",
       "title": "Karaokê - Só Pra Contrariar - Quem Dera #PagodeAnos90",
       "channel": "Alysson Peña Karaokê",
@@ -15298,10 +15284,10 @@
       "genre": "todas"
     },
     {
-      "id": "61LjDu1hszA",
-      "title": "Karaokê - Grupo ÉD+ - Não Tem Porque #PagodeAnos90",
+      "id": "M6DXZhgUPiQ",
+      "title": "Karaokê - Art Popular - Temporal #PagodeAnos90",
       "channel": "Alysson Peña Karaokê",
-      "duration": "4:41",
+      "duration": "4:46",
       "genre": "todas"
     },
     {
@@ -15319,10 +15305,10 @@
       "genre": "todas"
     },
     {
-      "id": "M6DXZhgUPiQ",
-      "title": "Karaokê - Art Popular - Temporal #PagodeAnos90",
+      "id": "-VKuUc58cZc",
+      "title": "Karaokê - Katinguelê - Remanso #PagodeAnos90",
       "channel": "Alysson Peña Karaokê",
-      "duration": "4:46",
+      "duration": "4:12",
       "genre": "todas"
     },
     {
@@ -15330,13 +15316,6 @@
       "title": "Karaokê - Soweto - Restou Saudade #PagodeAnos90",
       "channel": "Alysson Peña Karaokê",
       "duration": "4:02",
-      "genre": "todas"
-    },
-    {
-      "id": "-VKuUc58cZc",
-      "title": "Karaokê - Katinguelê - Remanso #PagodeAnos90",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "4:12",
       "genre": "todas"
     },
     {
@@ -15382,13 +15361,6 @@
       "genre": "todas"
     },
     {
-      "id": "HV9d_-kSiIs",
-      "title": "Karaokê - Soweto - Te Quero #PagodeAnos90",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:59",
-      "genre": "todas"
-    },
-    {
       "id": "LO0KpLEmEhU",
       "title": "Karaokê - Só Pra Contrariar - Nosso Sonho Não é Ilusão / Tão Só #PagodeAnos90",
       "channel": "Alysson Peña Karaokê",
@@ -15403,10 +15375,10 @@
       "genre": "todas"
     },
     {
-      "id": "R0L2dwkSayU",
-      "title": "Karaokê - Exaltasamba - Dez A Um (10 X 1) #PagodeAnos90",
+      "id": "HV9d_-kSiIs",
+      "title": "Karaokê - Soweto - Te Quero #PagodeAnos90",
       "channel": "Alysson Peña Karaokê",
-      "duration": "3:36",
+      "duration": "3:59",
       "genre": "todas"
     },
     {
@@ -15417,10 +15389,10 @@
       "genre": "todas"
     },
     {
-      "id": "yNnpCQoJ9C4",
-      "title": "Karaokê - Raça Negra - Me Leva Junto Com Você #PagodeAnos90",
+      "id": "R0L2dwkSayU",
+      "title": "Karaokê - Exaltasamba - Dez A Um (10 X 1) #PagodeAnos90",
       "channel": "Alysson Peña Karaokê",
-      "duration": "2:53",
+      "duration": "3:36",
       "genre": "todas"
     },
     {
@@ -15428,6 +15400,13 @@
       "title": "Karaokê - Sem Compromisso - Porque te amo #PagodeAnos90",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:19",
+      "genre": "todas"
+    },
+    {
+      "id": "yNnpCQoJ9C4",
+      "title": "Karaokê - Raça Negra - Me Leva Junto Com Você #PagodeAnos90",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "2:53",
       "genre": "todas"
     },
     {
@@ -15466,17 +15445,17 @@
       "genre": "todas"
     },
     {
-      "id": "q-dRrS0LMQw",
-      "title": "Karaokê - Só Pra Contrariar - Tem Tudo A Ver #PagodeAnos90",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "4:09",
-      "genre": "todas"
-    },
-    {
       "id": "Qu08-KSIhOM",
       "title": "Karaokê - Soweto - Ventos dos Areais #Soweto30Anos",
       "channel": "Alysson Peña Karaokê",
       "duration": "4:18",
+      "genre": "todas"
+    },
+    {
+      "id": "q-dRrS0LMQw",
+      "title": "Karaokê - Só Pra Contrariar - Tem Tudo A Ver #PagodeAnos90",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "4:09",
       "genre": "todas"
     },
     {
@@ -15662,6 +15641,13 @@
       "genre": "todas"
     },
     {
+      "id": "C1s7SLVRjlE",
+      "title": "Karaokê - Grupo Katinguelê - Corpo lúcido",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "4:19",
+      "genre": "todas"
+    },
+    {
       "id": "uZJU7_FLidA",
       "title": "Karaokê - Só Pra Contrariar - Te Amar Sem Medo #PagodeAnos90",
       "channel": "Alysson Peña Karaokê",
@@ -15676,10 +15662,10 @@
       "genre": "todas"
     },
     {
-      "id": "C1s7SLVRjlE",
-      "title": "Karaokê - Grupo Katinguelê - Corpo lúcido",
+      "id": "j2sVUaVVAsQ",
+      "title": "Karaokê - Grupo Katinguelê - Bem no íntimo",
       "channel": "Alysson Peña Karaokê",
-      "duration": "4:19",
+      "duration": "3:54",
       "genre": "todas"
     },
     {
@@ -15701,13 +15687,6 @@
       "title": "Karaokê - Raça Negra - Desculpe, Mas Eu Vou Chorar #PagodeAnos90",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:16",
-      "genre": "todas"
-    },
-    {
-      "id": "j2sVUaVVAsQ",
-      "title": "Karaokê - Grupo Katinguelê - Bem no íntimo",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:54",
       "genre": "todas"
     },
     {
@@ -15802,17 +15781,17 @@
       "genre": "todas"
     },
     {
-      "id": "BAi1jISkSvE",
-      "title": "Karaokê - Grupo Kiloucura - Conversa Fiada #PagodeAnos90",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:43",
-      "genre": "todas"
-    },
-    {
       "id": "OATRsSbAm0Q",
       "title": "Karaokê - Soweto - Santa Luzia #Soweto30Anos",
       "channel": "Alysson Peña Karaokê",
       "duration": "4:06",
+      "genre": "todas"
+    },
+    {
+      "id": "BAi1jISkSvE",
+      "title": "Karaokê - Grupo Kiloucura - Conversa Fiada #PagodeAnos90",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:43",
       "genre": "todas"
     },
     {
@@ -15998,6 +15977,13 @@
       "genre": "todas"
     },
     {
+      "id": "T-0uHXQGXkI",
+      "title": "Karaokê - Grupo Sensação - Resto de uma Saudade",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:30",
+      "genre": "todas"
+    },
+    {
       "id": "1_0cVxmFJFI",
       "title": "Karaokê - Rodriguinho - Você Em Mim #PagodeAnos90",
       "channel": "Alysson Peña Karaokê",
@@ -16009,13 +15995,6 @@
       "title": "Karaokê - Só Pra Contrariar - Artilheiro Do Amor #PagodeAnos90",
       "channel": "Alysson Peña Karaokê",
       "duration": "4:42",
-      "genre": "todas"
-    },
-    {
-      "id": "T-0uHXQGXkI",
-      "title": "Karaokê - Grupo Sensação - Resto de uma Saudade",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:30",
       "genre": "todas"
     },
     {
@@ -16040,17 +16019,17 @@
       "genre": "todas"
     },
     {
-      "id": "a8WIWa5DfqA",
-      "title": "Karaokê - Katinguelê - Pertinho #PagodeAnos90",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "4:02",
-      "genre": "todas"
-    },
-    {
       "id": "-XWCmz2E7cA",
       "title": "Karaokê - Negritude Junior - Sabor Morango",
       "channel": "Alysson Peña Karaokê",
       "duration": "4:28",
+      "genre": "todas"
+    },
+    {
+      "id": "a8WIWa5DfqA",
+      "title": "Karaokê - Katinguelê - Pertinho #PagodeAnos90",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "4:02",
       "genre": "todas"
     },
     {
@@ -16068,15 +16047,15 @@
       "genre": "todas"
     },
     {
-      "id": "l4Sq4didkfw",
-      "title": "Karaokê - Kiloucura - Ontem Hoje E Amanha",
+      "id": "xAtEywhrYHw",
+      "title": "Karaokê - Eliana de Lima, Luis Carlos (Raça Negra) - Volta Pra Ela #PagodeAnos90",
       "channel": "Alysson Peña Karaokê",
       "duration": "4:05",
       "genre": "todas"
     },
     {
-      "id": "xAtEywhrYHw",
-      "title": "Karaokê - Eliana de Lima, Luis Carlos (Raça Negra) - Volta Pra Ela #PagodeAnos90",
+      "id": "l4Sq4didkfw",
+      "title": "Karaokê - Kiloucura - Ontem Hoje E Amanha",
       "channel": "Alysson Peña Karaokê",
       "duration": "4:05",
       "genre": "todas"
@@ -16180,17 +16159,17 @@
       "genre": "todas"
     },
     {
-      "id": "AFqgN2y-nno",
-      "title": "Karaokê - Exalta - Quando a Chuva Passar",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:42",
-      "genre": "todas"
-    },
-    {
       "id": "hHu3iW8fQKo",
       "title": "Karaokê - Exaltasamba - Bem Que Se Quis",
       "channel": "Alysson Peña Karaokê",
       "duration": "4:03",
+      "genre": "todas"
+    },
+    {
+      "id": "AFqgN2y-nno",
+      "title": "Karaokê - Exalta - Quando a Chuva Passar",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:42",
       "genre": "todas"
     },
     {
@@ -16299,17 +16278,17 @@
       "genre": "todas"
     },
     {
-      "id": "B_C28qbKE6A",
-      "title": "Karaokê - Exaltasamba - É No Pagode",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:06",
-      "genre": "todas"
-    },
-    {
       "id": "gOLv4ovfJ1Q",
       "title": "Karaokê - Exaltasamba - 24 Horas de Amor (Amor Amigo)",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:43",
+      "genre": "todas"
+    },
+    {
+      "id": "B_C28qbKE6A",
+      "title": "Karaokê - Exaltasamba - É No Pagode",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:06",
       "genre": "todas"
     },
     {
@@ -16383,17 +16362,17 @@
       "genre": "todas"
     },
     {
-      "id": "ogRavZn8ByU",
-      "title": "Karaokê - Exaltasamba - Eu Não Consigo Sem Você",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:51",
-      "genre": "todas"
-    },
-    {
       "id": "zPTvyuaJwqc",
       "title": "Karaokê - Exaltasamba - Para de Falar Tanta Besteira",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:17",
+      "genre": "todas"
+    },
+    {
+      "id": "ogRavZn8ByU",
+      "title": "Karaokê - Exaltasamba - Eu Não Consigo Sem Você",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:51",
       "genre": "todas"
     },
     {
@@ -16523,17 +16502,17 @@
       "genre": "todas"
     },
     {
-      "id": "ogtYG2jWvRY",
-      "title": "Karaokê - Exaltasamba - Pra Que Chorar",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:30",
-      "genre": "todas"
-    },
-    {
       "id": "jvDh-vG8O94",
       "title": "Karaokê - Exaltasamba - Me Apaixonei Pela Pessoa Errada",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:49",
+      "genre": "todas"
+    },
+    {
+      "id": "ogtYG2jWvRY",
+      "title": "Karaokê - Exaltasamba - Pra Que Chorar",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:30",
       "genre": "todas"
     },
     {
@@ -16551,17 +16530,17 @@
       "genre": "todas"
     },
     {
-      "id": "VvOp0rGP7A4",
-      "title": "Karaokê - Exaltasamba - Se Liga",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "2:52",
-      "genre": "todas"
-    },
-    {
       "id": "pEZafmXuiyc",
       "title": "Karaokê - Exaltasamba - Virei a Mesa",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:38",
+      "genre": "todas"
+    },
+    {
+      "id": "VvOp0rGP7A4",
+      "title": "Karaokê - Exaltasamba - Se Liga",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "2:52",
       "genre": "todas"
     },
     {
@@ -16663,17 +16642,17 @@
       "genre": "todas"
     },
     {
-      "id": "9sOzQtjcujk",
-      "title": "Karaokê - Exaltasamba - Samba Que Agente Exalta",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "4:43",
-      "genre": "todas"
-    },
-    {
       "id": "3j7biOtSqR8",
       "title": "Karaokê - Exaltasamba - Moleque Atrevido / Onde Mora o Pagode / Essa É a Hora",
       "channel": "Alysson Peña Karaokê",
       "duration": "5:02",
+      "genre": "todas"
+    },
+    {
+      "id": "9sOzQtjcujk",
+      "title": "Karaokê - Exaltasamba - Samba Que Agente Exalta",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "4:43",
       "genre": "todas"
     },
     {
@@ -16726,17 +16705,17 @@
       "genre": "todas"
     },
     {
-      "id": "jCy2oCYE9GE",
-      "title": "Karaokê - Exaltasamba - Terminais Da Vida",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "4:37",
-      "genre": "todas"
-    },
-    {
       "id": "AG1phghVcdI",
       "title": "Karaokê - Exaltasamba - Tá Na Hora De Ir",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:25",
+      "genre": "todas"
+    },
+    {
+      "id": "jCy2oCYE9GE",
+      "title": "Karaokê - Exaltasamba - Terminais Da Vida",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "4:37",
       "genre": "todas"
     },
     {
@@ -16824,15 +16803,15 @@
       "genre": "todas"
     },
     {
-      "id": "kVgdJlBdqT8",
-      "title": "Karaokê - Ferrugem, Sorriso Maroro - Apaguei Pra Todos",
+      "id": "-sOlXrFJ1I8",
+      "title": "Karaokê - Yan, Sorriso Maroto - Fica com Deus",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:30",
       "genre": "todas"
     },
     {
-      "id": "-sOlXrFJ1I8",
-      "title": "Karaokê - Yan, Sorriso Maroto - Fica com Deus",
+      "id": "kVgdJlBdqT8",
+      "title": "Karaokê - Ferrugem, Sorriso Maroro - Apaguei Pra Todos",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:30",
       "genre": "todas"
@@ -16894,17 +16873,17 @@
       "genre": "todas"
     },
     {
-      "id": "2IIkdSIfvf8",
-      "title": "Karaokê - Sorriso Maroto - Lua de Mel/Brigas por Nada/1 metro e 65",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "8:42",
-      "genre": "todas"
-    },
-    {
       "id": "nIj18t0daUw",
       "title": "Karaokê - Sorriso, Ludmilla - Coração Deserto / Ninguém Merece Amar Sozinho / A Primeira Namorada",
       "channel": "Alysson Peña Karaokê",
       "duration": "7:45",
+      "genre": "todas"
+    },
+    {
+      "id": "2IIkdSIfvf8",
+      "title": "Karaokê - Sorriso Maroto - Lua de Mel/Brigas por Nada/1 metro e 65",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "8:42",
       "genre": "todas"
     },
     {
@@ -16922,17 +16901,17 @@
       "genre": "todas"
     },
     {
-      "id": "iEoLNoCXj6c",
-      "title": "Karaokê - Sorriso Maroto - Disfarça / Engano / Tenho Medo",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "4:54",
-      "genre": "todas"
-    },
-    {
       "id": "wQxAgpvpAsw",
       "title": "Karaokê - Sorriso Maroto, Ferrugem, Péricles - Sinais",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:53",
+      "genre": "todas"
+    },
+    {
+      "id": "iEoLNoCXj6c",
+      "title": "Karaokê - Sorriso Maroto - Disfarça / Engano / Tenho Medo",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "4:54",
       "genre": "todas"
     },
     {
@@ -17328,6 +17307,13 @@
       "genre": "todas"
     },
     {
+      "id": "4eNPo6UC3SQ",
+      "title": "Karaokê - Sorriso Maroto - Ferrugem - Grupo Benzadeus - Perdas e Danos",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:16",
+      "genre": "todas"
+    },
+    {
       "id": "Mv_eV9lpJYA",
       "title": "Karaokê - Sorriso, Dilsinho - Brigas por Nada / Trovão",
       "channel": "Alysson Peña Karaokê",
@@ -17339,13 +17325,6 @@
       "title": "Karaokê - Sorriso Maroto - Ainda gosto de você / Coração deserto / Me espera",
       "channel": "Alysson Peña Karaokê",
       "duration": "5:18",
-      "genre": "todas"
-    },
-    {
-      "id": "4eNPo6UC3SQ",
-      "title": "Karaokê - Sorriso Maroto - Ferrugem - Grupo Benzadeus - Perdas e Danos",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:16",
       "genre": "todas"
     },
     {
@@ -17377,17 +17356,17 @@
       "genre": "todas"
     },
     {
-      "id": "yM6Xbv5x-Ug",
-      "title": "Karaokê - Sorriso Maroto, Belo - Não Foi a Toa / Farol das Estrelas",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:34",
-      "genre": "todas"
-    },
-    {
       "id": "kJLtFUPgf8s",
       "title": "Karaokê - Sorriso Maroto - Pôr do Sol #SorrisoMarotoAsAntigas",
       "channel": "Alysson Peña Karaokê",
       "duration": "4:28",
+      "genre": "todas"
+    },
+    {
+      "id": "yM6Xbv5x-Ug",
+      "title": "Karaokê - Sorriso Maroto, Belo - Não Foi a Toa / Farol das Estrelas",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:34",
       "genre": "todas"
     },
     {
@@ -17433,17 +17412,17 @@
       "genre": "todas"
     },
     {
-      "id": "gmDmUzzJY0A",
-      "title": "Karaokê Sorriso Maroto - Teoria e Prática",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:28",
-      "genre": "todas"
-    },
-    {
       "id": "U8vNJk_M6NQ",
       "title": "Karaokê - Sorriso Maroto - Por Você",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:32",
+      "genre": "todas"
+    },
+    {
+      "id": "gmDmUzzJY0A",
+      "title": "Karaokê Sorriso Maroto - Teoria e Prática",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:28",
       "genre": "todas"
     },
     {
@@ -17454,17 +17433,17 @@
       "genre": "todas"
     },
     {
-      "id": "W7qw3b4APoQ",
-      "title": "Karaokê - Sorriso Maroto - Estrela Maior",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:35",
-      "genre": "todas"
-    },
-    {
       "id": "gh1mU4BSU9M",
       "title": "Karaokê - Sorriso Maroto - Diz Que Quer Ficar",
       "channel": "Alysson Peña Karaokê",
       "duration": "4:05",
+      "genre": "todas"
+    },
+    {
+      "id": "W7qw3b4APoQ",
+      "title": "Karaokê - Sorriso Maroto - Estrela Maior",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:35",
       "genre": "todas"
     },
     {
@@ -17475,17 +17454,17 @@
       "genre": "todas"
     },
     {
-      "id": "gW4LjrPDtbs",
-      "title": "Karaokê - Sorriso Maroto - Ruínas",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "2:49",
-      "genre": "todas"
-    },
-    {
       "id": "SAoOqHENWeA",
       "title": "Karaokê - Sorriso Maroto - É Diferente",
       "channel": "Alysson Peña Karaokê",
       "duration": "2:57",
+      "genre": "todas"
+    },
+    {
+      "id": "gW4LjrPDtbs",
+      "title": "Karaokê - Sorriso Maroto - Ruínas",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "2:49",
       "genre": "todas"
     },
     {
@@ -17510,6 +17489,13 @@
       "genre": "todas"
     },
     {
+      "id": "jekEU3P7iJU",
+      "title": "Karaokê - Sorriso Maroto, Belo, Renan Oliveira - Amar Você",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:38",
+      "genre": "todas"
+    },
+    {
       "id": "EFVI9VK2KJ8",
       "title": "Karaokê - Sorriso Maroto - Preciso Viver",
       "channel": "Alysson Peña Karaokê",
@@ -17517,17 +17503,17 @@
       "genre": "todas"
     },
     {
-      "id": "HYhlOhcZN-4",
-      "title": "Karaokê - Sorriso Maroto - Sinal Vital",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "2:30",
-      "genre": "todas"
-    },
-    {
       "id": "HFhUX-hx7_A",
       "title": "Karaokê - Sorriso Maroto part. Roupa Nova - Adeus",
       "channel": "Alysson Peña Karaokê",
       "duration": "4:04",
+      "genre": "todas"
+    },
+    {
+      "id": "HYhlOhcZN-4",
+      "title": "Karaokê - Sorriso Maroto - Sinal Vital",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "2:30",
       "genre": "todas"
     },
     {
@@ -17552,31 +17538,10 @@
       "genre": "todas"
     },
     {
-      "id": "jekEU3P7iJU",
-      "title": "Karaokê - Sorriso Maroto, Belo, Renan Oliveira - Amar Você",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:38",
-      "genre": "todas"
-    },
-    {
       "id": "D_nfnV4CGzY",
       "title": "Karaokê - Sorriso Maroto, Ferrugem, Grupo Benzadeus - Limite",
       "channel": "Alysson Peña Karaokê",
       "duration": "1:59",
-      "genre": "todas"
-    },
-    {
-      "id": "HF_mEXDpa90",
-      "title": "Karaokê - Sorriso Maroto - Antes que o Mundo Acabe",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "4:44",
-      "genre": "todas"
-    },
-    {
-      "id": "f1SWFadu18E",
-      "title": "Karaokê - Sorriso Maroto - Tempo de Aprender / Tudo Fica Blue",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:41",
       "genre": "todas"
     },
     {
@@ -17587,10 +17552,24 @@
       "genre": "todas"
     },
     {
+      "id": "HF_mEXDpa90",
+      "title": "Karaokê - Sorriso Maroto - Antes que o Mundo Acabe",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "4:44",
+      "genre": "todas"
+    },
+    {
       "id": "F_hFgsoeOK4",
       "title": "Karaokê - Sorriso Maroto - Meu Adeus",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:02",
+      "genre": "todas"
+    },
+    {
+      "id": "f1SWFadu18E",
+      "title": "Karaokê - Sorriso Maroto - Tempo de Aprender / Tudo Fica Blue",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:41",
       "genre": "todas"
     },
     {
@@ -17615,17 +17594,17 @@
       "genre": "todas"
     },
     {
-      "id": "aBqiURXHwZQ",
-      "title": "Karaokê - Sorriso Maroto - A Batucada dos Nossos Tantãs",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:15",
-      "genre": "todas"
-    },
-    {
       "id": "JZ4D3jtgOjQ",
       "title": "Karaokê - Sorriso Maroto - Beijo Doce / Maçã do Amor / Sabor Morango",
       "channel": "Alysson Peña Karaokê",
       "duration": "5:24",
+      "genre": "todas"
+    },
+    {
+      "id": "aBqiURXHwZQ",
+      "title": "Karaokê - Sorriso Maroto - A Batucada dos Nossos Tantãs",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:15",
       "genre": "todas"
     },
     {
@@ -17636,17 +17615,17 @@
       "genre": "todas"
     },
     {
-      "id": "KHBIZ_IBSxc",
-      "title": "Karaokê - Dilsinho, Sorriso Maroto - Se Não For",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:46",
-      "genre": "todas"
-    },
-    {
       "id": "3fC0jpdjXb0",
       "title": "Karaokê - Sorriso Maroto - O Show Tem Que Continuar",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:47",
+      "genre": "todas"
+    },
+    {
+      "id": "KHBIZ_IBSxc",
+      "title": "Karaokê - Dilsinho, Sorriso Maroto - Se Não For",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:46",
       "genre": "todas"
     },
     {
@@ -17713,17 +17692,17 @@
       "genre": "todas"
     },
     {
+      "id": "qig56VsuEUc",
+      "title": "Karaokê - Sorriso Maroto - Natal Todo Dia",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "4:47",
+      "genre": "todas"
+    },
+    {
       "id": "-tTEjwdCwx8",
       "title": "Karaokê - Dilsinho, Sorriso Maroto - Doador",
       "channel": "Alysson Peña Karaokê",
       "duration": "5:04",
-      "genre": "todas"
-    },
-    {
-      "id": "4l6BL9LBAg4",
-      "title": "Karaokê - Respeita Minha História 2 - Sorriso Maroto, Ferrugem & Belo",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "5:14",
       "genre": "todas"
     },
     {
@@ -17734,10 +17713,24 @@
       "genre": "todas"
     },
     {
-      "id": "qig56VsuEUc",
-      "title": "Karaokê - Sorriso Maroto - Natal Todo Dia",
+      "id": "4l6BL9LBAg4",
+      "title": "Karaokê - Respeita Minha História 2 - Sorriso Maroto, Ferrugem & Belo",
       "channel": "Alysson Peña Karaokê",
-      "duration": "4:47",
+      "duration": "5:14",
+      "genre": "todas"
+    },
+    {
+      "id": "OX-nh78VBSI",
+      "title": "Karaokê - Sorriso Maroto - Ratatá",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:43",
+      "genre": "todas"
+    },
+    {
+      "id": "WjFP8EaKpPk",
+      "title": "Karaokê - Sorriso Maroto, Raça Negra - Cheia de Manias",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "4:17",
       "genre": "todas"
     },
     {
@@ -17752,20 +17745,6 @@
       "title": "Karaokê - Sorriso Maroto - Você Me Maltrata",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:25",
-      "genre": "todas"
-    },
-    {
-      "id": "WjFP8EaKpPk",
-      "title": "Karaokê - Sorriso Maroto, Raça Negra - Cheia de Manias",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "4:17",
-      "genre": "todas"
-    },
-    {
-      "id": "OX-nh78VBSI",
-      "title": "Karaokê - Sorriso Maroto - Ratatá",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:43",
       "genre": "todas"
     },
     {
@@ -17825,6 +17804,13 @@
       "genre": "todas"
     },
     {
+      "id": "Lnb08Xm3zDc",
+      "title": "Karaokê - Sorriso Maroto - Chuá, Chuá / Fui Passear no Norte / Moema Morenou",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "2:26",
+      "genre": "todas"
+    },
+    {
       "id": "DvbGbcHHVI8",
       "title": "Karaokê - Sorriso, Dilsinho - Péssimo Negócio / 1 Metro e 65",
       "channel": "Alysson Peña Karaokê",
@@ -17839,10 +17825,10 @@
       "genre": "todas"
     },
     {
-      "id": "Lnb08Xm3zDc",
-      "title": "Karaokê - Sorriso Maroto - Chuá, Chuá / Fui Passear no Norte / Moema Morenou",
+      "id": "RMIUshXmlW8",
+      "title": "Karaokê - Sorriso Maroto, Ferrugem, Darlan - Vai Me Esquecer Também",
       "channel": "Alysson Peña Karaokê",
-      "duration": "2:26",
+      "duration": "3:22",
       "genre": "todas"
     },
     {
@@ -17860,10 +17846,10 @@
       "genre": "todas"
     },
     {
-      "id": "RMIUshXmlW8",
-      "title": "Karaokê - Sorriso Maroto, Ferrugem, Darlan - Vai Me Esquecer Também",
+      "id": "F79kb3PS3y8",
+      "title": "Karaokê - Sorriso Maroto - Suas Mentiras",
       "channel": "Alysson Peña Karaokê",
-      "duration": "3:22",
+      "duration": "3:05",
       "genre": "todas"
     },
     {
@@ -17871,13 +17857,6 @@
       "title": "Karaokê - Sorriso Maroto - Ainda Gosto De Você / Já Era #SorrisoMarotoAsAntigas",
       "channel": "Alysson Peña Karaokê",
       "duration": "5:58",
-      "genre": "todas"
-    },
-    {
-      "id": "F79kb3PS3y8",
-      "title": "Karaokê - Sorriso Maroto - Suas Mentiras",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:05",
       "genre": "todas"
     },
     {
@@ -17895,6 +17874,13 @@
       "genre": "todas"
     },
     {
+      "id": "OzaXbP2rmjo",
+      "title": "Karaokê - Sorriso Maroto, Belo, Samba de Dom - Diz Que Quer Ficar / Pra Sempre",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "4:01",
+      "genre": "todas"
+    },
+    {
       "id": "gq6KkGXkdCk",
       "title": "Karaokê - Sorriso, Dilsinho - Mensagem Apagada",
       "channel": "Alysson Peña Karaokê",
@@ -17902,10 +17888,10 @@
       "genre": "todas"
     },
     {
-      "id": "OzaXbP2rmjo",
-      "title": "Karaokê - Sorriso Maroto, Belo, Samba de Dom - Diz Que Quer Ficar / Pra Sempre",
+      "id": "LYTa5U7Y8g8",
+      "title": "Karaokê - Sorriso Maroto, Péricles, Marvvila - Águas Passadas / Por Que",
       "channel": "Alysson Peña Karaokê",
-      "duration": "4:01",
+      "duration": "4:11",
       "genre": "todas"
     },
     {
@@ -17923,24 +17909,17 @@
       "genre": "todas"
     },
     {
-      "id": "vTfXogZtc2M",
-      "title": "Karaokê - Sorriso Maroto - Nada De Pensar Em Despedida / Marque Um Lugar / Preciso Viver",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "5:18",
-      "genre": "todas"
-    },
-    {
-      "id": "LYTa5U7Y8g8",
-      "title": "Karaokê - Sorriso Maroto, Péricles, Marvvila - Águas Passadas / Por Que",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "4:11",
-      "genre": "todas"
-    },
-    {
       "id": "IOwZBySY5-0",
       "title": "Karaokê - Sorriso Maroto - Amor dos Deuses",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:49",
+      "genre": "todas"
+    },
+    {
+      "id": "vTfXogZtc2M",
+      "title": "Karaokê - Sorriso Maroto - Nada De Pensar Em Despedida / Marque Um Lugar / Preciso Viver",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "5:18",
       "genre": "todas"
     },
     {
@@ -17972,17 +17951,17 @@
       "genre": "todas"
     },
     {
-      "id": "6KmsHyDP8zw",
-      "title": "Karaokê - Sorriso Maroto - Não Foi Em Vão",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:49",
-      "genre": "todas"
-    },
-    {
       "id": "s7i37-FoiZk",
       "title": "Karaokê - Bruno Diegues, Sorriso Maroto - Click",
       "channel": "Alysson Peña Karaokê",
       "duration": "2:53",
+      "genre": "todas"
+    },
+    {
+      "id": "6KmsHyDP8zw",
+      "title": "Karaokê - Sorriso Maroto - Não Foi Em Vão",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:49",
       "genre": "todas"
     },
     {
@@ -18028,17 +18007,17 @@
       "genre": "todas"
     },
     {
-      "id": "KCegc7IgsmQ",
-      "title": "Karaokê - Os Travessos - Jogou Pesado part. Sorriso Maroto",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:40",
-      "genre": "todas"
-    },
-    {
       "id": "gvptc8UIzqo",
       "title": "Karaokê - Sorriso Maroto - Ruínas / Teoria e Prática",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:46",
+      "genre": "todas"
+    },
+    {
+      "id": "KCegc7IgsmQ",
+      "title": "Karaokê - Os Travessos - Jogou Pesado part. Sorriso Maroto",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:40",
       "genre": "todas"
     },
     {
@@ -18119,17 +18098,17 @@
       "genre": "todas"
     },
     {
-      "id": "sc8d-px0yN0",
-      "title": "Karaokê - Sorriso Maroto, Suel, Doce Encontro - Volta Pra Casa / Em Suas Mãos / Disfarça",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "7:40",
-      "genre": "todas"
-    },
-    {
       "id": "nu1i7hRA7hY",
       "title": "Karaokê - Dilsinho, Sorriso Maroto - Pequenos Detalhes",
       "channel": "Alysson Peña Karaokê",
       "duration": "2:37",
+      "genre": "todas"
+    },
+    {
+      "id": "0ryKv3yb24k",
+      "title": "Karaokê - Sorriso Maroto, Ludmilla, Kamisa 10 - Não Mereço Ser Amante",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:32",
       "genre": "todas"
     },
     {
@@ -18238,17 +18217,17 @@
       "genre": "todas"
     },
     {
-      "id": "MCcCy_mf_Uo",
-      "title": "Karaokê - Ferrugem - Casa do amor",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:39",
-      "genre": "todas"
-    },
-    {
       "id": "C2SrzDB2Mys",
       "title": "Karaokê - Ferrugem - Minha namorada",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:03",
+      "genre": "todas"
+    },
+    {
+      "id": "MCcCy_mf_Uo",
+      "title": "Karaokê - Ferrugem - Casa do amor",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:39",
       "genre": "todas"
     },
     {
@@ -18546,17 +18525,17 @@
       "genre": "todas"
     },
     {
-      "id": "YlSOoqDJHl0",
-      "title": "Karaokê - Suel, Ferrugem - Esquece",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:03",
-      "genre": "todas"
-    },
-    {
       "id": "pAZukejh1HI",
       "title": "Karaokê - Yan, Ferrugem - Não Volta Pra Mim",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:09",
+      "genre": "todas"
+    },
+    {
+      "id": "YlSOoqDJHl0",
+      "title": "Karaokê - Suel, Ferrugem - Esquece",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:03",
       "genre": "todas"
     },
     {
@@ -18574,6 +18553,13 @@
       "genre": "todas"
     },
     {
+      "id": "6m-dDhqMe6o",
+      "title": "Karaokê - Ferrugem - Eu te homenageava",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:41",
+      "genre": "todas"
+    },
+    {
       "id": "8mxLpNAwIWk",
       "title": "Karaokê - Respeita Minha História 2 - Mr. Dan, Thiaguinho & Ferrugem",
       "channel": "Alysson Peña Karaokê",
@@ -18585,13 +18571,6 @@
       "title": "Karaokê - (Grandes Encontros) - Ferrugem e Picolé - Tentei Ser Incrível / Pela Vida Inteira",
       "channel": "Alysson Peña Karaokê",
       "duration": "4:22",
-      "genre": "todas"
-    },
-    {
-      "id": "6m-dDhqMe6o",
-      "title": "Karaokê - Ferrugem - Eu te homenageava",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:41",
       "genre": "todas"
     },
     {
@@ -18609,17 +18588,17 @@
       "genre": "todas"
     },
     {
-      "id": "rVqrx2i-nIk",
-      "title": "Karaokê - Ferrugem - Tristinha / Pelo amor de Deus / Um casal",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "5:04",
-      "genre": "todas"
-    },
-    {
       "id": "Z-lZuHox82Q",
       "title": "Karaokê - Ferrugem, Thiaguinho - Pra Você Dar O Nome",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:35",
+      "genre": "todas"
+    },
+    {
+      "id": "rVqrx2i-nIk",
+      "title": "Karaokê - Ferrugem - Tristinha / Pelo amor de Deus / Um casal",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "5:04",
       "genre": "todas"
     },
     {
@@ -18651,17 +18630,17 @@
       "genre": "todas"
     },
     {
+      "id": "alQLO_opzjg",
+      "title": "Karaokê - Ferrugem, Péricles - A Carta",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "4:47",
+      "genre": "todas"
+    },
+    {
       "id": "1LZohYzDap0",
       "title": "Karaokê - Ferrugem - Pra sumir do nada",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:00",
-      "genre": "todas"
-    },
-    {
-      "id": "xBY2L0TcZgw",
-      "title": "Karaokê - Ferrugem - Você e Eu / Eu juro / Tão ausente",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "4:58",
       "genre": "todas"
     },
     {
@@ -18672,17 +18651,17 @@
       "genre": "todas"
     },
     {
+      "id": "xBY2L0TcZgw",
+      "title": "Karaokê - Ferrugem - Você e Eu / Eu juro / Tão ausente",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "4:58",
+      "genre": "todas"
+    },
+    {
       "id": "1P2QtAWOeD8",
       "title": "Karaokê - Ferrugem, Puro Clima - Me Enganei",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:36",
-      "genre": "todas"
-    },
-    {
-      "id": "AlD3CarNQ68",
-      "title": "Karaokê - Xande De Pilares, Ferrugem - Me Abraça",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:54",
       "genre": "todas"
     },
     {
@@ -18693,6 +18672,13 @@
       "genre": "todas"
     },
     {
+      "id": "AlD3CarNQ68",
+      "title": "Karaokê - Xande De Pilares, Ferrugem - Me Abraça",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:54",
+      "genre": "todas"
+    },
+    {
       "id": "qkS3mOR6C90",
       "title": "Karaokê - Ferrugem - Me Perdoa",
       "channel": "Alysson Peña Karaokê",
@@ -18700,10 +18686,10 @@
       "genre": "todas"
     },
     {
-      "id": "alQLO_opzjg",
-      "title": "Karaokê - Ferrugem, Péricles - A Carta",
+      "id": "pzHpNtFw3J0",
+      "title": "Karaokê - Ferrugem, Péricles - Sinto Sua Falta",
       "channel": "Alysson Peña Karaokê",
-      "duration": "4:47",
+      "duration": "3:22",
       "genre": "todas"
     },
     {
@@ -18714,10 +18700,10 @@
       "genre": "todas"
     },
     {
-      "id": "ACXYVyPDJc8",
-      "title": "Karaokê - Robinho - Eu Não Vou Esquece-la [Part. Ferrugem]",
+      "id": "IctL3B-rt-8",
+      "title": "Karaokê - Suel, Ferrugem - Bobagens / Ideias Do Amor / Cai Na Real",
       "channel": "Alysson Peña Karaokê",
-      "duration": "2:56",
+      "duration": "4:25",
       "genre": "todas"
     },
     {
@@ -18728,10 +18714,10 @@
       "genre": "todas"
     },
     {
-      "id": "pzHpNtFw3J0",
-      "title": "Karaokê - Ferrugem, Péricles - Sinto Sua Falta",
+      "id": "ACXYVyPDJc8",
+      "title": "Karaokê - Robinho - Eu Não Vou Esquece-la [Part. Ferrugem]",
       "channel": "Alysson Peña Karaokê",
-      "duration": "3:22",
+      "duration": "2:56",
       "genre": "todas"
     },
     {
@@ -18749,13 +18735,6 @@
       "genre": "todas"
     },
     {
-      "id": "IctL3B-rt-8",
-      "title": "Karaokê - Suel, Ferrugem - Bobagens / Ideias Do Amor / Cai Na Real",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "4:25",
-      "genre": "todas"
-    },
-    {
       "id": "VbWyORMa1Oc",
       "title": "Karaokê - Ferrugem - Não Vai Ter Lágrima",
       "channel": "Alysson Peña Karaokê",
@@ -18767,6 +18746,13 @@
       "title": "Karaokê - Ferrugem - Dependente Emocional",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:05",
+      "genre": "todas"
+    },
+    {
+      "id": "60Tku_tZPS0",
+      "title": "Karaokê - Ferrugem, Péricles - Azul Sem Fim",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:30",
       "genre": "todas"
     },
     {
@@ -18798,13 +18784,6 @@
       "genre": "todas"
     },
     {
-      "id": "60Tku_tZPS0",
-      "title": "Karaokê - Ferrugem, Péricles - Azul Sem Fim",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:30",
-      "genre": "todas"
-    },
-    {
       "id": "wydJPadAMy4",
       "title": "Karaokê - Marvvila, Ferrugem - Quebra Esse Gelo",
       "channel": "Alysson Peña Karaokê",
@@ -18826,6 +18805,13 @@
       "genre": "todas"
     },
     {
+      "id": "n7lLPkeFIGQ",
+      "title": "Karaokê - Ferrugem - Samba Blues",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:18",
+      "genre": "todas"
+    },
+    {
       "id": "DSeJ5hgsNBU",
       "title": "Karaokê - Ferrugem - Rota do Esquecimento",
       "channel": "Alysson Peña Karaokê",
@@ -18840,17 +18826,17 @@
       "genre": "todas"
     },
     {
-      "id": "n7lLPkeFIGQ",
-      "title": "Karaokê - Ferrugem - Samba Blues",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:18",
-      "genre": "todas"
-    },
-    {
       "id": "qa9vqOsQq-o",
       "title": "Karaokê - Ferrugem - Celebridade",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:49",
+      "genre": "todas"
+    },
+    {
+      "id": "_DeC0sDGOBA",
+      "title": "Karaokê - Ferrugem - Amor Gigante",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:43",
       "genre": "todas"
     },
     {
@@ -18868,13 +18854,6 @@
       "genre": "todas"
     },
     {
-      "id": "_DeC0sDGOBA",
-      "title": "Karaokê - Ferrugem - Amor Gigante",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:43",
-      "genre": "todas"
-    },
-    {
       "id": "roX1gdYGyps",
       "title": "Karaokê - Ferrugem - Fases da Gente",
       "channel": "Alysson Peña Karaokê",
@@ -18889,17 +18868,17 @@
       "genre": "todas"
     },
     {
-      "id": "yyYGskBvLyU",
-      "title": "Karaokê - Ferrugem - Eu + Você",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "2:44",
-      "genre": "todas"
-    },
-    {
       "id": "g4OtcwLTZqw",
       "title": "Karaokê - Ferrugem, Péricles - Deixo",
       "channel": "Alysson Peña Karaokê",
       "duration": "4:24",
+      "genre": "todas"
+    },
+    {
+      "id": "yyYGskBvLyU",
+      "title": "Karaokê - Ferrugem - Eu + Você",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "2:44",
       "genre": "todas"
     },
     {
@@ -18910,10 +18889,24 @@
       "genre": "todas"
     },
     {
+      "id": "cCWR9bD7TN8",
+      "title": "Karaokê - Ferrugem, Péricles -Um Segundo a Mais",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:07",
+      "genre": "todas"
+    },
+    {
       "id": "8SdzxoFaMUo",
       "title": "Karaokê - Nego Branco, Ferrugem - Orgulho Bobo",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:03",
+      "genre": "todas"
+    },
+    {
+      "id": "hVCLS0wI8qg",
+      "title": "Karaokê - Ferrugem, Péricles - Foguete",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "2:57",
       "genre": "todas"
     },
     {
@@ -18924,10 +18917,10 @@
       "genre": "todas"
     },
     {
-      "id": "hVCLS0wI8qg",
-      "title": "Karaokê - Ferrugem, Péricles - Foguete",
+      "id": "d4uFbJjKpdI",
+      "title": "Karaokê - Ferrugem, Péricles - Pra Você Acreditar",
       "channel": "Alysson Peña Karaokê",
-      "duration": "2:57",
+      "duration": "3:28",
       "genre": "todas"
     },
     {
@@ -18945,38 +18938,10 @@
       "genre": "todas"
     },
     {
-      "id": "cCWR9bD7TN8",
-      "title": "Karaokê - Ferrugem, Péricles -Um Segundo a Mais",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:07",
-      "genre": "todas"
-    },
-    {
-      "id": "d4uFbJjKpdI",
-      "title": "Karaokê - Ferrugem, Péricles - Pra Você Acreditar",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:28",
-      "genre": "todas"
-    },
-    {
       "id": "I7HJ-zI3CWc",
       "title": "Karaokê - Vou Zuar, Ferrugem - Não Mando Em Mim",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:01",
-      "genre": "todas"
-    },
-    {
-      "id": "LWN0iznBsU8",
-      "title": "Karaokê - Ferrugem, Péricles - Me Perdoa",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "3:27",
-      "genre": "todas"
-    },
-    {
-      "id": "Fj89RS9rkS4",
-      "title": "Karaokê - Ferrugem, Turma do Pagode - Bagaceira",
-      "channel": "Alysson Peña Karaokê",
-      "duration": "2:25",
       "genre": "todas"
     },
     {
@@ -18987,10 +18952,24 @@
       "genre": "todas"
     },
     {
+      "id": "LWN0iznBsU8",
+      "title": "Karaokê - Ferrugem, Péricles - Me Perdoa",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "3:27",
+      "genre": "todas"
+    },
+    {
       "id": "2wpsjZ_g1UE",
       "title": "Karaokê - Ferrugem, Péricles - Interessante",
       "channel": "Alysson Peña Karaokê",
       "duration": "3:02",
+      "genre": "todas"
+    },
+    {
+      "id": "Fj89RS9rkS4",
+      "title": "Karaokê - Ferrugem, Turma do Pagode - Bagaceira",
+      "channel": "Alysson Peña Karaokê",
+      "duration": "2:25",
       "genre": "todas"
     },
     {
